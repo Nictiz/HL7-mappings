@@ -1,0 +1,71 @@
+{
+  "resourceType": "Encounter",
+  "id": "589e4072-6acc-11ec-1071-020000000000",
+  "meta": {
+    "profile": [
+      "http://nictiz.nl/fhir/StructureDefinition/zib-Encounter",
+      "http://nictiz.nl/fhir/StructureDefinition/bc-ChildBirthAssistance"
+    ]
+  },
+  "text": {
+    "status": "extensions",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><caption>Contact. Subject: Patient/c6f11ec2-6b36-11ec-1267-020000000000. Status: voltooid</caption><tbody><tr><th>Type contact</th><td><div /><span title=\"verlossing (verrichting) (236973005 - SNOMED CT)\">verlossing (verrichting)</span></td></tr><tr><th>Periode</th><td>${DATETIME, T, D, -102, h, +11, m, +55} - ${DATETIME, T, D, -102, h, +23, m, +15}</td></tr></tbody></table></div>"
+  },
+  "extension": [
+    {
+      "url": "http://nictiz.nl/fhir/StructureDefinition/bc-encounter-arrival",
+      "valueCodeableConcept": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "6893006",
+            "display": "eerste fase van bevalling (bevinding)"
+          }
+        ]
+      }
+    },
+    {
+      "url": "http://nictiz.nl/fhir/StructureDefinition/bc-childbirthassistance-timecalled",
+      "valueDateTime": "${DATETIME, T, D, -102, h, +11, m, +20}"
+    }
+  ],
+  "identifier": [
+    {
+      "system": "urn:oid:2.16.840.1.113883.2.4.3.11.999.7.6",
+      "value": "589e4072-6acc-11ec-1071-020000000000"
+    }
+  ],
+  "status": "finished",
+  "class": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+      }
+    ]
+  },
+  "type": [
+    {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "236973005",
+          "display": "verlossing (verrichting)"
+        }
+      ]
+    }
+  ],
+  "subject": {
+    "reference": "Patient/c6f11ec2-6b36-11ec-1267-020000000000"
+  },
+  "episodeOfCare": [
+    {
+      "reference": "EpisodeOfCare/9e395f1b-6b23-11ec-0000-020000000000",
+      "display": "Zwangerschap 2 Ca3_Patient_Vrouw"
+    }
+  ],
+  "period": {
+    "start": "${DATETIME, T, D, -102, h, +11, m, +55}",
+    "end": "${DATETIME, T, D, -102, h, +23, m, +15}"
+  }
+}

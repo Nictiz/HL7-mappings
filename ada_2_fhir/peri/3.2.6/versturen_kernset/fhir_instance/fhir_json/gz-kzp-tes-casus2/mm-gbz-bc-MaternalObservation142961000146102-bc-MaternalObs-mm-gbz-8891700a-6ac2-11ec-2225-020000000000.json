@@ -1,0 +1,56 @@
+{
+  "resourceType": "Observation",
+  "id": "bc-MaternalObs-mm-gbz-8891700a-6ac2-11ec-2225-020000000000",
+  "meta": {
+    "profile": [
+      "http://nictiz.nl/fhir/StructureDefinition/bc-MaternalObservation",
+      "http://fhir.nl/fhir/StructureDefinition/nl-core-observation"
+    ]
+  },
+  "text": {
+    "status": "extensions",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><caption>Observatie/bepaling. Subject: Patient/c990e5a2-6b73-11ec-1267-020000000000. Status: definitief</caption><tbody><tr><th>Context</th><td>Zwangerschap 3 Ca2_Patient_Vrouw</td></tr><tr><th>Bepalingdatum/tijd</th><td>${DATE, T, D, -80}</td></tr><tr><th>Code</th><th>Waarde</th></tr><tr><td><span title=\"voorkeur voor locatie van bevalling (waarneembare entiteit) (142961000146102 - SNOMED CT)\">voorkeur voor locatie van bevalling (waarneembare entiteit)</span></td><td><span title=\"ziekenhuisomgeving (omgeving) (285201006 - SNOMED CT)\">ziekenhuisomgeving (omgeving)</span></td></tr></tbody></table></div>"
+  },
+  "identifier": [
+    {
+      "system": "urn:oid:2.16.840.1.113883.2.4.3.11.999.7.6",
+      "value": "fcdc09cd-6afb-11ec-0000-020000000000"
+    }
+  ],
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "142961000146102",
+        "display": "voorkeur voor locatie van bevalling (waarneembare entiteit)"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/c990e5a2-6b73-11ec-1267-020000000000"
+  },
+  "context": {
+    "reference": "EpisodeOfCare/12cc17ab-6b33-11ec-0000-020000000000",
+    "display": "Zwangerschap 3 Ca2_Patient_Vrouw"
+  },
+  "effectiveDateTime": "${DATE, T, D, -80}",
+  "valueCodeableConcept": {
+    "extension": [
+      {
+        "url": "http://nictiz.nl/fhir/StructureDefinition/bc-observation-valuereference",
+        "valueReference": {
+          "reference": "Organization/organization-mm-gbz-2-16-528-1-1007-3-3-45641873",
+          "display": "LindeHaven Medisch Centrum"
+        }
+      }
+    ],
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "285201006",
+        "display": "ziekenhuisomgeving (omgeving)"
+      }
+    ]
+  }
+}

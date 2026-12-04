@@ -1,0 +1,52 @@
+{
+  "resourceType": "Patient",
+  "id": "c6f11ec2-6b36-11ec-1267-020000000000",
+  "meta": {
+    "profile": [
+      "http://fhir.nl/fhir/StructureDefinition/nl-core-patient",
+      "http://nictiz.nl/fhir/StructureDefinition/bc-Woman"
+    ]
+  },
+  "text": {
+    "status": "extensions",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div>Vrouw, 12 augustus 1985, <span title=\"Gehuwd (M - v3/MaritalStatus)\">Gehuwd</span></div><div>9999XX</div></div>"
+  },
+  "identifier": [
+    {
+      "system": "urn:oid:2.16.840.1.113883.2.4.3.11.999.7.6",
+      "value": "c6f11ec2-6b36-11ec-1267-020000000000"
+    }
+  ],
+  "gender": "female",
+  "_gender": {
+    "extension": [
+      {
+        "url": "http://nictiz.nl/fhir/StructureDefinition/code-specification",
+        "valueCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/v3/AdministrativeGender",
+              "code": "F",
+              "display": "Vrouw"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "birthDate": "1985-08-12",
+  "address": [
+    {
+      "postalCode": "9999XX"
+    }
+  ],
+  "maritalStatus": {
+    "coding": [
+      {
+        "system": "http://hl7.org/fhir/v3/MaritalStatus",
+        "code": "M",
+        "display": "Gehuwd"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "resourceType": "Condition",
+  "id": "e7a0aa8b-6b07-11ec-2156-020000000000",
+  "meta": {
+    "profile": [
+      "http://nictiz.nl/fhir/StructureDefinition/zib-Problem",
+      "http://nictiz.nl/fhir/StructureDefinition/bc-DisorderOfLaborAndDelivery"
+    ]
+  },
+  "text": {
+    "status": "extensions",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><caption>Aandoening. Subject: Patient/c6f11ec2-6b36-11ec-1267-020000000000. Categorie: <span title=\"aandoening durante partu (aandoening) (362972006 - SNOMED CT)\">aandoening durante partu (aandoening)</span>, Status: actief</caption><tbody><tr><th>Code</th><td><span title=\"tweedegraads perineumruptuur (aandoening) (6234006 - SNOMED CT)\">tweedegraads perineumruptuur (aandoening)</span></td></tr></tbody></table></div>"
+  },
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/condition-partOf",
+      "valueReference": {
+        "reference": "Procedure/b1e32a8b-6b02-11ec-2123-020000000000",
+        "display": "bevalling zwangerschap 2 Ca3_Patient_Vrouw"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "system": "urn:oid:2.16.840.1.113883.2.4.3.11.999.7.6",
+      "value": "e7a0aa8b-6b07-11ec-2156-020000000000"
+    }
+  ],
+  "clinicalStatus": "active",
+  "_clinicalStatus": {
+    "extension": [
+      {
+        "url": "http://nictiz.nl/fhir/StructureDefinition/code-specification",
+        "valueCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "55561003",
+              "display": "Actueel"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "362972006",
+          "display": "aandoening durante partu (aandoening)"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "6234006",
+        "display": "tweedegraads perineumruptuur (aandoening)"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/c6f11ec2-6b36-11ec-1267-020000000000"
+  },
+  "context": {
+    "reference": "Encounter/589e4072-6acc-11ec-1071-020000000000",
+    "display": "partusassistentie contact  Ca3_Patient_Vrouw"
+  }
+}

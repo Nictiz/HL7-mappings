@@ -1,0 +1,63 @@
+{
+  "resourceType": "Observation",
+  "id": "bc-ChildObs-mm-gbz-8fb3526d-6b08-11ec-2990-020000000000",
+  "meta": {
+    "profile": [
+      "http://nictiz.nl/fhir/StructureDefinition/bc-ChildObservation",
+      "http://fhir.nl/fhir/StructureDefinition/nl-core-observation"
+    ]
+  },
+  "text": {
+    "status": "extensions",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><caption>Observatie/bepaling. Subject: Kind. Status: definitief<span style=\"display: block;\">Uitvoerende: 132165497<span style=\"display: block;\">Zorgverlenerrol: Geboortegloed</span></span></caption><tbody><tr><th>Context</th><td>controles kind T-56D{09:20} Ca2_Patient_Vrouw</td></tr><tr><th>Bepalingdatum/tijd</th><td>${DATE, T, D, -56}</td></tr><tr><th>Code</th><th>Waarde</th></tr><tr><td><span title=\"huilen (waarneembare entiteit) (28263002 - SNOMED CT)\">huilen (waarneembare entiteit)</span></td><td><span title=\"normaal huilen van zuigeling (bevinding) (125041000146107 - SNOMED CT)\">normaal huilen van zuigeling (bevinding)</span></td></tr></tbody></table></div>"
+  },
+  "identifier": [
+    {
+      "system": "urn:oid:2.16.840.1.113883.2.4.3.11.999.7.6",
+      "value": "d69da92a-6ae7-11ec-0000-020000000000"
+    }
+  ],
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "28263002",
+        "display": "huilen (waarneembare entiteit)"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/4b5946cb-6b23-11ec-1267-020000000000",
+    "display": "Kind"
+  },
+  "context": {
+    "reference": "Encounter/51cfca4b-6af3-11ec-1275-020000000000",
+    "display": "controles kind T-56D{09:20} Ca2_Patient_Vrouw"
+  },
+  "effectiveDateTime": "${DATE, T, D, -56}",
+  "performer": [
+    {
+      "extension": [
+        {
+          "url": "http://nictiz.nl/fhir/StructureDefinition/practitionerrole-reference",
+          "valueReference": {
+            "reference": "PractitionerRole/bc-PractitionerRole-mm-gbz-13216549715654987",
+            "display": "Geboortegloed"
+          }
+        }
+      ],
+      "reference": "Practitioner/practitioner-mm-gbz-2-16-840-1-113883-2-4-3-11-31-5-1-132165497",
+      "display": "132165497"
+    }
+  ],
+  "valueCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "125041000146107",
+        "display": "normaal huilen van zuigeling (bevinding)"
+      }
+    ]
+  }
+}

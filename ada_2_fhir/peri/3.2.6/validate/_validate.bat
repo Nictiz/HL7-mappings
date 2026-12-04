@@ -88,6 +88,7 @@ IF EXIST "%input_cache_path%\%publisher_jar%" (
 SET JAVA_TOOL_OPTIONS=-Dfile.encoding=UTF-8
 
 SET "kernset_root=%~dp0..\versturen_kernset\fhir_instance"
+SET "kernset_root_json=%~dp0..\versturen_kernset\fhir_instance\fhir_json"
 set "profiles=%~dp0../../../../../Geboortezorg-STU3/profiles"
 
 IF EXIST "%input_cache_path%\%publisher_jar%" (
@@ -107,6 +108,9 @@ IF EXIST "%input_cache_path%\%publisher_jar%" (
     	"%kernset_root%\gz-kzp-tes-casus1" ^
    		"%kernset_root%\gz-kzp-tes-casus2" ^
 		"%kernset_root%\gz-kzp-tes-casus3" ^
+		"%kernset_root_json%\gz-kzp-tes-casus1" ^
+   		"%kernset_root_json%\gz-kzp-tes-casus2" ^
+		"%kernset_root_json%\gz-kzp-tes-casus3" ^
 		 > validator-console.log 2>&1
 		 goto end
 ) ELSE If exist "..\%publisher_jar%" (

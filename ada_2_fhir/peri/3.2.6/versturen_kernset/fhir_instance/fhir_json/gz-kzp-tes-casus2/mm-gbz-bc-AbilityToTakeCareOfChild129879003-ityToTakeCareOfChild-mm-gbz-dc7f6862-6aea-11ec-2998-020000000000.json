@@ -1,0 +1,80 @@
+{
+  "resourceType": "Observation",
+  "id": "ityToTakeCareOfChild-mm-gbz-dc7f6862-6aea-11ec-2998-020000000000",
+  "meta": {
+    "profile": [
+      "http://nictiz.nl/fhir/StructureDefinition/bc-AbilityToTakeCareOfChild",
+      "http://fhir.nl/fhir/StructureDefinition/nl-core-observation"
+    ]
+  },
+  "text": {
+    "status": "extensions",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><caption>Observatie/bepaling. Subject: Patient/c990e5a2-6b73-11ec-1267-020000000000. Status: definitief</caption><tbody><tr><th>Context</th><td>Zwangerschap 3 Ca2_Patient_Vrouw</td></tr><tr><th>Bepalingdatum/tijd</th><td>${DATE, T, D, -52}</td></tr><tr><th>Code</th><th>Waarde</th></tr><tr><td><span title=\"bevinding betreffende ouderschap (bevinding) (129879003 - SNOMED CT)\">bevinding betreffende ouderschap (bevinding)</span></td><td /></tr><tr><td><span title=\"mate van onzekerheid over zorg voor kind (waarneembare entiteit) (160351000146107 - SNOMED CT)\">mate van onzekerheid over zorg voor kind (waarneembare entiteit)</span></td><td><span title=\"voelt zich soms onzeker om voor kind te zorgen (bevinding) (159911000146108 - SNOMED CT)\">voelt zich soms onzeker om voor kind te zorgen (bevinding)</span></td></tr><tr><td><span title=\"vermogen tot zorg voor kind (waarneembare entiteit) (160341000146109 - SNOMED CT)\">vermogen tot zorg voor kind (waarneembare entiteit)</span></td><td><span title=\"altijd in staat om voor kind te zorgen (bevinding) (126291000146104 - SNOMED CT)\">altijd in staat om voor kind te zorgen (bevinding)</span></td></tr></tbody></table></div>"
+  },
+  "identifier": [
+    {
+      "system": "urn:oid:2.16.840.1.113883.2.4.3.11.999.7.6",
+      "value": "ef1c2b21-6b7a-11ec-0000-020000000000"
+    }
+  ],
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "129879003",
+        "display": "bevinding betreffende ouderschap (bevinding)"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/c990e5a2-6b73-11ec-1267-020000000000"
+  },
+  "context": {
+    "reference": "EpisodeOfCare/12cc17ab-6b33-11ec-0000-020000000000",
+    "display": "Zwangerschap 3 Ca2_Patient_Vrouw"
+  },
+  "effectiveDateTime": "${DATE, T, D, -52}",
+  "component": [
+    {
+      "code": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "160351000146107",
+            "display": "mate van onzekerheid over zorg voor kind (waarneembare entiteit)"
+          }
+        ]
+      },
+      "valueCodeableConcept": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "159911000146108",
+            "display": "voelt zich soms onzeker om voor kind te zorgen (bevinding)"
+          }
+        ]
+      }
+    },
+    {
+      "code": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "160341000146109",
+            "display": "vermogen tot zorg voor kind (waarneembare entiteit)"
+          }
+        ]
+      },
+      "valueCodeableConcept": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "126291000146104",
+            "display": "altijd in staat om voor kind te zorgen (bevinding)"
+          }
+        ]
+      }
+    }
+  ]
+}

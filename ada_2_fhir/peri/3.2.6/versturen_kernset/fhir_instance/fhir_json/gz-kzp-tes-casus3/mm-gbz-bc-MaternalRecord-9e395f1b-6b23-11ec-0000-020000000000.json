@@ -1,0 +1,46 @@
+{
+  "resourceType": "EpisodeOfCare",
+  "id": "9e395f1b-6b23-11ec-0000-020000000000",
+  "meta": {
+    "profile": [
+      "http://fhir.nl/fhir/StructureDefinition/nl-core-episodeofcare",
+      "http://nictiz.nl/fhir/StructureDefinition/bc-MaternalRecord"
+    ]
+  },
+  "text": {
+    "status": "extensions",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><caption>Zorgepisode. Patiënt: Patient/c6f11ec2-6b36-11ec-1267-020000000000. Status: voltooid</caption><tbody><tr><th>Type</th><td><span title=\"observatie betreffende zwangerschap (waarneembare entiteit) (364320009 - SNOMED CT)\">observatie betreffende zwangerschap (waarneembare entiteit)</span></td></tr><tr><th>Periode</th><td> tot ${DATE, T, D, -94}</td></tr><tr><th>Diagnose</th><td>Zwangerschap 2 Ca3_Patient_Vrouw</td></tr></tbody></table></div>"
+  },
+  "identifier": [
+    {
+      "system": "urn:oid:2.16.840.1.113883.2.4.3.11.999.7.6",
+      "value": "9e395f1b-6b23-11ec-0000-020000000000"
+    }
+  ],
+  "status": "finished",
+  "type": [
+    {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "364320009",
+          "display": "observatie betreffende zwangerschap (waarneembare entiteit)"
+        }
+      ]
+    }
+  ],
+  "diagnosis": [
+    {
+      "condition": {
+        "reference": "Condition/578e9988-6aef-11ec-2334-020000000000",
+        "display": "Zwangerschap 2 Ca3_Patient_Vrouw"
+      }
+    }
+  ],
+  "patient": {
+    "reference": "Patient/c6f11ec2-6b36-11ec-1267-020000000000"
+  },
+  "period": {
+    "end": "${DATE, T, D, -94}"
+  }
+}

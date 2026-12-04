@@ -1,0 +1,53 @@
+{
+  "resourceType": "Patient",
+  "id": "4b5946cb-6b23-11ec-1267-020000000000",
+  "meta": {
+    "profile": [
+      "http://fhir.nl/fhir/StructureDefinition/nl-core-patient",
+      "http://nictiz.nl/fhir/StructureDefinition/bc-Child"
+    ]
+  },
+  "text": {
+    "status": "extensions",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div>Man, ${DATE, T, D, -59}, Meerling</div><div>9999ZA</div></div>"
+  },
+  "identifier": [
+    {
+      "system": "urn:oid:2.16.840.1.113883.2.4.3.11.999.7.6",
+      "value": "4b5946cb-6b23-11ec-1267-020000000000"
+    }
+  ],
+  "gender": "male",
+  "_gender": {
+    "extension": [
+      {
+        "url": "http://nictiz.nl/fhir/StructureDefinition/code-specification",
+        "valueCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/v3/AdministrativeGender",
+              "code": "M",
+              "display": "Man"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "birthDate": "${DATE, T, D, -59}",
+  "_birthDate": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/patient-birthTime",
+        "valueDateTime": "${DATETIME, T, D, -59, h, +21, m, +10}"
+      }
+    ]
+  },
+  "deceasedBoolean": false,
+  "address": [
+    {
+      "postalCode": "9999ZA"
+    }
+  ],
+  "multipleBirthInteger": 1
+}

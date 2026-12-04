@@ -1,0 +1,238 @@
+{
+  "resourceType": "Patient",
+  "id": "c990e5a2-6b73-11ec-1267-020000000000",
+  "meta": {
+    "profile": [
+      "http://fhir.nl/fhir/StructureDefinition/nl-core-patient",
+      "http://nictiz.nl/fhir/StructureDefinition/bc-Woman"
+    ]
+  },
+  "text": {
+    "status": "extensions",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div>Vrouw, Genderidentiteit: <b><span title=\"Asked But Declined (asked-declined - 2.16.840.1.113883.4.642.4.1048)\">Asked But Declined</span></b>, 14 augustus 1985, Meerling, <span title=\"Geregistreerd partnerschap (T - v3/MaritalStatus)\">Geregistreerd partnerschap</span></div><div>9999ZA</div><div>Nationaliteit: <span title=\"Nederlandse (0001 - 2.16.840.1.113883.2.4.4.16.32)\">Nederlandse</span></div><div>Taalvaardigheid</div><ul><li><span title=\"Nederlands (nl - urn:ietf:bcp:47)\">Nederlands</span><div>Received spoken: Uitstekend, Expressed spoken: Uitstekend, Received written: Uitstekend</div></li><li><span title=\"Frans (fr - urn:ietf:bcp:47)\">Frans</span><div>Received spoken: Goed, Expressed spoken: Goed, Received written: Goed</div></li></ul></div>"
+  },
+  "extension": [
+    {
+      "url": "http://nictiz.nl/fhir/StructureDefinition/bc-patient-genderIdentity",
+      "valueCodeableConcept": {
+        "coding": [
+          {
+            "system": "urn:oid:2.16.840.1.113883.4.642.4.1048",
+            "code": "asked-declined",
+            "display": "Asked But Declined"
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "code",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "system": "urn:oid:2.16.840.1.113883.2.4.4.16.32",
+                "code": "0001",
+                "display": "Nederlandse"
+              }
+            ]
+          }
+        }
+      ],
+      "url": "http://hl7.org/fhir/StructureDefinition/patient-nationality"
+    }
+  ],
+  "identifier": [
+    {
+      "system": "urn:oid:2.16.840.1.113883.2.4.3.11.999.7.6",
+      "value": "c990e5a2-6b73-11ec-1267-020000000000"
+    }
+  ],
+  "gender": "female",
+  "_gender": {
+    "extension": [
+      {
+        "url": "http://nictiz.nl/fhir/StructureDefinition/code-specification",
+        "valueCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/v3/AdministrativeGender",
+              "code": "F",
+              "display": "Vrouw"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "birthDate": "1985-08-14",
+  "address": [
+    {
+      "postalCode": "9999ZA"
+    }
+  ],
+  "maritalStatus": {
+    "coding": [
+      {
+        "system": "http://hl7.org/fhir/v3/MaritalStatus",
+        "code": "T",
+        "display": "Geregistreerd partnerschap"
+      }
+    ]
+  },
+  "multipleBirthInteger": 2,
+  "communication": [
+    {
+      "extension": [
+        {
+          "extension": [
+            {
+              "url": "type",
+              "valueCoding": {
+                "system": "http://hl7.org/fhir/v3/LanguageAbilityMode",
+                "code": "RSP",
+                "display": "Received spoken"
+              }
+            },
+            {
+              "url": "level",
+              "valueCoding": {
+                "system": "http://hl7.org/fhir/v3/LanguageAbilityProficiency",
+                "code": "E",
+                "display": "Uitstekend"
+              }
+            }
+          ],
+          "url": "http://nictiz.nl/fhir/StructureDefinition/patient-proficiency"
+        },
+        {
+          "extension": [
+            {
+              "url": "type",
+              "valueCoding": {
+                "system": "http://hl7.org/fhir/v3/LanguageAbilityMode",
+                "code": "ESP",
+                "display": "Expressed spoken"
+              }
+            },
+            {
+              "url": "level",
+              "valueCoding": {
+                "system": "http://hl7.org/fhir/v3/LanguageAbilityProficiency",
+                "code": "E",
+                "display": "Uitstekend"
+              }
+            }
+          ],
+          "url": "http://nictiz.nl/fhir/StructureDefinition/patient-proficiency"
+        },
+        {
+          "extension": [
+            {
+              "url": "type",
+              "valueCoding": {
+                "system": "http://hl7.org/fhir/v3/LanguageAbilityMode",
+                "code": "RWR",
+                "display": "Received written"
+              }
+            },
+            {
+              "url": "level",
+              "valueCoding": {
+                "system": "http://hl7.org/fhir/v3/LanguageAbilityProficiency",
+                "code": "E",
+                "display": "Uitstekend"
+              }
+            }
+          ],
+          "url": "http://nictiz.nl/fhir/StructureDefinition/patient-proficiency"
+        }
+      ],
+      "language": {
+        "coding": [
+          {
+            "system": "urn:ietf:bcp:47",
+            "code": "nl",
+            "display": "Nederlands"
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "extension": [
+            {
+              "url": "type",
+              "valueCoding": {
+                "system": "http://hl7.org/fhir/v3/LanguageAbilityMode",
+                "code": "RSP",
+                "display": "Received spoken"
+              }
+            },
+            {
+              "url": "level",
+              "valueCoding": {
+                "system": "http://hl7.org/fhir/v3/LanguageAbilityProficiency",
+                "code": "G",
+                "display": "Goed"
+              }
+            }
+          ],
+          "url": "http://nictiz.nl/fhir/StructureDefinition/patient-proficiency"
+        },
+        {
+          "extension": [
+            {
+              "url": "type",
+              "valueCoding": {
+                "system": "http://hl7.org/fhir/v3/LanguageAbilityMode",
+                "code": "ESP",
+                "display": "Expressed spoken"
+              }
+            },
+            {
+              "url": "level",
+              "valueCoding": {
+                "system": "http://hl7.org/fhir/v3/LanguageAbilityProficiency",
+                "code": "G",
+                "display": "Goed"
+              }
+            }
+          ],
+          "url": "http://nictiz.nl/fhir/StructureDefinition/patient-proficiency"
+        },
+        {
+          "extension": [
+            {
+              "url": "type",
+              "valueCoding": {
+                "system": "http://hl7.org/fhir/v3/LanguageAbilityMode",
+                "code": "RWR",
+                "display": "Received written"
+              }
+            },
+            {
+              "url": "level",
+              "valueCoding": {
+                "system": "http://hl7.org/fhir/v3/LanguageAbilityProficiency",
+                "code": "G",
+                "display": "Goed"
+              }
+            }
+          ],
+          "url": "http://nictiz.nl/fhir/StructureDefinition/patient-proficiency"
+        }
+      ],
+      "language": {
+        "coding": [
+          {
+            "system": "urn:ietf:bcp:47",
+            "code": "fr",
+            "display": "Frans"
+          }
+        ]
+      }
+    }
+  ]
+}

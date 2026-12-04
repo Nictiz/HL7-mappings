@@ -1,0 +1,63 @@
+{
+  "resourceType": "Procedure",
+  "id": "c3b15582-6b14-11ec-2123-020000000000",
+  "meta": {
+    "profile": [
+      "http://nictiz.nl/fhir/StructureDefinition/bc-Birth"
+    ]
+  },
+  "text": {
+    "status": "extensions",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><caption>Verrichting. Subject: Kind. Categorie: <span title=\"obstetrische verrichting (verrichting) (386637004 - SNOMED CT)\">obstetrische verrichting (verrichting)</span>, Status: voltooid</caption><tbody><tr><td><span title=\"geboorte (bevinding) (3950001 - SNOMED CT)\">geboorte (bevinding)</span></td><td><div>Uitgevoerd: ${DATE, T, D, -59}</div></td></tr><tr><th>Locatie</th><td>LindeHaven Medisch Centrum</td></tr><tr><th>Reden</th><td>Zwangerschap 3 Ca2_Patient_Vrouw</td></tr></tbody></table></div>"
+  },
+  "identifier": [
+    {
+      "system": "urn:oid:2.16.840.1.113883.2.4.3.11.999.7.6",
+      "value": "c3b15582-6b14-11ec-2123-020000000000"
+    }
+  ],
+  "partOf": [
+    {
+      "reference": "Procedure/1f64ed4b-6b59-11ec-2123-020000000000",
+      "display": "bevalling zwangerschap 3 Ca2_Patient_Vrouw"
+    }
+  ],
+  "status": "completed",
+  "category": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "386637004",
+        "display": "obstetrische verrichting (verrichting)"
+      }
+    ]
+  },
+  "code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "3950001",
+        "display": "geboorte (bevinding)"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/4b5946cb-6b23-11ec-1267-020000000000",
+    "display": "Kind"
+  },
+  "context": {
+    "reference": "Encounter/5bfc97ac-6ae2-11ec-1071-020000000000",
+    "display": "partusassistentie contact  Ca2_Patient_Vrouw"
+  },
+  "performedDateTime": "${DATE, T, D, -59}",
+  "location": {
+    "reference": "Location/location-mm-gbz-2-16-528-1-1007-3-3-45641873",
+    "display": "LindeHaven Medisch Centrum"
+  },
+  "reasonReference": [
+    {
+      "reference": "Condition/5cf5b75c-6b27-11ec-2334-020000000000",
+      "display": "Zwangerschap 3 Ca2_Patient_Vrouw"
+    }
+  ]
+}

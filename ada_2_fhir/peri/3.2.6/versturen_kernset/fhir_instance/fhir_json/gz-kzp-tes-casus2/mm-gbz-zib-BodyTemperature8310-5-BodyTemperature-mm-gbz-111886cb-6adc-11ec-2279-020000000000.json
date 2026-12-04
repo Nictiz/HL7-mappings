@@ -1,0 +1,55 @@
+{
+  "resourceType": "Observation",
+  "id": "BodyTemperature-mm-gbz-111886cb-6adc-11ec-2279-020000000000",
+  "meta": {
+    "profile": [
+      "http://nictiz.nl/fhir/StructureDefinition/zib-BodyTemperature"
+    ]
+  },
+  "text": {
+    "status": "extensions",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><caption>Observatie/bepaling. Subject: Kind. Categorie: <span title=\"Vital Signs (vital-signs - observation-category)\">Vital Signs</span>, Status: definitief</caption><tbody><tr><th>Context</th><td>Zwangerschap 3 Ca2_Patient_Vrouw</td></tr><tr><th>Bepalingdatum/tijd</th><td>${DATE, T, D, -53}</td></tr><tr><th>Code</th><th>Waarde</th></tr><tr><td><span title=\"Lichaamstemperatuur [temperatuur] (8310-5 - LOINC)\">Lichaamstemperatuur [temperatuur]</span></td><td>36.5 Cel</td></tr></tbody></table></div>"
+  },
+  "identifier": [
+    {
+      "system": "urn:oid:2.16.840.1.113883.2.4.3.11.999.7.6",
+      "value": "f75ca81e-6b09-11ec-0000-020000000000"
+    }
+  ],
+  "status": "final",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://hl7.org/fhir/observation-category",
+          "code": "vital-signs",
+          "display": "Vital Signs"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "8310-5",
+        "display": "Lichaamstemperatuur [temperatuur]"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/4b5946cb-6b23-11ec-1267-020000000000",
+    "display": "Kind"
+  },
+  "context": {
+    "reference": "EpisodeOfCare/12cc17ab-6b33-11ec-0000-020000000000",
+    "display": "Zwangerschap 3 Ca2_Patient_Vrouw"
+  },
+  "effectiveDateTime": "${DATE, T, D, -53}",
+  "valueQuantity": {
+    "value": 36.5,
+    "unit": "Cel",
+    "system": "http://unitsofmeasure.org",
+    "code": "Cel"
+  }
+}

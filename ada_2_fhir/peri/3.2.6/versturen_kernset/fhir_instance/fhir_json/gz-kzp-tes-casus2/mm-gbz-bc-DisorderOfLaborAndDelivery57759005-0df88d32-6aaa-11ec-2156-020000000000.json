@@ -1,0 +1,73 @@
+{
+  "resourceType": "Condition",
+  "id": "0df88d32-6aaa-11ec-2156-020000000000",
+  "meta": {
+    "profile": [
+      "http://nictiz.nl/fhir/StructureDefinition/zib-Problem",
+      "http://nictiz.nl/fhir/StructureDefinition/bc-DisorderOfLaborAndDelivery"
+    ]
+  },
+  "text": {
+    "status": "extensions",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><caption>Aandoening. Subject: Patient/c990e5a2-6b73-11ec-1267-020000000000. Categorie: <span title=\"aandoening durante partu (aandoening) (362972006 - SNOMED CT)\">aandoening durante partu (aandoening)</span>, Status: actief</caption><tbody><tr><th>Code</th><td><span title=\"eerstegraads perineumruptuur (aandoening) (57759005 - SNOMED CT)\">eerstegraads perineumruptuur (aandoening)</span></td></tr></tbody></table></div>"
+  },
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/condition-partOf",
+      "valueReference": {
+        "reference": "Procedure/1f64ed4b-6b59-11ec-2123-020000000000",
+        "display": "bevalling zwangerschap 3 Ca2_Patient_Vrouw"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "system": "urn:oid:2.16.840.1.113883.2.4.3.11.999.7.6",
+      "value": "0df88d32-6aaa-11ec-2156-020000000000"
+    }
+  ],
+  "clinicalStatus": "active",
+  "_clinicalStatus": {
+    "extension": [
+      {
+        "url": "http://nictiz.nl/fhir/StructureDefinition/code-specification",
+        "valueCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "55561003",
+              "display": "Actueel"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "362972006",
+          "display": "aandoening durante partu (aandoening)"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "57759005",
+        "display": "eerstegraads perineumruptuur (aandoening)"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/c990e5a2-6b73-11ec-1267-020000000000"
+  },
+  "context": {
+    "reference": "Encounter/5bfc97ac-6ae2-11ec-1071-020000000000",
+    "display": "partusassistentie contact  Ca2_Patient_Vrouw"
+  }
+}

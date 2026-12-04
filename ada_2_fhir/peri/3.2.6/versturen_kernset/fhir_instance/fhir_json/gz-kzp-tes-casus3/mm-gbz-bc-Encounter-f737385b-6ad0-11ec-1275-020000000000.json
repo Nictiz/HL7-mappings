@@ -1,0 +1,64 @@
+{
+  "resourceType": "Encounter",
+  "id": "f737385b-6ad0-11ec-1275-020000000000",
+  "meta": {
+    "profile": [
+      "http://nictiz.nl/fhir/StructureDefinition/zib-Encounter",
+      "http://nictiz.nl/fhir/StructureDefinition/bc-Encounter"
+    ]
+  },
+  "text": {
+    "status": "extensions",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><caption>Contact. Subject: Patient/c6f11ec2-6b36-11ec-1267-020000000000. Status: voltooid</caption><tbody><tr><th>Type contact</th><td><div><span title=\"Virtueel (VR - v3/ActCode)\">Virtueel</span></div><span title=\"prenatale intake (verrichting) (169711001 - SNOMED CT)\">prenatale intake (verrichting)</span></td></tr><tr><th>Periode</th><td>${DATETIME, T, D, -120, h, +20, m, +15} - ${DATETIME, T, D, -120, h, +21, m, +15}</td></tr></tbody></table></div>"
+  },
+  "identifier": [
+    {
+      "system": "urn:oid:2.16.840.1.113883.2.4.3.11.999.7.6",
+      "value": "f737385b-6ad0-11ec-1275-020000000000"
+    }
+  ],
+  "status": "finished",
+  "class": {
+    "extension": [
+      {
+        "url": "http://nictiz.nl/fhir/StructureDefinition/code-specification",
+        "valueCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/v3/ActCode",
+              "code": "VR",
+              "display": "Virtueel"
+            }
+          ]
+        }
+      }
+    ],
+    "system": "http://hl7.org/fhir/v3/ActCode",
+    "code": "VR",
+    "display": "Virtueel"
+  },
+  "type": [
+    {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "169711001",
+          "display": "prenatale intake (verrichting)"
+        }
+      ]
+    }
+  ],
+  "subject": {
+    "reference": "Patient/c6f11ec2-6b36-11ec-1267-020000000000"
+  },
+  "episodeOfCare": [
+    {
+      "reference": "EpisodeOfCare/9e395f1b-6b23-11ec-0000-020000000000",
+      "display": "Zwangerschap 2 Ca3_Patient_Vrouw"
+    }
+  ],
+  "period": {
+    "start": "${DATETIME, T, D, -120, h, +20, m, +15}",
+    "end": "${DATETIME, T, D, -120, h, +21, m, +15}"
+  }
+}

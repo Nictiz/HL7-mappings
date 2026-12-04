@@ -1,0 +1,128 @@
+{
+  "resourceType": "Encounter",
+  "id": "51cfca4b-6af3-11ec-1275-020000000000",
+  "meta": {
+    "profile": [
+      "http://nictiz.nl/fhir/StructureDefinition/zib-Encounter",
+      "http://nictiz.nl/fhir/StructureDefinition/bc-Encounter"
+    ]
+  },
+  "text": {
+    "status": "extensions",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><caption>Contact. Subject: Kind. Status: voltooid</caption><tbody><tr><th>Type contact</th><td><div><span title=\"Thuis (HH - v3/ActCode)\">Thuis</span></div><span title=\"postnatale zorg door kraamzorg (regime/therapie) (158101000146104 - SNOMED CT)\">postnatale zorg door kraamzorg (regime/therapie)</span></td></tr><tr><th>Periode</th><td>${DATETIME, T, D, -56, h, +09, m, +20} - ${DATETIME, T, D, -56, h, +16, m, +20}</td></tr><tr><th>Reden</th><td>probleem psychiatrie Ca2_Patient_Vrouwprobleem maternaal Ca2_Patient_Vrouwprobleem geboortetrauma Ca2_Patient_Kind1verrichting maternaal zwangerschap 3 Ca2_Patient_Vrouw, , , </td></tr><tr><th>Participant</th><td><div>132165497<div>Zorgverlenerrol: Geboortegloed</div></div></td></tr></tbody></table></div>"
+  },
+  "identifier": [
+    {
+      "system": "urn:oid:2.16.840.1.113883.2.4.3.11.999.7.6",
+      "value": "51cfca4b-6af3-11ec-1275-020000000000"
+    }
+  ],
+  "status": "finished",
+  "class": {
+    "extension": [
+      {
+        "url": "http://nictiz.nl/fhir/StructureDefinition/code-specification",
+        "valueCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/v3/ActCode",
+              "code": "HH",
+              "display": "Thuis"
+            }
+          ]
+        }
+      }
+    ],
+    "system": "http://hl7.org/fhir/v3/ActCode",
+    "code": "HH",
+    "display": "Thuis"
+  },
+  "type": [
+    {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "158101000146104",
+          "display": "postnatale zorg door kraamzorg (regime/therapie)"
+        }
+      ]
+    }
+  ],
+  "subject": {
+    "reference": "Patient/4b5946cb-6b23-11ec-1267-020000000000",
+    "display": "Kind"
+  },
+  "episodeOfCare": [
+    {
+      "reference": "EpisodeOfCare/12cc17ab-6b33-11ec-0000-020000000000",
+      "display": "Zwangerschap 3 Ca2_Patient_Vrouw"
+    }
+  ],
+  "participant": [
+    {
+      "individual": {
+        "extension": [
+          {
+            "url": "http://nictiz.nl/fhir/StructureDefinition/practitionerrole-reference",
+            "valueReference": {
+              "reference": "PractitionerRole/bc-PractitionerRole-mm-gbz-13216549715654987",
+              "display": "Geboortegloed"
+            }
+          }
+        ],
+        "reference": "Practitioner/practitioner-mm-gbz-2-16-840-1-113883-2-4-3-11-31-5-1-132165497",
+        "display": "132165497"
+      }
+    }
+  ],
+  "period": {
+    "start": "${DATETIME, T, D, -56, h, +09, m, +20}",
+    "end": "${DATETIME, T, D, -56, h, +16, m, +20}"
+  },
+  "reason": [
+    {
+      "extension": [
+        {
+          "url": "http://nictiz.nl/fhir/StructureDefinition/bc-encounter-reasonreference",
+          "valueReference": {
+            "reference": "Condition/a69faf0b-6b4c-11ec-2110-020000000000",
+            "display": "probleem psychiatrie Ca2_Patient_Vrouw"
+          }
+        }
+      ]
+    },
+    {
+      "extension": [
+        {
+          "url": "http://nictiz.nl/fhir/StructureDefinition/bc-encounter-reasonreference",
+          "valueReference": {
+            "reference": "Condition/0df88d32-6aaa-11ec-2156-020000000000",
+            "display": "probleem maternaal Ca2_Patient_Vrouw"
+          }
+        }
+      ]
+    },
+    {
+      "extension": [
+        {
+          "url": "http://nictiz.nl/fhir/StructureDefinition/bc-encounter-reasonreference",
+          "valueReference": {
+            "reference": "Condition/9e990cc2-6a9c-11ec-2149-020000000000",
+            "display": "probleem geboortetrauma Ca2_Patient_Kind1"
+          }
+        }
+      ]
+    },
+    {
+      "extension": [
+        {
+          "url": "http://nictiz.nl/fhir/StructureDefinition/bc-encounter-reasonreference",
+          "valueReference": {
+            "reference": "Procedure/6beb8962-6b6e-11ec-2154-020000000000",
+            "display": "verrichting maternaal zwangerschap 3 Ca2_Patient_Vrouw"
+          }
+        }
+      ]
+    }
+  ]
+}

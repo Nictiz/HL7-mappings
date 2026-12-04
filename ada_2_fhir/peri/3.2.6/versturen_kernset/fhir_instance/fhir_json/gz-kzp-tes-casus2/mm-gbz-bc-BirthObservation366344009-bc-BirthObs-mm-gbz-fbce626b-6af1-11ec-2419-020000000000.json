@@ -1,0 +1,55 @@
+{
+  "resourceType": "Observation",
+  "id": "bc-BirthObs-mm-gbz-fbce626b-6af1-11ec-2419-020000000000",
+  "meta": {
+    "profile": [
+      "http://nictiz.nl/fhir/StructureDefinition/bc-BirthObservation",
+      "http://fhir.nl/fhir/StructureDefinition/nl-core-observation"
+    ]
+  },
+  "text": {
+    "status": "extensions",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><caption>Observatie/bepaling. Subject: Patient/c990e5a2-6b73-11ec-1267-020000000000. Status: definitief</caption><tbody><tr><th>Context</th><td>partusassistentie contact  Ca2_Patient_Vrouw</td></tr><tr><th>Code</th><th>Waarde</th></tr><tr><td><span title=\"bevinding betreffende locatie van partus (366344009 - SNOMED CT)\">bevinding betreffende locatie van partus</span></td><td><span title=\"geboorte in geboortecentrum (bevinding) (56311000146108 - SNOMED CT)\">geboorte in geboortecentrum (bevinding)</span></td></tr></tbody></table></div>"
+  },
+  "extension": [
+    {
+      "url": "http://nictiz.nl/fhir/StructureDefinition/observation-focusSTU3",
+      "valueReference": {
+        "reference": "Procedure/290e5be2-6a97-11ec-2123-020000000000",
+        "display": "uitdrijvingsfase zwangerschap 3 Ca2_Patient_Vrouw"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "system": "urn:oid:2.16.840.1.113883.2.4.3.11.999.7.6",
+      "value": "94941b29-6a97-11ec-0000-020000000000"
+    }
+  ],
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "366344009",
+        "display": "bevinding betreffende locatie van partus"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/c990e5a2-6b73-11ec-1267-020000000000"
+  },
+  "context": {
+    "reference": "Encounter/5bfc97ac-6ae2-11ec-1071-020000000000",
+    "display": "partusassistentie contact  Ca2_Patient_Vrouw"
+  },
+  "valueCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "56311000146108",
+        "display": "geboorte in geboortecentrum (bevinding)"
+      }
+    ]
+  }
+}
