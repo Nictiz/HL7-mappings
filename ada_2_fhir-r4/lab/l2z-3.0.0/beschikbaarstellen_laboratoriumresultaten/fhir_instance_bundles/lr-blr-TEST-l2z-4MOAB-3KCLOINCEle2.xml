@@ -1,0 +1,69 @@
+<Bundle xmlns="http://hl7.org/fhir">
+   <id value="lr-blr-TEST-l2z-4MOAB-3KCLOINCEle2"/>
+   <type value="searchset"/>
+   <total value="1"/>
+   <link>
+      <relation value="self"/>
+      <url value="http://dummy.nictiz.nl/dummyquery/"/>
+   </link>
+   <entry>
+      <fullUrl value="urn:uuid:06dda762-fde6-11f1-4379-020000000000"/>
+      <resource>
+         <Observation>
+            <id value="06dda762-fde6-11f1-4379-020000000000"/>
+            <meta>
+               <profile value="http://nictiz.nl/fhir/StructureDefinition/nl-core-LaboratoryTestResult"/>
+            </meta>
+            <status value="final"/>
+            <category>
+               <coding>
+                  <system value="http://terminology.hl7.org/CodeSystem/observation-category"/>
+                  <code value="laboratory"/>
+                  <display value="Laboratory"/>
+               </coding>
+            </category>
+            <code>
+               <coding>
+                  <system value="http://loinc.org"/>
+                  <code value="46418-0"/>
+                  <display value="PT-INR [relatieve tijd] in capillair bloed d.m.v. stollingsmethode"/>
+               </coding>
+            </code>
+            <effectiveDateTime value="2024-02-01"/>
+            <specimen>
+               <reference value="urn:uuid:06dda78a-fde6-11f1-4379-020000000000"/>
+               <type value="Specimen"/>
+               <display value="monster"/>
+            </specimen>
+         </Observation>
+      </resource>
+      <search>
+         <mode value="match"/>
+      </search>
+   </entry>
+   <entry>
+      <fullUrl value="urn:uuid:06dda78a-fde6-11f1-4379-020000000000"/>
+      <resource>
+         <Specimen>
+            <id value="06dda78a-fde6-11f1-4379-020000000000"/>
+            <meta>
+               <profile value="http://nictiz.nl/fhir/StructureDefinition/nl-core-LaboratoryTestResult.Specimen"/>
+            </meta>
+            <type>
+               <coding>
+                  <system value="http://snomed.info/sct"/>
+                  <code value="87612001"/>
+                  <display value="Bloed"/>
+               </coding>
+            </type>
+            <receivedTime value="2024-01-28"/>
+            <collection>
+               <collectedDateTime value="2024-01-28"/>
+            </collection>
+         </Specimen>
+      </resource>
+      <search>
+         <mode value="include"/>
+      </search>
+   </entry>
+</Bundle>
