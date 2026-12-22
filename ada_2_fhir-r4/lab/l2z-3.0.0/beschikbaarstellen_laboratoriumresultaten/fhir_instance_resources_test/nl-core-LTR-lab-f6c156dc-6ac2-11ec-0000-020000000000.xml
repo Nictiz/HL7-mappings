@@ -1,0 +1,27 @@
+<Observation xmlns="http://hl7.org/fhir">
+   <id value="nl-core-LTR-lab-f6c156dc-6ac2-11ec-0000-020000000000"/>
+   <meta>
+      <profile value="http://nictiz.nl/fhir/StructureDefinition/nl-core-LaboratoryTestResult"/>
+   </meta>
+   <status value="final"/>
+   <category>
+      <coding>
+         <system value="http://terminology.hl7.org/CodeSystem/observation-category"/>
+         <code value="laboratory"/>
+         <display value="Laboratory"/>
+      </coding>
+   </category>
+   <code>
+      <coding>
+         <system value="http://loinc.org"/>
+         <code value="46418-0"/>
+         <display value="PT-INR [relatieve tijd] in capillair bloed d.m.v. stollingsmethode"/>
+      </coding>
+   </code>
+   <effectiveDateTime value="${DATE, T, Y, -1}"/>
+   <specimen>
+      <reference value="Specimen/nl-core-LTR-Specimen-lab-97b4f5a0-6ac0-11ec-0000-020000000000"/>
+      <type value="Specimen"/>
+      <display value="monster"/>
+   </specimen>
+</Observation>
