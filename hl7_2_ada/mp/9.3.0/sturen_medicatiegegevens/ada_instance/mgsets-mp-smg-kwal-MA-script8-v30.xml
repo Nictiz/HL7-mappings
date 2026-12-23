@@ -49,11 +49,11 @@
                                 value="2024-01-04T23:59:59+01:00"/>
             </gebruiksperiode>
             <voorschrijver>
-               <zorgverlener value="d28985e78"
+               <zorgverlener value="d30665e78"
                              datatype="reference"/>
             </voorschrijver>
             <afgesproken_geneesmiddel>
-               <farmaceutisch_product value="d28985e64"
+               <farmaceutisch_product value="d30665e64"
                                       datatype="reference"/>
             </afgesproken_geneesmiddel>
             <gebruiksinstructie>
@@ -67,7 +67,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="0.6"/>
+                           <nominale_waarde value="0.6">
+                              <adaextension>
+                                 <originalUCUM value="0.6"
+                                               unit="ml"/>
+                                 <translation value="0.6"
+                                              code="233"
+                                              displayName="milliliter"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaardthesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="233"
                                  displayName="milliliter"
@@ -84,9 +94,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="1"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -119,14 +128,14 @@
                               root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
             </relatie_medicatieafspraak>
             <voorschrijver>
-               <zorgverlener value="d28985e78"
+               <zorgverlener value="d30665e78"
                              datatype="reference"/>
             </voorschrijver>
             <reden_wijzigen_of_staken code="62014003"
                                       codeSystem="2.16.840.1.113883.6.96"
                                       displayName="ongewenste reactie op medicatie en/of drugs"/>
             <afgesproken_geneesmiddel>
-               <farmaceutisch_product value="d28985e64"
+               <farmaceutisch_product value="d30665e64"
                                       datatype="reference"/>
             </afgesproken_geneesmiddel>
             <gebruiksinstructie>
@@ -140,7 +149,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="0.6"/>
+                           <nominale_waarde value="0.6">
+                              <adaextension>
+                                 <originalUCUM value="0.6"
+                                               unit="ml"/>
+                                 <translation value="0.6"
+                                              code="233"
+                                              displayName="milliliter"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="233"
                                  displayName="milliliter"
@@ -157,9 +176,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="1"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -172,7 +190,7 @@
             </gebruiksinstructie>
          </medicatieafspraak>
          <bouwstenen>
-            <farmaceutisch_product id="d28985e64">
+            <farmaceutisch_product id="d30665e64">
                <product_code code="53821"
                              codeSystem="2.16.840.1.113883.2.4.4.10"
                              codeSystemName="G-Standaard PRK"
@@ -182,7 +200,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="NADROPARINE INJVLST 19000IE/ML"/>
             </farmaceutisch_product>
-            <zorgverlener id="d28985e78">
+            <zorgverlener id="d30665e78">
                <zorgverlener_identificatienummer value="000001112"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -198,11 +216,11 @@
                             codeSystemVersion="2020-10-23T00:00:00"
                             displayName="Huisartsen, niet nader gespecificeerd"/>
                <zorgaanbieder>
-                  <zorgaanbieder value="d28985e99"
+                  <zorgaanbieder value="d30665e99"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d28985e99">
+            <zorgaanbieder id="d30665e99">
                <zorgaanbieder_identificatienummer value="00001111"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Huisartsenpraktijk Pulver &amp; Partners"/>

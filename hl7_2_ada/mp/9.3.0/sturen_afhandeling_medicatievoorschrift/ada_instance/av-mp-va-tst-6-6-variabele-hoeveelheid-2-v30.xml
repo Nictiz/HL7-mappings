@@ -49,11 +49,11 @@
                                 value="2024-01-29T23:59:59+01:00"/>
             </gebruiksperiode>
             <verstrekker>
-               <zorgaanbieder value="d45239e84"
+               <zorgaanbieder value="d47093e84"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="d45239e64"
+               <farmaceutisch_product value="d47093e64"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
             <gebruiksinstructie>
@@ -75,8 +75,28 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <minimum_waarde value="10"/>
-                           <maximum_waarde value="15"/>
+                           <minimum_waarde value="10">
+                              <adaextension>
+                                 <originalUCUM value="10"
+                                               unit="ml"/>
+                                 <translation value="10"
+                                              code="233"
+                                              displayName="milliliter"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </minimum_waarde>
+                           <maximum_waarde value="15">
+                              <adaextension>
+                                 <originalUCUM value="15"
+                                               unit="ml"/>
+                                 <translation value="15"
+                                              code="233"
+                                              displayName="milliliter"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </maximum_waarde>
                         </aantal>
                         <eenheid code="233"
                                  displayName="milliliter"
@@ -93,9 +113,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="2"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -119,18 +138,28 @@
             <medicatieverstrekkings_datum_tijd datatype="datetime"
                                                value="2024-01-01T09:18:00+01:00"/>
             <verstrekker>
-               <zorgaanbieder value="d45239e84"
+               <zorgaanbieder value="d47093e84"
                               datatype="reference"/>
             </verstrekker>
             <verstrekte_hoeveelheid>
-               <aantal value="450"/>
+               <aantal value="450">
+                  <adaextension>
+                     <originalUCUM value="450"
+                                   unit="ml"/>
+                     <translation value="450"
+                                  code="233"
+                                  displayName="milliliter"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="233"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
                         displayName="milliliter"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="d45239e64"
+               <farmaceutisch_product value="d47093e64"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -139,7 +168,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <bouwstenen>
-            <farmaceutisch_product id="d45239e64">
+            <farmaceutisch_product id="d47093e64">
                <product_code code="261815"
                              codeSystem="2.16.840.1.113883.2.4.4.7"
                              codeSystemName="G-Standaard HPK"
@@ -153,7 +182,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="WATERSTOFPEROXIDE CONC VOOR MONDSPOELING 30MG/ML"/>
             </farmaceutisch_product>
-            <zorgaanbieder id="d45239e84">
+            <zorgaanbieder id="d47093e84">
                <zorgaanbieder_identificatienummer value="01236578"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Apotheek De Gulle Gaper"/>

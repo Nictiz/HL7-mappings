@@ -1,0 +1,430 @@
+<QURX_IN990113NL xmlns="urn:hl7-org:v3">
+    <id root="1.2.3.9999" extension="msgid-schema-not-parseable-1"/>
+    <creationTime value="20261203085013"/>
+    <versionCode code="NICTIZEd2005-Okt"/>
+    <interactionId root="2.16.840.1.113883.1.6" extension="QURX_IN990113NL"/>
+    <profileId root="2.16.840.1.113883.2.4.3.11.1" extension="810"/>
+    <processingCode code="P"/>
+    <processingModeCode code="T"/>
+    <acceptAckCode code="NE"/>
+    <acknowledgement typeCode="AA">
+        <targetMessage>
+            <id root="1.2.3.9999" extension="target-msgid-schema-not-parseable-1"/>
+        </targetMessage>
+    </acknowledgement>
+    <receiver>
+        <device>
+            <id extension="01234567" root="2.16.840.1.113883.2.4.6.6"/>
+            <!-- EVS van ziekenhuis Medisch Centrum Oost o.b.v. landelijke applicatie ID -->
+        </device>
+    </receiver>
+    <sender>
+        <device>
+            <id extension="1" root="2.16.840.1.113883.2.4.6.6"/>
+            <!-- LSP -->
+        </device>
+    </sender>
+    <ControlActProcess moodCode="EVN">
+        <authorOrPerformer typeCode="AUT">
+            <participant>
+                <AssignedDevice>
+                    <id root="2.16.528.1.1007.3.2" extension="900034281"/>
+                    <id root="2.16.840.1.113883.2.4.6.6" extension="90000001"/>
+                    <Organization>
+                        <id extension="01236578" root="2.16.528.1.1007.3.3"/>
+                        <name>Apotheek De Gulle Gaper</name>
+                        <addr use="WP">
+                            <streetName>Dorpsstraat</streetName>
+                            <houseNumber>12</houseNumber>
+                            <buildingNumberSuffix>A</buildingNumberSuffix>
+                            <postalCode>1234 AA</postalCode>
+                            <city>Ons Dorp</city>
+                        </addr>
+                    </Organization>
+                </AssignedDevice>
+            </participant>
+        </authorOrPerformer>
+        <subject>
+            <MedicationDispenseList>
+                <code code="MEDLIST" codeSystem="2.16.840.1.113883.5.4"/>
+                <subject>
+                    <Patient>
+                        <id root="2.16.840.1.113883.2.4.6.3" extension="900184607"/>
+                        <statusCode code="active"/>
+                        <Person>
+                            <name>
+                                <family>Jansen</family>
+                            </name>
+                            <administrativeGenderCode code="M" codeSystem="2.16.840.1.113883.5.1"/>
+                            <birthTime value="19530626"/>
+                        </Person>
+                    </Patient>
+                </subject>
+                <!-- added component for MP-2282, schema-not-parseable-1 -->
+                <component>
+                    <medicationDispenseEvent>
+                        <id root="1.2.3.999" extension="schema-not-parseable-1"/>
+                        <statusCode code="completed"/>
+                        <effectiveTime value="20260703105003"/>
+                        <quantity value="90">
+                            <translation code="245" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" displayName="st" value="90"/>
+                        </quantity>
+                        <expectedUseTime>
+                            <width value="84" unit="d"/>
+                        </expectedUseTime>
+                        <performer>
+                            <assignedPerson>
+                                <id nullFlavor="MSK"/>
+                            </assignedPerson>
+                        </performer>
+                        <product>
+                            <dispensedMedication>
+                                <MedicationKind>
+                                    <code code="14899337" codeSystem="2.16.840.1.113883.2.4.4.8" displayName="TRAMADOL HCL SANDOZ RETARD TABLET MGA 100MG">
+                                        <translation code="1632108" codeSystem="2.16.840.1.113883.2.4.4.7"/>
+                                        <translation code="50431" codeSystem="2.16.840.1.113883.2.4.4.10"/>
+                                        <translation code="104213" codeSystem="2.16.840.1.113883.2.4.4.1"/>
+                                    </code>
+                                </MedicationKind>
+                                <directTargetOf typeCode="DIR">
+                                    <prescription>
+                                        <id root="1.2.3.999" extension="prescr-schema-not-parseable-1"/>
+                                        <statusCode code="active"/>
+                                        <author>
+                                            <time value="20260703104529"/>
+                                        </author>
+                                    </prescription>
+                                </directTargetOf>
+                                <therapeuticAgentOf>
+                                    <medicationAdministrationRequest>
+                                        <text xmlns:p11="http://www.w3.org/2001/XMLSchema-instance" p11:type="ST">3 maal per dag 1 tablet om 09:00, 15:00, 12:00, ORAAL</text>
+                                        <statusCode code="active"/>
+                                        <effectiveTime xmlns:p11="http://www.w3.org/2001/XMLSchema-instance" p11:type="SXPR_TS">
+                                            <comp p11:type="PIVL_TS" operator="A">
+                                                <period value="0.3333" unit="d"/>
+                                            </comp>
+                                            <comp p11:type="SXPR_TS" operator="A">
+                                                <comp p11:type="PIVL_TS">
+                                                    <phase>
+                                                        <center value="197003010900"/>
+                                                    </phase>
+                                                    <period value="1" unit="d"/>
+                                                </comp>
+                                                <comp p11:type="PIVL_TS">
+                                                    <phase>
+                                                        <center value="197003011200"/>
+                                                    </phase>
+                                                    <period value="1" unit="d"/>
+                                                </comp>
+                                                <comp p11:type="PIVL_TS">
+                                                    <phase>
+                                                        <center value="197003011500"/>
+                                                    </phase>
+                                                    <period value="1" unit="d"/>
+                                                </comp>
+                                            </comp>
+                                        </effectiveTime>
+                                        <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="ORAAL"/>
+                                        <doseQuantity>
+                                            <center value="1">
+                                                <translation code="245" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" displayName="tablet" value="1"/>
+                                            </center>
+                                        </doseQuantity>
+                                    </medicationAdministrationRequest>
+                                </therapeuticAgentOf>
+                            </dispensedMedication>
+                        </product>
+                        <responsibleParty>
+                            <assignedCareProvider>
+                                <id nullFlavor="NI"/>
+                                <representedOrganization>
+                                    <id extension="01236578" root="2.16.528.1.1007.3.3"/>
+                                    <name>Apotheek De Gulle Gaper</name>
+                                    <addr use="WP">
+                                        <streetName>Dorpsstraat</streetName>
+                                        <houseNumber>12</houseNumber>
+                                        <buildingNumberSuffix>A</buildingNumberSuffix>
+                                        <postalCode>1234 AA</postalCode>
+                                        <city>Ons Dorp</city>
+                                    </addr>
+                                </representedOrganization>
+                            </assignedCareProvider>
+                        </responsibleParty>
+                    </medicationDispenseEvent>
+                </component>
+                <!-- added component for MP-2282, alleen-toedieningsweg -->
+                <component>
+                    <medicationDispenseEvent>
+                        <id root="1.2.3.999" extension="alleen-toedieningsweg"/>
+                        <statusCode code="completed"/>
+                        <effectiveTime value="20260703102115"/>
+                        <quantity value="126">
+                            <translation code="245" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" displayName="st" value="126"/>
+                        </quantity>
+                        <expectedUseTime>
+                            <width value="80" unit="d"/>
+                        </expectedUseTime>
+                        <performer>
+                            <assignedPerson>
+                                <id nullFlavor="MSK"/>
+                            </assignedPerson>
+                        </performer>
+                        <product>
+                            <dispensedMedication>
+                                <MedicationKind>
+                                    <code code="14899337" codeSystem="2.16.840.1.113883.2.4.4.8" displayName="TRAMADOL HCL SANDOZ RETARD TABLET MGA 100MG">
+                                        <translation code="1632108" codeSystem="2.16.840.1.113883.2.4.4.7"/>
+                                        <translation code="50431" codeSystem="2.16.840.1.113883.2.4.4.10"/>
+                                        <translation code="104213" codeSystem="2.16.840.1.113883.2.4.4.1"/>
+                                    </code>
+                                </MedicationKind>
+                                <directTargetOf typeCode="DIR">
+                                    <prescription>
+                                        <id root="1.2.3.999" extension="precr-alleen-toedieningsweg"/>
+                                        <statusCode code="active"/>
+                                        <author>
+                                            <time value="20260703101601"/>
+                                        </author>
+                                    </prescription>
+                                </directTargetOf>
+                                <therapeuticAgentOf>
+                                    <medicationAdministrationRequest>
+                                        <text xmlns:p11="http://www.w3.org/2001/XMLSchema-instance" p11:type="ST">1: 1 maal per dag 1 tablet, ORAAL, gedurende 21 dagen2: wacht gedurende 7 dagen3: herhaal</text>
+                                        <statusCode code="active"/>
+                                        <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="ORAAL"/>
+                                    </medicationAdministrationRequest>
+                                </therapeuticAgentOf>
+                            </dispensedMedication>
+                        </product>
+                        <responsibleParty>
+                            <assignedCareProvider>
+                                <id nullFlavor="NI"/>
+                                <representedOrganization>
+                                    <id extension="01236578" root="2.16.528.1.1007.3.3"/>
+                                    <name>Apotheek De Gulle Gaper</name>
+                                    <addr use="WP">
+                                        <streetName>Dorpsstraat</streetName>
+                                        <houseNumber>12</houseNumber>
+                                        <buildingNumberSuffix>A</buildingNumberSuffix>
+                                        <postalCode>1234 AA</postalCode>
+                                        <city>Ons Dorp</city>
+                                    </addr>
+                                </representedOrganization>
+                            </assignedCareProvider>
+                        </responsibleParty>
+                    </medicationDispenseEvent>
+                </component>
+                <!-- added component for MP-2282, alleen-omschrijving -->
+                <component>
+                    <medicationDispenseEvent>
+                        <id root="2.16.840.1.113883.2.4.3.138.2.6.3990192.2" extension="alleen-omschrijving"/>
+                        <statusCode code="completed"/>
+                        <effectiveTime value="20260703102115"/>
+                        <quantity value="250">
+                            <translation code="245" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" displayName="st" value="205"/>
+                        </quantity>
+                        <expectedUseTime>
+                            <width value="181440" unit="min"/>
+                        </expectedUseTime>
+                        <performer>
+                            <assignedPerson>
+                                <id nullFlavor="MSK"/>
+                            </assignedPerson>
+                        </performer>
+                        <product>
+                            <dispensedMedication>
+                                <MedicationKind>
+                                    <code code="14899337" codeSystem="2.16.840.1.113883.2.4.4.8" displayName="TRAMADOL HCL SANDOZ RETARD TABLET MGA 100MG">
+                                        <translation code="1632108" codeSystem="2.16.840.1.113883.2.4.4.7"/>
+                                        <translation code="50431" codeSystem="2.16.840.1.113883.2.4.4.10"/>
+                                        <translation code="104213" codeSystem="2.16.840.1.113883.2.4.4.1"/>
+                                    </code>
+                                </MedicationKind>
+                                <directTargetOf typeCode="DIR">
+                                    <prescription>
+                                        <id root="2.16.840.1.113883.2.4.3.138.2.6.3990192.2" extension="prescr-alleen-omschrijving"/>
+                                        <statusCode code="active"/>
+                                        <author>
+                                            <time value="20260703101601"/>
+                                            <AssignedPerson>
+                                                <id root="2.16.840.1.113883.2.4.6.1" extension="01024789"/>
+                                            </AssignedPerson>
+                                        </author>
+                                    </prescription>
+                                </directTargetOf>
+                                <therapeuticAgentOf>
+                                    <medicationAdministrationRequest>
+                                        <text xmlns:p11="http://www.w3.org/2001/XMLSchema-instance" p11:type="ST">1: 1 maal per dag 1 tablet, ORAAL, gedurende 21 dagen2: wacht gedurende 7 dagen3: herhaal</text>
+                                        <statusCode code="active"/>
+                                    </medicationAdministrationRequest>
+                                </therapeuticAgentOf>
+                            </dispensedMedication>
+                        </product>
+                        <responsibleParty>
+                            <assignedCareProvider>
+                                <id nullFlavor="NI"/>
+                                <representedOrganization>
+                                    <id extension="01236578" root="2.16.528.1.1007.3.3"/>
+                                    <name>Apotheek De Gulle Gaper</name>
+                                    <addr use="WP">
+                                        <streetName>Dorpsstraat</streetName>
+                                        <houseNumber>12</houseNumber>
+                                        <buildingNumberSuffix>A</buildingNumberSuffix>
+                                        <postalCode>1234 AA</postalCode>
+                                        <city>Ons Dorp</city>
+                                    </addr>
+                                </representedOrganization>
+                            </assignedCareProvider>
+                        </responsibleParty>
+                    </medicationDispenseEvent>
+                </component>
+                <!-- added component for MP-2282, toedieningsweg-en-keerdosis -->
+                <component>
+                    <medicationDispenseEvent>
+                        <id root="2.16.840.1.113883.2.4.3.138.2.6.3990192.2" extension="toedieningsweg-en-keerdosis"/>
+                        <statusCode code="completed"/>
+                        <effectiveTime value="20260703102115"/>
+                        <quantity value="300">
+                            <translation code="245" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" displayName="st" value="300"/>
+                        </quantity>
+                        <expectedUseTime>
+                            <width value="181440" unit="min"/>
+                        </expectedUseTime>
+                        <performer>
+                            <assignedPerson>
+                                <id nullFlavor="MSK"/>
+                            </assignedPerson>
+                        </performer>
+                        <product>
+                            <dispensedMedication>
+                                <MedicationKind>
+                                    <code code="14899337" codeSystem="2.16.840.1.113883.2.4.4.8" displayName="TRAMADOL HCL SANDOZ RETARD TABLET MGA 100MG">
+                                        <translation code="1632108" codeSystem="2.16.840.1.113883.2.4.4.7"/>
+                                        <translation code="50431" codeSystem="2.16.840.1.113883.2.4.4.10"/>
+                                        <translation code="104213" codeSystem="2.16.840.1.113883.2.4.4.1"/>
+                                    </code>
+                                </MedicationKind>
+                                <directTargetOf typeCode="DIR">
+                                    <prescription>
+                                        <id root="2.16.840.1.113883.2.4.3.138.2.6.3990192.2" extension="prescr-toedieningsweg-en-keerdosis"/>
+                                        <statusCode code="active"/>
+                                        <author>
+                                            <time value="20260703101601"/>
+                                            <AssignedPerson>
+                                                <id root="2.16.840.1.113883.2.4.6.1" extension="01024789"/>
+                                            </AssignedPerson>
+                                        </author>
+                                    </prescription>
+                                </directTargetOf>
+                                <therapeuticAgentOf>
+                                    <medicationAdministrationRequest>
+                                        <text xmlns:p11="http://www.w3.org/2001/XMLSchema-instance" p11:type="ST">1: 1 maal per dag 1 tablet, ORAAL, gedurende 21 dagen2: wacht gedurende 7 dagen3: herhaal</text>
+                                        <statusCode code="active"/>
+                                        <routeCode code="9" codeSystem="2.16.840.1.113883.2.4.4.9" displayName="ORAAL"/>
+                                        <doseQuantity>
+                                            <center value="1">
+                                                <translation code="245" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" displayName="tablet" value="1"/>
+                                            </center>
+                                        </doseQuantity>
+                                    </medicationAdministrationRequest>
+                                </therapeuticAgentOf>
+                            </dispensedMedication>
+                        </product>
+                        <responsibleParty>
+                            <assignedCareProvider>
+                                <id nullFlavor="NI"/>
+                                <representedOrganization>
+                                    <id extension="01236578" root="2.16.528.1.1007.3.3"/>
+                                    <name>Apotheek De Gulle Gaper</name>
+                                    <addr use="WP">
+                                        <streetName>Dorpsstraat</streetName>
+                                        <houseNumber>12</houseNumber>
+                                        <buildingNumberSuffix>A</buildingNumberSuffix>
+                                        <postalCode>1234 AA</postalCode>
+                                        <city>Ons Dorp</city>
+                                    </addr>
+                                </representedOrganization>
+                            </assignedCareProvider>
+                        </responsibleParty>
+                    </medicationDispenseEvent>
+                </component>
+                <!-- added component for MP-2282, keerdosis-geentoedieningsweg -->
+                <component>
+                    <medicationDispenseEvent>
+                        <id root="2.16.840.1.113883.2.4.3.138.2.6.3990192.2" extension="keerdosis-geentoedieningsweg"/>
+                        <statusCode code="completed"/>
+                        <effectiveTime value="20260703102115"/>
+                        <quantity value="14">
+                            <translation code="245" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" displayName="st" value="14"/>
+                        </quantity>
+                        <expectedUseTime>
+                            <width value="181440" unit="min"/>
+                        </expectedUseTime>
+                        <performer>
+                            <assignedPerson>
+                                <id nullFlavor="MSK"/>
+                            </assignedPerson>
+                        </performer>
+                        <product>
+                            <dispensedMedication>
+                                <MedicationKind>
+                                    <code code="14899337" codeSystem="2.16.840.1.113883.2.4.4.8" displayName="TRAMADOL HCL SANDOZ RETARD TABLET MGA 100MG">
+                                        <translation code="1632108" codeSystem="2.16.840.1.113883.2.4.4.7"/>
+                                        <translation code="50431" codeSystem="2.16.840.1.113883.2.4.4.10"/>
+                                        <translation code="104213" codeSystem="2.16.840.1.113883.2.4.4.1"/>
+                                    </code>
+                                </MedicationKind>
+                                <directTargetOf typeCode="DIR">
+                                    <prescription>
+                                        <id root="2.16.840.1.113883.2.4.3.138.2.6.3990192.2" extension="prescr-keerdosis-geentoedieningsweg"/>
+                                        <statusCode code="active"/>
+                                        <author>
+                                            <time value="20260703101601"/>
+                                            <AssignedPerson>
+                                                <id root="2.16.840.1.113883.2.4.6.1" extension="01024789"/>
+                                            </AssignedPerson>
+                                        </author>
+                                    </prescription>
+                                </directTargetOf>
+                                <therapeuticAgentOf>
+                                    <medicationAdministrationRequest>
+                                        <text xmlns:p11="http://www.w3.org/2001/XMLSchema-instance" p11:type="ST">1: 1 maal per dag 1 tablet, ORAAL, gedurende 21 dagen2: wacht gedurende 7 dagen3: herhaal</text>
+                                        <statusCode code="active"/>
+                                        <doseQuantity>
+                                            <center value="1">
+                                                <translation code="245" codeSystem="2.16.840.1.113883.2.4.4.1.900.2" displayName="tablet" value="1"/>
+                                            </center>
+                                        </doseQuantity>
+                                    </medicationAdministrationRequest>
+                                </therapeuticAgentOf>
+                            </dispensedMedication>
+                        </product>
+                        <responsibleParty>
+                            <assignedCareProvider>
+                                <id nullFlavor="NI"/>
+                                <representedOrganization>
+                                    <id extension="01236578" root="2.16.528.1.1007.3.3"/>
+                                    <name>Apotheek De Gulle Gaper</name>
+                                    <addr use="WP">
+                                        <streetName>Dorpsstraat</streetName>
+                                        <houseNumber>12</houseNumber>
+                                        <buildingNumberSuffix>A</buildingNumberSuffix>
+                                        <postalCode>1234 AA</postalCode>
+                                        <city>Ons Dorp</city>
+                                    </addr>
+                                </representedOrganization>
+                            </assignedCareProvider>
+                        </responsibleParty>
+                    </medicationDispenseEvent>
+                </component>
+            </MedicationDispenseList>
+        </subject>
+        <queryAck>
+            <queryId root="1.2.3.999" extension="queryId-MP2282"/>
+            <queryResponseCode code="OK"/>
+            <resultTotalQuantity value="1"/>
+            <resultCurrentQuantity value="1"/>
+            <resultRemainingQuantity value="0"/>
+        </queryAck>
+    </ControlActProcess>
+</QURX_IN990113NL>

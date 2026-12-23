@@ -49,11 +49,11 @@
                                 value="2024-01-31T23:59:59+01:00"/>
             </gebruiksperiode>
             <voorschrijver>
-               <zorgverlener value="d40060e102"
+               <zorgverlener value="d41888e102"
                              datatype="reference"/>
             </voorschrijver>
             <afgesproken_geneesmiddel>
-               <farmaceutisch_product value="d40060e64"
+               <farmaceutisch_product value="d41888e64"
                                       datatype="reference"/>
             </afgesproken_geneesmiddel>
             <gebruiksinstructie>
@@ -96,22 +96,32 @@
             <verstrekkingsverzoek_datum_tijd datatype="datetime"
                                              value="2024-01-01T12:08:00+01:00"/>
             <auteur>
-               <zorgverlener value="d40060e102"
+               <zorgverlener value="d41888e102"
                              datatype="reference"/>
             </auteur>
             <te_verstrekken_geneesmiddel>
-               <farmaceutisch_product value="d40060e64"
+               <farmaceutisch_product value="d41888e64"
                                       datatype="reference"/>
             </te_verstrekken_geneesmiddel>
             <te_verstrekken_hoeveelheid>
-               <aantal value="100"/>
+               <aantal value="100">
+                  <adaextension>
+                     <originalUCUM value="100"
+                                   unit="g"/>
+                     <translation value="100"
+                                  code="215"
+                                  displayName="gram"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="215"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
                         displayName="gram"/>
             </te_verstrekken_hoeveelheid>
             <beoogd_verstrekker>
-               <zorgaanbieder value="d40060e251"
+               <zorgaanbieder value="d41888e251"
                               datatype="reference"/>
             </beoogd_verstrekker>
             <relatie_medicatieafspraak>
@@ -120,7 +130,7 @@
             </relatie_medicatieafspraak>
          </verstrekkingsverzoek>
          <bouwstenen>
-            <farmaceutisch_product id="d40060e64">
+            <farmaceutisch_product id="d41888e64">
                <product_code code="90000001"
                              codeSystem="2.16.840.1.113883.2.4.3.11.9999.77.90000000.1.1111"
                              codeSystemName="2.16.840.1.113883.2.4.3.11.999.77.90000000.1.1111"
@@ -152,7 +162,7 @@
                   </ingredient>
                </product_specificatie>
             </farmaceutisch_product>
-            <zorgverlener id="d40060e102">
+            <zorgverlener id="d41888e102">
                <zorgverlener_identificatienummer value="000001111"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -179,11 +189,11 @@
                   </telefoonnummers>
                </contactgegevens>
                <zorgaanbieder>
-                  <zorgaanbieder value="d40060e125"
+                  <zorgaanbieder value="d41888e125"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d40060e125">
+            <zorgaanbieder id="d41888e125">
                <zorgaanbieder_identificatienummer value="00001111"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Huisartsenpraktijk Pulver &amp; Partners"/>
@@ -197,7 +207,7 @@
                                displayName="Werkadres"/>
                </adresgegevens>
             </zorgaanbieder>
-            <zorgaanbieder id="d40060e251">
+            <zorgaanbieder id="d41888e251">
                <zorgaanbieder_identificatienummer value="01236578"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Apotheek De Gulle Gaper"/>

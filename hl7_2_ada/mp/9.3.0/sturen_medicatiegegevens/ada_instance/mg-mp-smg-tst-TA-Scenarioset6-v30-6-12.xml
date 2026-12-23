@@ -49,11 +49,11 @@
                                 value="2024-01-22T23:59:59+01:00"/>
             </gebruiksperiode>
             <verstrekker>
-               <zorgaanbieder value="d26045e84"
+               <zorgaanbieder value="d27673e84"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="d26045e64"
+               <farmaceutisch_product value="d27673e64"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
             <gebruiksinstructie>
@@ -67,8 +67,28 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <minimum_waarde value="1"/>
-                           <maximum_waarde value="2"/>
+                           <minimum_waarde value="1">
+                              <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </minimum_waarde>
+                           <maximum_waarde value="2">
+                              <adaextension>
+                                 <originalUCUM value="2"
+                                               unit="1"/>
+                                 <translation value="2"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </maximum_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -80,7 +100,17 @@
                                    codeSystem="2.16.840.1.113883.2.4.4.5"
                                    displayName="Bij hoest"/>
                         <maximale_dosering>
-                           <aantal value="6"/>
+                           <aantal value="6">
+                              <adaextension>
+                                 <originalUCUM value="6"
+                                               unit="1"/>
+                                 <translation value="6"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </aantal>
                            <eenheid code="245"
                                     displayName="stuk"
                                     codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
@@ -98,7 +128,7 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <bouwstenen>
-            <farmaceutisch_product id="d26045e64">
+            <farmaceutisch_product id="d27673e64">
                <product_code code="874965"
                              codeSystem="2.16.840.1.113883.2.4.4.7"
                              codeSystemName="G-Standaard HPK"
@@ -112,7 +142,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="CODEINE TABLET 10MG (FOSFAAT)"/>
             </farmaceutisch_product>
-            <zorgaanbieder id="d26045e84">
+            <zorgaanbieder id="d27673e84">
                <zorgaanbieder_identificatienummer value="01236578"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Apotheek De Gulle Gaper"/>

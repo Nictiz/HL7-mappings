@@ -57,14 +57,14 @@
                               root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
             </relatie_medicatieafspraak>
             <voorschrijver>
-               <zorgverlener value="d35609e81"
+               <zorgverlener value="d37370e81"
                              datatype="reference"/>
             </voorschrijver>
             <reden_wijzigen_of_staken code="62014003"
                                       codeSystem="2.16.840.1.113883.6.96"
                                       displayName="ongewenste reactie op medicatie en/of drugs"/>
             <afgesproken_geneesmiddel>
-               <farmaceutisch_product value="d35609e67"
+               <farmaceutisch_product value="d37370e67"
                                       datatype="reference"/>
             </afgesproken_geneesmiddel>
             <gebruiksinstructie>
@@ -78,7 +78,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="1"/>
+                           <nominale_waarde value="1">
+                              <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -109,7 +119,7 @@
             </gebruiksinstructie>
          </medicatieafspraak>
          <bouwstenen>
-            <farmaceutisch_product id="d35609e67">
+            <farmaceutisch_product id="d37370e67">
                <product_code code="15814"
                              codeSystem="2.16.840.1.113883.2.4.4.10"
                              codeSystemName="G-Standaard PRK"
@@ -119,7 +129,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="TEMAZEPAM CAPSULE 20MG"/>
             </farmaceutisch_product>
-            <zorgverlener id="d35609e81">
+            <zorgverlener id="d37370e81">
                <zorgverlener_identificatienummer value="000001112"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -146,11 +156,11 @@
                   </telefoonnummers>
                </contactgegevens>
                <zorgaanbieder>
-                  <zorgaanbieder value="d35609e104"
+                  <zorgaanbieder value="d37370e104"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d35609e104">
+            <zorgaanbieder id="d37370e104">
                <zorgaanbieder_identificatienummer value="00001111"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Huisartsenpraktijk Pulver &amp; Partners"/>

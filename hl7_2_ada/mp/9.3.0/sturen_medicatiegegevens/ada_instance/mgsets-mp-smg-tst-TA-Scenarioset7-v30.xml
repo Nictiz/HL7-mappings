@@ -49,11 +49,11 @@
                                 value="2024-02-01T23:59:59+01:00"/>
             </gebruiksperiode>
             <verstrekker>
-               <zorgaanbieder value="d33878e127"
+               <zorgaanbieder value="d35616e127"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="d33878e64"
+               <farmaceutisch_product value="d35616e64"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
             <gebruiksinstructie>
@@ -92,11 +92,11 @@
                                 value="2024-03-11T23:59:59+01:00"/>
             </gebruiksperiode>
             <verstrekker>
-               <zorgaanbieder value="d33878e127"
+               <zorgaanbieder value="d35616e127"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="d33878e236"
+               <farmaceutisch_product value="d35616e236"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
             <gebruiksinstructie>
@@ -118,9 +118,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="1"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -150,11 +149,11 @@
                                 value="2024-01-31T23:59:59+01:00"/>
             </gebruiksperiode>
             <verstrekker>
-               <zorgaanbieder value="d33878e127"
+               <zorgaanbieder value="d35616e127"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="d33878e390"
+               <farmaceutisch_product value="d35616e390"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
             <gebruiksinstructie>
@@ -176,9 +175,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="1"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -208,11 +206,11 @@
                            unit="week"/>
             </gebruiksperiode>
             <verstrekker>
-               <zorgaanbieder value="d33878e127"
+               <zorgaanbieder value="d35616e127"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="d33878e544"
+               <farmaceutisch_product value="d35616e544"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
             <gebruiksinstructie>
@@ -226,7 +224,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="1"/>
+                           <nominale_waarde value="1">
+                              <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -243,9 +251,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="1"/>
                                  <period value="3"/>
                                  <periodUnit value="wk"/>
@@ -262,7 +269,7 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <bouwstenen>
-            <farmaceutisch_product id="d33878e64">
+            <farmaceutisch_product id="d35616e64">
                <product_code code="OTH"
                              codeSystem="2.16.840.1.113883.5.1008"
                              displayName="overig"/>
@@ -315,7 +322,7 @@
                   </ingredient>
                </product_specificatie>
             </farmaceutisch_product>
-            <farmaceutisch_product id="d33878e236">
+            <farmaceutisch_product id="d35616e236">
                <product_code code="OTH"
                              codeSystem="2.16.840.1.113883.5.1008"
                              displayName="overig"/>
@@ -346,7 +353,7 @@
                   </ingredient>
                </product_specificatie>
             </farmaceutisch_product>
-            <farmaceutisch_product id="d33878e390">
+            <farmaceutisch_product id="d35616e390">
                <product_code code="90000001"
                              codeSystem="2.16.840.1.113883.2.4.3.11.9999.77.90000000.1.1111"
                              codeSystemName="2.16.840.1.113883.2.4.3.11.999.77.90000000.1.1111"
@@ -378,7 +385,7 @@
                   </ingredient>
                </product_specificatie>
             </farmaceutisch_product>
-            <farmaceutisch_product id="d33878e544">
+            <farmaceutisch_product id="d35616e544">
                <product_code code="OTH"
                              codeSystem="2.16.840.1.113883.5.1008"
                              displayName="overig"/>
@@ -387,7 +394,7 @@
                   <omschrijving value="Titel: Jemperli (Dostarlimab-gxly) 500 mg/10 mL"/>
                </product_specificatie>
             </farmaceutisch_product>
-            <zorgaanbieder id="d33878e127">
+            <zorgaanbieder id="d35616e127">
                <zorgaanbieder_identificatienummer value="01236578"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Apotheek De Gulle Gaper"/>

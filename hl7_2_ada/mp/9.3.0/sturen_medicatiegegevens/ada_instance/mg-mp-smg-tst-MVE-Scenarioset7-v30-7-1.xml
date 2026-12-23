@@ -43,18 +43,28 @@
             <medicatieverstrekkings_datum_tijd datatype="datetime"
                                                value="2024-01-01T13:00:00+01:00"/>
             <verstrekker>
-               <zorgaanbieder value="d24139e118"
+               <zorgaanbieder value="d25732e118"
                               datatype="reference"/>
             </verstrekker>
             <verstrekte_hoeveelheid>
-               <aantal value="50"/>
+               <aantal value="50">
+                  <adaextension>
+                     <originalUCUM value="50"
+                                   unit="ml"/>
+                     <translation value="50"
+                                  code="233"
+                                  displayName="milliliter"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="233"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
                         displayName="milliliter"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="d24139e57"
+               <farmaceutisch_product value="d25732e57"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -63,7 +73,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <bouwstenen>
-            <farmaceutisch_product id="d24139e57">
+            <farmaceutisch_product id="d25732e57">
                <product_code code="OTH"
                              codeSystem="2.16.840.1.113883.5.1008"
                              displayName="overig"/>
@@ -116,7 +126,7 @@
                   </ingredient>
                </product_specificatie>
             </farmaceutisch_product>
-            <zorgaanbieder id="d24139e118">
+            <zorgaanbieder id="d25732e118">
                <zorgaanbieder_identificatienummer value="01236578"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Apotheek De Gulle Gaper"/>

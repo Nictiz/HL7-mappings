@@ -50,11 +50,11 @@
                <criterium value="Dag 1 tot en met dag 3 na knieoperatie"/>
             </gebruiksperiode>
             <verstrekker>
-               <zorgaanbieder value="d42649e84"
+               <zorgaanbieder value="d44458e84"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="d42649e64"
+               <farmaceutisch_product value="d44458e64"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
             <gebruiksinstructie>
@@ -68,7 +68,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="1"/>
+                           <nominale_waarde value="1">
+                              <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              displayName="Stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="Stuk"
@@ -86,9 +96,8 @@
                                      datatype="time"/>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <timeOfDay value="08:00:00"/>
                                  <timeOfDay value="12:00:00"/>
                                  <timeOfDay value="17:00:00"/>
@@ -116,18 +125,28 @@
             <medicatieverstrekkings_datum_tijd datatype="datetime"
                                                value="2023-12-20T13:35:00+01:00"/>
             <verstrekker>
-               <zorgaanbieder value="d42649e84"
+               <zorgaanbieder value="d44458e84"
                               datatype="reference"/>
             </verstrekker>
             <verstrekte_hoeveelheid>
-               <aantal value="12"/>
+               <aantal value="12">
+                  <adaextension>
+                     <originalUCUM value="12"
+                                   unit="1"/>
+                     <translation value="12"
+                                  code="245"
+                                  displayName="Stuk"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
                         displayName="Stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="d42649e64"
+               <farmaceutisch_product value="d44458e64"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -136,7 +155,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <bouwstenen>
-            <farmaceutisch_product id="d42649e64">
+            <farmaceutisch_product id="d44458e64">
                <product_code code="2189577"
                              codeSystem="2.16.840.1.113883.2.4.4.7"
                              codeSystemName="G-Standaard HPK"
@@ -150,7 +169,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="PARACETAMOL TABLET 1000MG"/>
             </farmaceutisch_product>
-            <zorgaanbieder id="d42649e84">
+            <zorgaanbieder id="d44458e84">
                <zorgaanbieder_identificatienummer value="01236578"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Apotheek De Gulle Gaper"/>

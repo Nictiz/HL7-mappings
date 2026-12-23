@@ -50,11 +50,11 @@
                                 nullFlavor="NI"/>
             </gebruiksperiode>
             <voorschrijver>
-               <zorgverlener value="d41124e81"
+               <zorgverlener value="d42968e81"
                              datatype="reference"/>
             </voorschrijver>
             <afgesproken_geneesmiddel>
-               <farmaceutisch_product value="d41124e67"
+               <farmaceutisch_product value="d42968e67"
                                       datatype="reference"/>
             </afgesproken_geneesmiddel>
             <gebruiksinstructie>
@@ -135,22 +135,32 @@
             <verstrekkingsverzoek_datum_tijd datatype="datetime"
                                              value="2024-01-01T08:00:00+01:00"/>
             <auteur>
-               <zorgverlener value="d41124e81"
+               <zorgverlener value="d42968e81"
                              datatype="reference"/>
             </auteur>
             <te_verstrekken_geneesmiddel>
-               <farmaceutisch_product value="d41124e67"
+               <farmaceutisch_product value="d42968e67"
                                       datatype="reference"/>
             </te_verstrekken_geneesmiddel>
             <te_verstrekken_hoeveelheid>
-               <aantal value="200"/>
+               <aantal value="200">
+                  <adaextension>
+                     <originalUCUM value="200"
+                                   unit="ml"/>
+                     <translation value="200"
+                                  code="233"
+                                  displayName="ml"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="233"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
                         displayName="ml"/>
             </te_verstrekken_hoeveelheid>
             <beoogd_verstrekker>
-               <zorgaanbieder value="d41124e258"
+               <zorgaanbieder value="d42968e258"
                               datatype="reference"/>
             </beoogd_verstrekker>
             <relatie_medicatieafspraak>
@@ -159,7 +169,7 @@
             </relatie_medicatieafspraak>
          </verstrekkingsverzoek>
          <bouwstenen>
-            <farmaceutisch_product id="d41124e67">
+            <farmaceutisch_product id="d42968e67">
                <product_code code="31402"
                              codeSystem="2.16.840.1.113883.2.4.4.10"
                              codeSystemName="G-Standaard PRK"
@@ -169,7 +179,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="KOOLTEER/LEVOMENTHOL SHAMPOO 75/15MG/G"/>
             </farmaceutisch_product>
-            <zorgverlener id="d41124e81">
+            <zorgverlener id="d42968e81">
                <zorgverlener_identificatienummer value="000001111"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -196,11 +206,11 @@
                   </telefoonnummers>
                </contactgegevens>
                <zorgaanbieder>
-                  <zorgaanbieder value="d41124e104"
+                  <zorgaanbieder value="d42968e104"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d41124e104">
+            <zorgaanbieder id="d42968e104">
                <zorgaanbieder_identificatienummer value="00001111"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Huisartsenpraktijk Pulver &amp; Partners"/>
@@ -214,7 +224,7 @@
                                displayName="Werkadres"/>
                </adresgegevens>
             </zorgaanbieder>
-            <zorgaanbieder id="d41124e258">
+            <zorgaanbieder id="d42968e258">
                <zorgaanbieder_identificatienummer value="01236578"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Apotheek De Gulle Gaper"/>

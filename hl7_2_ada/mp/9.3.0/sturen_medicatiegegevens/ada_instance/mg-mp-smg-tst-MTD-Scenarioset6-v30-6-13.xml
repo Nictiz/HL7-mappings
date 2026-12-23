@@ -41,7 +41,7 @@
             <medicamenteuze_behandeling_id value="MBH_300_toedieningssnelheid-tmgs"
                                            root="2.16.840.1.113883.2.4.3.11.999.77.1.1"/>
             <toedienings_product>
-               <farmaceutisch_product value="d23584e77"
+               <farmaceutisch_product value="d25167e77"
                                       datatype="reference"/>
             </toedienings_product>
             <registratie_datum_tijd datatype="datetime"
@@ -49,7 +49,17 @@
             <toedienings_datum_tijd datatype="datetime"
                                     value="2024-01-01T11:49:39+01:00"/>
             <toegediende_hoeveelheid>
-               <aantal value="100"/>
+               <aantal value="100">
+                  <adaextension>
+                     <originalUCUM value="100"
+                                   unit="ml"/>
+                     <translation value="100"
+                                  code="233"
+                                  displayName="milliliter"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="233"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
@@ -83,13 +93,13 @@
             </relatie_toedieningsafspraak>
             <toediener>
                <zorgverlener>
-                  <zorgverlener value="d23584e93"
+                  <zorgverlener value="d25167e93"
                                 datatype="reference"/>
                </zorgverlener>
             </toediener>
          </medicatietoediening>
          <bouwstenen>
-            <farmaceutisch_product id="d23584e77">
+            <farmaceutisch_product id="d25167e77">
                <product_code code="2554771"
                              codeSystem="2.16.840.1.113883.2.4.4.7"
                              codeSystemName="G-Standaard HPK"
@@ -103,7 +113,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="MORFINE INFVLST 5MG/ML CAS 100ML"/>
             </farmaceutisch_product>
-            <zorgverlener id="d23584e93">
+            <zorgverlener id="d25167e93">
                <zorgverlener_identificatienummer value="000001111"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -119,11 +129,11 @@
                             codeSystemVersion="2020-10-23T00:00:00"
                             displayName="Huisartsen, niet nader gespecificeerd"/>
                <zorgaanbieder>
-                  <zorgaanbieder value="d23584e114"
+                  <zorgaanbieder value="d25167e114"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d23584e114">
+            <zorgaanbieder id="d25167e114">
                <zorgaanbieder_identificatienummer value="00001111"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Huisartsenpraktijk Pulver &amp; Partners"/>

@@ -56,11 +56,11 @@
                               root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
             </relatie_medicatieafspraak>
             <voorschrijver>
-               <zorgverlener value="d35001e78"
+               <zorgverlener value="d36754e78"
                              datatype="reference"/>
             </voorschrijver>
             <afgesproken_geneesmiddel>
-               <farmaceutisch_product value="d35001e64"
+               <farmaceutisch_product value="d36754e64"
                                       datatype="reference"/>
             </afgesproken_geneesmiddel>
             <gebruiksinstructie>
@@ -78,7 +78,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="4"/>
+                           <nominale_waarde value="4">
+                              <adaextension>
+                                 <originalUCUM value="4"
+                                               unit="1"/>
+                                 <translation value="4"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -94,14 +104,6 @@
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
                                           xmlns="http://hl7.org/fhir">
-                              <modifierExtension url="http://nictiz.nl/fhir/StructureDefinition/ext-InstructionsForUse.RepeatPeriodCyclicalSchedule">
-                                 <valueDuration>
-                                    <value value="21"/>
-                                    <unit value="dag"/>
-                                    <system value="http://unitsofmeasure.org"/>
-                                    <code value="d"/>
-                                 </valueDuration>
-                              </modifierExtension>
                               <repeat>
                                  <extension url="http://hl7.org/fhir/StructureDefinition/timing-exact">
                                     <valueBoolean value="true"/>
@@ -140,14 +142,14 @@
                               root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
             </relatie_medicatieafspraak>
             <voorschrijver>
-               <zorgverlener value="d35001e78"
+               <zorgverlener value="d36754e78"
                              datatype="reference"/>
             </voorschrijver>
             <reden_wijzigen_of_staken code="58848006"
                                       codeSystem="2.16.840.1.113883.6.96"
                                       displayName="gebrek aan geneesmiddeleffect"/>
             <afgesproken_geneesmiddel>
-               <farmaceutisch_product value="d35001e64"
+               <farmaceutisch_product value="d36754e64"
                                       datatype="reference"/>
             </afgesproken_geneesmiddel>
             <gebruiksinstructie>
@@ -165,7 +167,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="5"/>
+                           <nominale_waarde value="5">
+                              <adaextension>
+                                 <originalUCUM value="5"
+                                               unit="1"/>
+                                 <translation value="5"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -181,14 +193,6 @@
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
                                           xmlns="http://hl7.org/fhir">
-                              <modifierExtension url="http://nictiz.nl/fhir/StructureDefinition/ext-InstructionsForUse.RepeatPeriodCyclicalSchedule">
-                                 <valueDuration>
-                                    <value value="21"/>
-                                    <unit value="dag"/>
-                                    <system value="http://unitsofmeasure.org"/>
-                                    <code value="d"/>
-                                 </valueDuration>
-                              </modifierExtension>
                               <repeat>
                                  <extension url="http://hl7.org/fhir/StructureDefinition/timing-exact">
                                     <valueBoolean value="true"/>
@@ -217,11 +221,11 @@
             <verstrekkingsverzoek_datum_tijd datatype="datetime"
                                              value="2024-01-21T07:20:00+01:00"/>
             <auteur>
-               <zorgverlener value="d35001e78"
+               <zorgverlener value="d36754e78"
                              datatype="reference"/>
             </auteur>
             <te_verstrekken_geneesmiddel>
-               <farmaceutisch_product value="d35001e64"
+               <farmaceutisch_product value="d36754e64"
                                       datatype="reference"/>
             </te_verstrekken_geneesmiddel>
             <aantal_herhalingen value="5"/>
@@ -230,7 +234,7 @@
                            unit="dag"/>
             </verbruiksperiode>
             <beoogd_verstrekker>
-               <zorgaanbieder value="d35001e462"
+               <zorgaanbieder value="d36754e462"
                               datatype="reference"/>
             </beoogd_verstrekker>
             <relatie_medicatieafspraak>
@@ -239,7 +243,7 @@
             </relatie_medicatieafspraak>
          </verstrekkingsverzoek>
          <bouwstenen>
-            <farmaceutisch_product id="d35001e64">
+            <farmaceutisch_product id="d36754e64">
                <product_code code="59366"
                              codeSystem="2.16.840.1.113883.2.4.4.10"
                              codeSystemName="G-Standaard PRK"
@@ -249,7 +253,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="CAPECITABINE TABLET FO 500MG"/>
             </farmaceutisch_product>
-            <zorgverlener id="d35001e78">
+            <zorgverlener id="d36754e78">
                <zorgverlener_identificatienummer value="000001111"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -276,11 +280,11 @@
                   </telefoonnummers>
                </contactgegevens>
                <zorgaanbieder>
-                  <zorgaanbieder value="d35001e101"
+                  <zorgaanbieder value="d36754e101"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d35001e101">
+            <zorgaanbieder id="d36754e101">
                <zorgaanbieder_identificatienummer value="00001111"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Huisartsenpraktijk Pulver &amp; Partners"/>
@@ -294,7 +298,7 @@
                                displayName="Werkadres"/>
                </adresgegevens>
             </zorgaanbieder>
-            <zorgaanbieder id="d35001e462">
+            <zorgaanbieder id="d36754e462">
                <zorgaanbieder_identificatienummer value="01236578"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Apotheek De Gulle Gaper"/>

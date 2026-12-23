@@ -50,7 +50,7 @@
             <medicamenteuze_behandeling_id value="MBH_300_adhoctoediening-tmgs"
                                            root="2.16.840.1.113883.2.4.3.11.999.77.1.1"/>
             <toedienings_product>
-               <farmaceutisch_product value="d23014e77"
+               <farmaceutisch_product value="d24587e77"
                                       datatype="reference"/>
             </toedienings_product>
             <registratie_datum_tijd datatype="datetime"
@@ -58,7 +58,17 @@
             <toedienings_datum_tijd datatype="datetime"
                                     value="2023-12-27T13:05:33+01:00"/>
             <toegediende_hoeveelheid>
-               <aantal value="1"/>
+               <aantal value="1">
+                  <adaextension>
+                     <originalUCUM value="1"
+                                   unit="1"/>
+                     <translation value="1"
+                                  code="245"
+                                  displayName="stuk"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
@@ -70,13 +80,13 @@
                             displayName="Intramusculair"/>
             <toediener>
                <zorgverlener>
-                  <zorgverlener value="d23014e93"
+                  <zorgverlener value="d24587e93"
                                 datatype="reference"/>
                </zorgverlener>
             </toediener>
          </medicatietoediening>
          <bouwstenen>
-            <farmaceutisch_product id="d23014e77">
+            <farmaceutisch_product id="d24587e77">
                <product_code code="786993"
                              codeSystem="2.16.840.1.113883.2.4.4.7"
                              codeSystemName="G-Standaard HPK"
@@ -90,7 +100,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="ADRENALINE INJVLST 1MG/ML"/>
             </farmaceutisch_product>
-            <zorgverlener id="d23014e93">
+            <zorgverlener id="d24587e93">
                <zorgverlener_identificatienummer value="222220000"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -105,11 +115,11 @@
                             codeSystemVersion="2020-10-23T00:00:00"
                             displayName="Verpleegkundigen, niet nader gespecificeerd"/>
                <zorgaanbieder>
-                  <zorgaanbieder value="d23014e111"
+                  <zorgaanbieder value="d24587e111"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d23014e111">
+            <zorgaanbieder id="d24587e111">
                <zorgaanbieder_identificatienummer value="11110000"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Thuiszorg Om en Bij"/>

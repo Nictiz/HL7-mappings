@@ -49,11 +49,11 @@
                                 value="2024-01-04T23:59:59+01:00"/>
             </gebruiksperiode>
             <verstrekker>
-               <zorgaanbieder value="d42404e84"
+               <zorgaanbieder value="d44209e84"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="d42404e64"
+               <farmaceutisch_product value="d44209e64"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
             <gebruiksinstructie>
@@ -67,7 +67,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="0.6"/>
+                           <nominale_waarde value="0.6">
+                              <adaextension>
+                                 <originalUCUM value="0.6"
+                                               unit="ml"/>
+                                 <translation value="0.6"
+                                              code="233"
+                                              displayName="milliliter"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="233"
                                  displayName="milliliter"
@@ -79,9 +89,8 @@
                                      datatype="time"/>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <timeOfDay value="12:00:00"/>
                               </repeat>
                            </effectiveTime>
@@ -103,18 +112,28 @@
             <medicatieverstrekkings_datum_tijd datatype="datetime"
                                                value="2023-12-31T10:10:00+01:00"/>
             <verstrekker>
-               <zorgaanbieder value="d42404e84"
+               <zorgaanbieder value="d44209e84"
                               datatype="reference"/>
             </verstrekker>
             <verstrekte_hoeveelheid>
-               <aantal value="5"/>
+               <aantal value="5">
+                  <adaextension>
+                     <originalUCUM value="5"
+                                   unit="1"/>
+                     <translation value="5"
+                                  code="245"
+                                  displayName="stuk"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
                         displayName="stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="d42404e64"
+               <farmaceutisch_product value="d44209e64"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -123,7 +142,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <bouwstenen>
-            <farmaceutisch_product id="d42404e64">
+            <farmaceutisch_product id="d44209e64">
                <product_code code="1184601"
                              codeSystem="2.16.840.1.113883.2.4.4.7"
                              codeSystemName="G-Standaard HPK"
@@ -137,7 +156,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="NADROPARINE INJVLST 19000IE/ML"/>
             </farmaceutisch_product>
-            <zorgaanbieder id="d42404e84">
+            <zorgaanbieder id="d44209e84">
                <zorgaanbieder_identificatienummer value="01236578"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Apotheek De Gulle Gaper"/>

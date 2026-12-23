@@ -49,11 +49,11 @@
                            unit="week"/>
             </gebruiksperiode>
             <verstrekker>
-               <zorgaanbieder value="d41684e84"
+               <zorgaanbieder value="d43478e84"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="d41684e64"
+               <farmaceutisch_product value="d43478e64"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
             <gebruiksinstructie>
@@ -71,7 +71,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="4"/>
+                           <nominale_waarde value="4">
+                              <adaextension>
+                                 <originalUCUM value="4"
+                                               unit="1"/>
+                                 <translation value="4"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -86,17 +96,8 @@
                         <is_flexibel value="false"/>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <modifierExtension url="http://nictiz.nl/fhir/StructureDefinition/ext-InstructionsForUse.RepeatPeriodCyclicalSchedule">
-                                 <valueDuration>
-                                    <value value="21"/>
-                                    <unit value="dag"/>
-                                    <system value="http://unitsofmeasure.org"/>
-                                    <code value="d"/>
-                                 </valueDuration>
-                              </modifierExtension>
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <extension url="http://hl7.org/fhir/StructureDefinition/timing-exact">
                                     <valueBoolean value="true"/>
                                  </extension>
@@ -128,18 +129,28 @@
             <medicatieverstrekkings_datum_tijd datatype="datetime"
                                                value="2024-01-01T08:30:00+01:00"/>
             <verstrekker>
-               <zorgaanbieder value="d41684e84"
+               <zorgaanbieder value="d43478e84"
                               datatype="reference"/>
             </verstrekker>
             <verstrekte_hoeveelheid>
-               <aantal value="112"/>
+               <aantal value="112">
+                  <adaextension>
+                     <originalUCUM value="112"
+                                   unit="1"/>
+                     <translation value="112"
+                                  code="245"
+                                  displayName="stuk"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
                         displayName="stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="d41684e64"
+               <farmaceutisch_product value="d43478e64"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <verbruiksduur value="21"
@@ -150,7 +161,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <bouwstenen>
-            <farmaceutisch_product id="d41684e64">
+            <farmaceutisch_product id="d43478e64">
                <product_code code="3060195"
                              codeSystem="2.16.840.1.113883.2.4.4.7"
                              codeSystemName="G-Standaard HPK"
@@ -164,7 +175,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="CAPECITABINE TABLET FO 500MG"/>
             </farmaceutisch_product>
-            <zorgaanbieder id="d41684e84">
+            <zorgaanbieder id="d43478e84">
                <zorgaanbieder_identificatienummer value="01236578"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Apotheek De Gulle Gaper"/>

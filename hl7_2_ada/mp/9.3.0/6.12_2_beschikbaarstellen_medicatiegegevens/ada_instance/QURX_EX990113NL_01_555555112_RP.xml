@@ -1,3 +1,4 @@
+<!--Generated from HL7v3 verstrekkingenlijst 6.12 xml with message id (QURX_IN990113NL/id) root: 2.16.840.1.113883.2.4.6.6.1.1 and extension: 555555112.-->
 <adaxml xsi:noNamespaceSchemaLocation="../../beschikbaarstellen_medicatiegegevens/ada_schemas/ada_beschikbaarstellen_medicatiegegevens.xsd"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
    <meta status="new"
@@ -45,30 +46,30 @@
                       codeSystem="2.16.840.1.113883.5.1"/>
          </patient>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.840.1.113883.2.4.3.11.999.77.373784005.1"
                            value="38129f10-100a-11e5-b939-0800200c9a66"/>
             <medicamenteuze_behandeling_id value="1046764"
                                            root="2.16.840.1.113883.2.4.3.11.61.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2007-12-08"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e551f34-972e-11f1-1274-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3e551eff-972e-11f1-1274-020000000000"
+               <farmaceutisch_product value="uuid-575a4e35-6a99-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="Gebruik bekend"/>
-               <toedieningsweg code="NI"
-                               codeSystem="2.16.840.1.113883.5.1008"
-                               displayName="geen informatie"/>
-               <doseerinstructie>
-                  <dosering>
-                     <toedieningsschema/>
-                  </dosering>
-               </doseerinstructie>
+               <!--mp9-doseerinstructie-from-mp612-freq-->
+               <aanvullende_instructie code="OTH"
+                                       codeSystem="2.16.840.1.113883.5.1008"
+                                       displayName="overig"
+                                       originalText="Gebruik bekend"/>
             </gebruiksinstructie>
             <relatie_medicatieafspraak>
                <identificatie value="0000007844"
@@ -76,6 +77,7 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.840.1.113883.2.4.3.11.999.77.373784005.1"
                            value="38129f10-100a-11e5-b939-0800200c9a66"/>
             <medicamenteuze_behandeling_id value="1046764"
@@ -85,17 +87,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2007-12-08"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e551f34-972e-11f1-1274-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="2"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="2">
+                  <adaextension>
+                     <originalUCUM value="2"
+                                   unit="1"/>
+                     <translation value="2"
+                                  code="245"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Stuk"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3e551eff-972e-11f1-1274-020000000000"
+               <farmaceutisch_product value="uuid-575a4e35-6a99-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -104,7 +118,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <bouwstenen>
-            <farmaceutisch_product id="uuid-3e551eff-972e-11f1-1274-020000000000">
+            <farmaceutisch_product id="uuid-575a4e35-6a99-11ec-0000-020000000000">
                <product_code code="14234785"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              codeSystemName="G-Standaard Artikel"
@@ -114,7 +128,7 @@
                <product_code code="9954"
                              codeSystem="2.16.840.1.113883.2.4.4.1"/>
             </farmaceutisch_product>
-            <zorgaanbieder id="uuid-3e551f34-972e-11f1-1274-020000000000">
+            <zorgaanbieder id="uuid-5880bc6a-6b60-11ec-0000-020000000000">
                <zorgaanbieder_identificatienummer value="01234567"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam nullFlavor="NI"/>
