@@ -49,11 +49,11 @@
                                 value="2024-01-29T23:59:59+01:00"/>
             </gebruiksperiode>
             <voorschrijver>
-               <zorgverlener value="d20232e78"
+               <zorgverlener value="d21755e78"
                              datatype="reference"/>
             </voorschrijver>
             <afgesproken_geneesmiddel>
-               <farmaceutisch_product value="d20232e64"
+               <farmaceutisch_product value="d21755e64"
                                       datatype="reference"/>
             </afgesproken_geneesmiddel>
             <gebruiksinstructie>
@@ -75,8 +75,28 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <minimum_waarde value="10"/>
-                           <maximum_waarde value="15"/>
+                           <minimum_waarde value="10">
+                              <adaextension>
+                                 <originalUCUM value="10"
+                                               unit="ml"/>
+                                 <translation value="10"
+                                              code="233"
+                                              displayName="milliliter"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </minimum_waarde>
+                           <maximum_waarde value="15">
+                              <adaextension>
+                                 <originalUCUM value="15"
+                                               unit="ml"/>
+                                 <translation value="15"
+                                              code="233"
+                                              displayName="milliliter"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </maximum_waarde>
                         </aantal>
                         <eenheid code="233"
                                  displayName="milliliter"
@@ -93,9 +113,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="2"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -108,7 +127,7 @@
             </gebruiksinstructie>
          </medicatieafspraak>
          <bouwstenen>
-            <farmaceutisch_product id="d20232e64">
+            <farmaceutisch_product id="d21755e64">
                <product_code code="72664"
                              codeSystem="2.16.840.1.113883.2.4.4.10"
                              codeSystemName="G-Standaard PRK"
@@ -118,7 +137,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="WATERSTOFPEROXIDE CONC VOOR MONDSPOELING 30MG/ML"/>
             </farmaceutisch_product>
-            <zorgverlener id="d20232e78">
+            <zorgverlener id="d21755e78">
                <zorgverlener_identificatienummer value="000001111"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -134,11 +153,11 @@
                             codeSystemVersion="2020-10-23T00:00:00"
                             displayName="Huisartsen, niet nader gespecificeerd"/>
                <zorgaanbieder>
-                  <zorgaanbieder value="d20232e99"
+                  <zorgaanbieder value="d21755e99"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d20232e99">
+            <zorgaanbieder id="d21755e99">
                <zorgaanbieder_identificatienummer value="00001111"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Huisartsenpraktijk Pulver &amp; Partners"/>

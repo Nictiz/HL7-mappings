@@ -51,7 +51,7 @@
                                 value="2024-01-08T15:00:00+01:00"/>
             </gebruiksperiode>
             <gebruiksproduct>
-               <farmaceutisch_product value="d22370e62"
+               <farmaceutisch_product value="d23932e62"
                                       datatype="reference"/>
             </gebruiksproduct>
             <gebruiksinstructie>
@@ -61,7 +61,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="1"/>
+                           <nominale_waarde value="1">
+                              <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -78,9 +88,8 @@
                         <is_flexibel value="false"/>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <extension url="http://hl7.org/fhir/StructureDefinition/timing-exact">
                                     <valueBoolean value="true"/>
                                  </extension>
@@ -99,7 +108,7 @@
                               root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
             </relatie_medicatieafspraak>
             <voorschrijver>
-               <zorgverlener value="d22370e208"
+               <zorgverlener value="d23932e208"
                              datatype="reference"/>
             </voorschrijver>
             <informant>
@@ -107,13 +116,13 @@
             </informant>
             <auteur>
                <auteur_is_zorgverlener>
-                  <zorgverlener value="d22370e208"
+                  <zorgverlener value="d23932e208"
                                 datatype="reference"/>
                </auteur_is_zorgverlener>
             </auteur>
          </medicatiegebruik>
          <bouwstenen>
-            <farmaceutisch_product id="d22370e62">
+            <farmaceutisch_product id="d23932e62">
                <product_code code="1090"
                              codeSystem="2.16.840.1.113883.2.4.4.10"
                              codeSystemName="G-Standaard PRK"
@@ -123,7 +132,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="METFORMINE 500MG TABLET"/>
             </farmaceutisch_product>
-            <zorgverlener id="d22370e208">
+            <zorgverlener id="d23932e208">
                <zorgverlener_identificatienummer value="000001111"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -139,11 +148,11 @@
                             codeSystemVersion="2020-10-23T00:00:00"
                             displayName="Huisartsen, niet nader gespecificeerd"/>
                <zorgaanbieder>
-                  <zorgaanbieder value="d22370e229"
+                  <zorgaanbieder value="d23932e229"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d22370e229">
+            <zorgaanbieder id="d23932e229">
                <zorgaanbieder_identificatienummer value="00001111"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Huisartsenpraktijk Pulver &amp; Partners"/>

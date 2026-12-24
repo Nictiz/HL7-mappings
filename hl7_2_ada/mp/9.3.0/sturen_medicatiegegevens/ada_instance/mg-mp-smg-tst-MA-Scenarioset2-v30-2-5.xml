@@ -49,11 +49,11 @@
                                 value="2024-01-03T23:59:59+01:00"/>
             </gebruiksperiode>
             <voorschrijver>
-               <zorgverlener value="d18686e78"
+               <zorgverlener value="d20181e78"
                              datatype="reference"/>
             </voorschrijver>
             <afgesproken_geneesmiddel>
-               <farmaceutisch_product value="d18686e64"
+               <farmaceutisch_product value="d20181e64"
                                       datatype="reference"/>
             </afgesproken_geneesmiddel>
             <gebruiksinstructie>
@@ -71,7 +71,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="1"/>
+                           <nominale_waarde value="1">
+                              <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="[drp]"/>
+                                 <translation value="1"
+                                              code="303"
+                                              displayName="Druppel"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="303"
                                  displayName="Druppel"
@@ -88,9 +98,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="2"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -106,7 +115,7 @@
                                     displayName="Bewust afwijkende toedieningsweg"/>
          </medicatieafspraak>
          <bouwstenen>
-            <farmaceutisch_product id="d18686e64">
+            <farmaceutisch_product id="d20181e64">
                <product_code code="80691"
                              codeSystem="2.16.840.1.113883.2.4.4.10"
                              codeSystemName="G-Standaard PRK"
@@ -116,7 +125,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="DEXAMETHASON/FRAMYCETINE/GRAMICIDINE OORDR"/>
             </farmaceutisch_product>
-            <zorgverlener id="d18686e78">
+            <zorgverlener id="d20181e78">
                <zorgverlener_identificatienummer value="000001112"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -132,11 +141,11 @@
                             codeSystemVersion="2020-10-23T00:00:00"
                             displayName="Huisartsen, niet nader gespecificeerd"/>
                <zorgaanbieder>
-                  <zorgaanbieder value="d18686e99"
+                  <zorgaanbieder value="d20181e99"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d18686e99">
+            <zorgaanbieder id="d20181e99">
                <zorgaanbieder_identificatienummer value="00001111"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Huisartsenpraktijk Pulver &amp; Partners"/>

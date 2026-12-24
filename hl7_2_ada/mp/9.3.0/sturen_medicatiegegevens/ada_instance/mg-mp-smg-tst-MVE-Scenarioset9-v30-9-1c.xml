@@ -43,18 +43,28 @@
             <medicatieverstrekkings_datum_tijd datatype="datetime"
                                                value="2024-01-01T12:02:00+01:00"/>
             <verstrekker>
-               <zorgaanbieder value="d24475e80"
+               <zorgaanbieder value="d26074e80"
                               datatype="reference"/>
             </verstrekker>
             <verstrekte_hoeveelheid>
-               <aantal value="50"/>
+               <aantal value="50">
+                  <adaextension>
+                     <originalUCUM value="50"
+                                   unit="1"/>
+                     <translation value="50"
+                                  code="245"
+                                  displayName="stuk"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
                         displayName="stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="d24475e62"
+               <farmaceutisch_product value="d26074e62"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <verbruiksduur value="50"
@@ -65,7 +75,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <bouwstenen>
-            <farmaceutisch_product id="d24475e62">
+            <farmaceutisch_product id="d26074e62">
                <product_code code="768901"
                              codeSystem="2.16.840.1.113883.2.4.4.7"
                              codeSystemName="G-Standaard HPK"
@@ -79,7 +89,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="PARACETAMOL 500MG TABLET"/>
             </farmaceutisch_product>
-            <zorgaanbieder id="d24475e80">
+            <zorgaanbieder id="d26074e80">
                <zorgaanbieder_identificatienummer value="01236578"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Apotheek De Gulle Gaper"/>

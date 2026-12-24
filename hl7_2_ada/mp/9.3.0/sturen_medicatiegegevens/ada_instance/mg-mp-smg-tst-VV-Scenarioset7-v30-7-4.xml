@@ -43,22 +43,32 @@
             <verstrekkingsverzoek_datum_tijd datatype="datetime"
                                              value="2023-12-31T14:52:00+01:00"/>
             <auteur>
-               <zorgverlener value="d27397e106"
+               <zorgverlener value="d29050e106"
                              datatype="reference"/>
             </auteur>
             <te_verstrekken_geneesmiddel>
-               <farmaceutisch_product value="d27397e54"
+               <farmaceutisch_product value="d29050e54"
                                       datatype="reference"/>
             </te_verstrekken_geneesmiddel>
             <te_verstrekken_hoeveelheid>
-               <aantal value="4"/>
+               <aantal value="4">
+                  <adaextension>
+                     <originalUCUM value="4"
+                                   unit="1"/>
+                     <translation value="4"
+                                  code="245"
+                                  displayName="stuks"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
                         displayName="stuks"/>
             </te_verstrekken_hoeveelheid>
             <beoogd_verstrekker>
-               <zorgaanbieder value="d27397e74"
+               <zorgaanbieder value="d29050e74"
                               datatype="reference"/>
             </beoogd_verstrekker>
             <relatie_medicatieafspraak>
@@ -67,7 +77,7 @@
             </relatie_medicatieafspraak>
          </verstrekkingsverzoek>
          <bouwstenen>
-            <farmaceutisch_product id="d27397e54">
+            <farmaceutisch_product id="d29050e54">
                <product_code code="OTH"
                              codeSystem="2.16.840.1.113883.5.1008"
                              displayName="overig"/>
@@ -76,7 +86,7 @@
                   <omschrijving value="Titel: Jemperli (Dostarlimab-gxly) 500 mg/10 mL"/>
                </product_specificatie>
             </farmaceutisch_product>
-            <zorgverlener id="d27397e106">
+            <zorgverlener id="d29050e106">
                <zorgverlener_identificatienummer value="000001111"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -92,11 +102,11 @@
                             codeSystemVersion="2020-10-23T00:00:00"
                             displayName="Huisartsen, niet nader gespecificeerd"/>
                <zorgaanbieder>
-                  <zorgaanbieder value="d27397e127"
+                  <zorgaanbieder value="d29050e127"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d27397e127">
+            <zorgaanbieder id="d29050e127">
                <zorgaanbieder_identificatienummer value="00001111"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Huisartsenpraktijk Pulver &amp; Partners"/>
@@ -110,7 +120,7 @@
                                displayName="Werkadres"/>
                </adresgegevens>
             </zorgaanbieder>
-            <zorgaanbieder id="d27397e74">
+            <zorgaanbieder id="d29050e74">
                <zorgaanbieder_identificatienummer value="01236578"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Apotheek De Gulle Gaper"/>

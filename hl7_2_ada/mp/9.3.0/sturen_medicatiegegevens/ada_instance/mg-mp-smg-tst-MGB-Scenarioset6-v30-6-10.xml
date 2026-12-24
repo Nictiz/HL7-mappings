@@ -51,7 +51,7 @@
                                 value="2024-01-15T23:59:59+01:00"/>
             </gebruiksperiode>
             <gebruiksproduct>
-               <farmaceutisch_product value="d21718e64"
+               <farmaceutisch_product value="d23268e64"
                                       datatype="reference"/>
             </gebruiksproduct>
             <gebruiksinstructie>
@@ -69,7 +69,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="1"/>
+                           <nominale_waarde value="1">
+                              <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -86,17 +96,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <modifierExtension url="http://nictiz.nl/fhir/StructureDefinition/ext-InstructionsForUse.RepeatPeriodCyclicalSchedule">
-                                 <valueDuration>
-                                    <value value="28"/>
-                                    <unit value="dag"/>
-                                    <system value="http://unitsofmeasure.org"/>
-                                    <code value="d"/>
-                                 </valueDuration>
-                              </modifierExtension>
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <boundsDuration>
                                     <value value="21"/>
                                     <unit value="dag"/>
@@ -118,7 +119,7 @@
                               root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
             </relatie_medicatieafspraak>
             <voorschrijver>
-               <zorgverlener value="d21718e230"
+               <zorgverlener value="d23268e230"
                              datatype="reference"/>
             </voorschrijver>
             <informant>
@@ -126,13 +127,13 @@
             </informant>
             <auteur>
                <auteur_is_zorgverlener>
-                  <zorgverlener value="d21718e230"
+                  <zorgverlener value="d23268e230"
                                 datatype="reference"/>
                </auteur_is_zorgverlener>
             </auteur>
          </medicatiegebruik>
          <bouwstenen>
-            <farmaceutisch_product id="d21718e64">
+            <farmaceutisch_product id="d23268e64">
                <product_code code="16292"
                              codeSystem="2.16.840.1.113883.2.4.4.10"
                              codeSystemName="G-Standaard PRK"
@@ -142,7 +143,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="ETHINYLESTRADIOL/DESOGESTREL TABLET 30/150UG"/>
             </farmaceutisch_product>
-            <zorgverlener id="d21718e230">
+            <zorgverlener id="d23268e230">
                <zorgverlener_identificatienummer value="000001111"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -158,11 +159,11 @@
                             codeSystemVersion="2020-10-23T00:00:00"
                             displayName="Huisartsen, niet nader gespecificeerd"/>
                <zorgaanbieder>
-                  <zorgaanbieder value="d21718e251"
+                  <zorgaanbieder value="d23268e251"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d21718e251">
+            <zorgaanbieder id="d23268e251">
                <zorgaanbieder_identificatienummer value="00001111"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Huisartsenpraktijk Pulver &amp; Partners"/>

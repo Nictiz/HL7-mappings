@@ -51,7 +51,7 @@
                            unit="dag"/>
             </gebruiksperiode>
             <gebruiksproduct>
-               <farmaceutisch_product value="d21606e64"
+               <farmaceutisch_product value="d23154e64"
                                       datatype="reference"/>
             </gebruiksproduct>
             <gebruiksinstructie>
@@ -65,7 +65,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="2"/>
+                           <nominale_waarde value="2">
+                              <adaextension>
+                                 <originalUCUM value="2"
+                                               unit="1"/>
+                                 <translation value="2"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -82,9 +92,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="1"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -100,24 +109,24 @@
                               root="2.16.840.1.113883.2.4.3.11.999.77.422037009.1"/>
             </relatie_toedieningsafspraak>
             <voorschrijver>
-               <zorgverlener value="d21606e230"
+               <zorgverlener value="d23154e230"
                              datatype="reference"/>
             </voorschrijver>
             <informant>
                <informant_is_zorgverlener>
-                  <zorgverlener value="d21606e230"
+                  <zorgverlener value="d23154e230"
                                 datatype="reference"/>
                </informant_is_zorgverlener>
             </informant>
             <auteur>
                <auteur_is_zorgaanbieder>
-                  <zorgaanbieder value="d21606e251"
+                  <zorgaanbieder value="d23154e251"
                                  datatype="reference"/>
                </auteur_is_zorgaanbieder>
             </auteur>
          </medicatiegebruik>
          <bouwstenen>
-            <farmaceutisch_product id="d21606e64">
+            <farmaceutisch_product id="d23154e64">
                <product_code code="1929461"
                              codeSystem="2.16.840.1.113883.2.4.4.7"
                              codeSystemName="G-Standaard HPK"
@@ -131,7 +140,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="DABIGATRAN ETEXILAAT CAPSULE 110MG"/>
             </farmaceutisch_product>
-            <zorgverlener id="d21606e230">
+            <zorgverlener id="d23154e230">
                <zorgverlener_identificatienummer value="000001111"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -147,11 +156,11 @@
                             codeSystemVersion="2020-10-23T00:00:00"
                             displayName="Huisartsen, niet nader gespecificeerd"/>
                <zorgaanbieder>
-                  <zorgaanbieder value="d21606e251"
+                  <zorgaanbieder value="d23154e251"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d21606e251">
+            <zorgaanbieder id="d23154e251">
                <zorgaanbieder_identificatienummer value="00001111"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Huisartsenpraktijk Pulver &amp; Partners"/>

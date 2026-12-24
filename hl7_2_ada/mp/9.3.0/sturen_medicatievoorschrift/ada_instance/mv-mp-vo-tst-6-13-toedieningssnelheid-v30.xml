@@ -49,11 +49,11 @@
                                 value="2024-01-09T23:59:59+01:00"/>
             </gebruiksperiode>
             <voorschrijver>
-               <zorgverlener value="d38970e78"
+               <zorgverlener value="d40782e78"
                              datatype="reference"/>
             </voorschrijver>
             <afgesproken_geneesmiddel>
-               <farmaceutisch_product value="d38970e64"
+               <farmaceutisch_product value="d40782e64"
                                       datatype="reference"/>
             </afgesproken_geneesmiddel>
             <gebruiksinstructie>
@@ -83,22 +83,32 @@
             <verstrekkingsverzoek_datum_tijd datatype="datetime"
                                              value="2024-01-01T08:47:00+01:00"/>
             <auteur>
-               <zorgverlener value="d38970e78"
+               <zorgverlener value="d40782e78"
                              datatype="reference"/>
             </auteur>
             <te_verstrekken_geneesmiddel>
-               <farmaceutisch_product value="d38970e64"
+               <farmaceutisch_product value="d40782e64"
                                       datatype="reference"/>
             </te_verstrekken_geneesmiddel>
             <te_verstrekken_hoeveelheid>
-               <aantal value="100"/>
+               <aantal value="100">
+                  <adaextension>
+                     <originalUCUM value="100"
+                                   unit="ml"/>
+                     <translation value="100"
+                                  code="233"
+                                  displayName="milliliter"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="233"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
                         displayName="milliliter"/>
             </te_verstrekken_hoeveelheid>
             <beoogd_verstrekker>
-               <zorgaanbieder value="d38970e198"
+               <zorgaanbieder value="d40782e198"
                               datatype="reference"/>
             </beoogd_verstrekker>
             <relatie_medicatieafspraak>
@@ -107,7 +117,7 @@
             </relatie_medicatieafspraak>
          </verstrekkingsverzoek>
          <bouwstenen>
-            <farmaceutisch_product id="d38970e64">
+            <farmaceutisch_product id="d40782e64">
                <product_code code="94692"
                              codeSystem="2.16.840.1.113883.2.4.4.10"
                              codeSystemName="G-Standaard PRK"
@@ -117,7 +127,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="MORFINE INFVLST 5MG/ML CAS 100ML"/>
             </farmaceutisch_product>
-            <zorgverlener id="d38970e78">
+            <zorgverlener id="d40782e78">
                <zorgverlener_identificatienummer value="000001111"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -144,11 +154,11 @@
                   </telefoonnummers>
                </contactgegevens>
                <zorgaanbieder>
-                  <zorgaanbieder value="d38970e101"
+                  <zorgaanbieder value="d40782e101"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d38970e101">
+            <zorgaanbieder id="d40782e101">
                <zorgaanbieder_identificatienummer value="00001111"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Huisartsenpraktijk Pulver &amp; Partners"/>
@@ -162,7 +172,7 @@
                                displayName="Werkadres"/>
                </adresgegevens>
             </zorgaanbieder>
-            <zorgaanbieder id="d38970e198">
+            <zorgaanbieder id="d40782e198">
                <zorgaanbieder_identificatienummer value="01236578"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Apotheek De Gulle Gaper"/>

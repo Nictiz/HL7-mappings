@@ -57,14 +57,14 @@
                               root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
             </relatie_medicatieafspraak>
             <voorschrijver>
-               <zorgverlener value="d35076e81"
+               <zorgverlener value="d36830e81"
                              datatype="reference"/>
             </voorschrijver>
             <reden_wijzigen_of_staken code="160131000146104"
                                       codeSystem="2.16.840.1.113883.6.96"
                                       displayName="verandering in labwaarde"/>
             <afgesproken_geneesmiddel>
-               <farmaceutisch_product value="d35076e67"
+               <farmaceutisch_product value="d36830e67"
                                       datatype="reference"/>
             </afgesproken_geneesmiddel>
             <gebruiksinstructie>
@@ -78,7 +78,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="1"/>
+                           <nominale_waarde value="1">
+                              <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -109,7 +119,7 @@
             </gebruiksinstructie>
          </medicatieafspraak>
          <bouwstenen>
-            <farmaceutisch_product id="d35076e67">
+            <farmaceutisch_product id="d36830e67">
                <product_code code="15954"
                              codeSystem="2.16.840.1.113883.2.4.4.10"
                              codeSystemName="G-Standaard PRK"
@@ -119,7 +129,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="DIGOXINE TABLET 0,125MG"/>
             </farmaceutisch_product>
-            <zorgverlener id="d35076e81">
+            <zorgverlener id="d36830e81">
                <zorgverlener_identificatienummer value="000001113"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -146,11 +156,11 @@
                   </telefoonnummers>
                </contactgegevens>
                <zorgaanbieder>
-                  <zorgaanbieder value="d35076e104"
+                  <zorgaanbieder value="d36830e104"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d35076e104">
+            <zorgaanbieder id="d36830e104">
                <zorgaanbieder_identificatienummer value="00005111"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Huisartsenpraktijk Itis"/>

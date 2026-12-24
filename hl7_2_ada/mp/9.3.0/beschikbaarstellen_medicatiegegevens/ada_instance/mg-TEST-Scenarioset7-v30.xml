@@ -49,11 +49,11 @@
                                 value="2024-02-01T23:59:59+01:00"/>
             </gebruiksperiode>
             <voorschrijver>
-               <zorgverlener value="d14940e123"
+               <zorgverlener value="d16386e123"
                              datatype="reference"/>
             </voorschrijver>
             <afgesproken_geneesmiddel>
-               <farmaceutisch_product value="d14940e64"
+               <farmaceutisch_product value="d16386e64"
                                       datatype="reference"/>
             </afgesproken_geneesmiddel>
             <gebruiksinstructie>
@@ -82,22 +82,32 @@
             <verstrekkingsverzoek_datum_tijd datatype="datetime"
                                              value="2024-01-01T12:00:00+01:00"/>
             <auteur>
-               <zorgverlener value="d14940e123"
+               <zorgverlener value="d16386e123"
                              datatype="reference"/>
             </auteur>
             <te_verstrekken_geneesmiddel>
-               <farmaceutisch_product value="d14940e64"
+               <farmaceutisch_product value="d16386e64"
                                       datatype="reference"/>
             </te_verstrekken_geneesmiddel>
             <te_verstrekken_hoeveelheid>
-               <aantal value="50"/>
+               <aantal value="50">
+                  <adaextension>
+                     <originalUCUM value="50"
+                                   unit="ml"/>
+                     <translation value="50"
+                                  code="233"
+                                  displayName="milliliter"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="233"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
                         displayName="milliliter"/>
             </te_verstrekken_hoeveelheid>
             <beoogd_verstrekker>
-               <zorgaanbieder value="d14940e733"
+               <zorgaanbieder value="d16386e733"
                               datatype="reference"/>
             </beoogd_verstrekker>
             <relatie_medicatieafspraak>
@@ -119,11 +129,11 @@
                                 value="2024-02-01T23:59:59+01:00"/>
             </gebruiksperiode>
             <verstrekker>
-               <zorgaanbieder value="d14940e733"
+               <zorgaanbieder value="d16386e733"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="d14940e64"
+               <farmaceutisch_product value="d16386e64"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
             <gebruiksinstructie>
@@ -156,18 +166,28 @@
             <medicatieverstrekkings_datum_tijd datatype="datetime"
                                                value="2024-01-01T13:00:00+01:00"/>
             <verstrekker>
-               <zorgaanbieder value="d14940e733"
+               <zorgaanbieder value="d16386e733"
                               datatype="reference"/>
             </verstrekker>
             <verstrekte_hoeveelheid>
-               <aantal value="50"/>
+               <aantal value="50">
+                  <adaextension>
+                     <originalUCUM value="50"
+                                   unit="ml"/>
+                     <translation value="50"
+                                  code="233"
+                                  displayName="milliliter"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="233"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
                         displayName="milliliter"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="d14940e64"
+               <farmaceutisch_product value="d16386e64"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -191,7 +211,7 @@
                                 value="2024-01-01T23:59:59+01:00"/>
             </gebruiksperiode>
             <gebruiksproduct>
-               <farmaceutisch_product value="d14940e64"
+               <farmaceutisch_product value="d16386e64"
                                       datatype="reference"/>
             </gebruiksproduct>
             <gebruiksinstructie>
@@ -213,9 +233,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="2"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -231,7 +250,7 @@
                               root="2.16.840.1.113883.2.4.3.11.999.77.6.1"/>
             </relatie_toedieningsafspraak>
             <voorschrijver>
-               <zorgverlener value="d14940e123"
+               <zorgverlener value="d16386e123"
                              datatype="reference"/>
             </voorschrijver>
             <informant>
@@ -239,7 +258,7 @@
             </informant>
             <auteur>
                <auteur_is_zorgverlener>
-                  <zorgverlener value="d14940e123"
+                  <zorgverlener value="d16386e123"
                                 datatype="reference"/>
                </auteur_is_zorgverlener>
             </auteur>
@@ -260,7 +279,7 @@
                                 value="2024-01-01T23:59:59+01:00"/>
             </gebruiksperiode>
             <gebruiksproduct>
-               <farmaceutisch_product value="d14940e64"
+               <farmaceutisch_product value="d16386e64"
                                       datatype="reference"/>
             </gebruiksproduct>
             <gebruiksinstructie>
@@ -282,9 +301,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="2"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -300,7 +318,7 @@
                               root="2.16.840.1.113883.2.4.3.11.999.77.6.1"/>
             </relatie_toedieningsafspraak>
             <voorschrijver>
-               <zorgverlener value="d14940e123"
+               <zorgverlener value="d16386e123"
                              datatype="reference"/>
             </voorschrijver>
             <auteur>
@@ -313,7 +331,7 @@
             <medicamenteuze_behandeling_id value="MBH_300_magistraalalleingredienten"
                                            root="2.16.840.1.113883.2.4.3.11.999.77.1.1"/>
             <toedienings_product>
-               <farmaceutisch_product value="d14940e64"
+               <farmaceutisch_product value="d16386e64"
                                       datatype="reference"/>
             </toedienings_product>
             <registratie_datum_tijd datatype="datetime"
@@ -321,7 +339,17 @@
             <toedienings_datum_tijd datatype="datetime"
                                     value="2023-12-31T14:00:00+01:00"/>
             <toegediende_hoeveelheid>
-               <aantal value="1"/>
+               <aantal value="1">
+                  <adaextension>
+                     <originalUCUM value="1"
+                                   unit="g"/>
+                     <translation value="1"
+                                  code="215"
+                                  displayName="gram"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="215"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
@@ -341,7 +369,7 @@
             </relatie_toedieningsafspraak>
             <toediener>
                <zorgverlener>
-                  <zorgverlener value="d14940e4238"
+                  <zorgverlener value="d16386e4238"
                                 datatype="reference"/>
                </zorgverlener>
             </toediener>
@@ -360,11 +388,11 @@
                                 value="2024-03-11T23:59:59+01:00"/>
             </gebruiksperiode>
             <voorschrijver>
-               <zorgverlener value="d14940e123"
+               <zorgverlener value="d16386e123"
                              datatype="reference"/>
             </voorschrijver>
             <afgesproken_geneesmiddel>
-               <farmaceutisch_product value="d14940e235"
+               <farmaceutisch_product value="d16386e235"
                                       datatype="reference"/>
             </afgesproken_geneesmiddel>
             <gebruiksinstructie>
@@ -386,9 +414,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="1"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -408,22 +435,32 @@
             <verstrekkingsverzoek_datum_tijd datatype="datetime"
                                              value="2024-01-01T12:05:00+01:00"/>
             <auteur>
-               <zorgverlener value="d14940e123"
+               <zorgverlener value="d16386e123"
                              datatype="reference"/>
             </auteur>
             <te_verstrekken_geneesmiddel>
-               <farmaceutisch_product value="d14940e235"
+               <farmaceutisch_product value="d16386e235"
                                       datatype="reference"/>
             </te_verstrekken_geneesmiddel>
             <te_verstrekken_hoeveelheid>
-               <aantal value="75"/>
+               <aantal value="75">
+                  <adaextension>
+                     <originalUCUM value="75"
+                                   unit="g"/>
+                     <translation value="75"
+                                  code="215"
+                                  displayName="gram"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="215"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
                         displayName="gram"/>
             </te_verstrekken_hoeveelheid>
             <beoogd_verstrekker>
-               <zorgaanbieder value="d14940e733"
+               <zorgaanbieder value="d16386e733"
                               datatype="reference"/>
             </beoogd_verstrekker>
             <relatie_medicatieafspraak>
@@ -445,11 +482,11 @@
                                 value="2024-03-11T23:59:59+01:00"/>
             </gebruiksperiode>
             <verstrekker>
-               <zorgaanbieder value="d14940e733"
+               <zorgaanbieder value="d16386e733"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="d14940e235"
+               <farmaceutisch_product value="d16386e235"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
             <gebruiksinstructie>
@@ -471,9 +508,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="1"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -497,18 +533,28 @@
             <medicatieverstrekkings_datum_tijd datatype="datetime"
                                                value="2024-01-01T13:05:00+01:00"/>
             <verstrekker>
-               <zorgaanbieder value="d14940e733"
+               <zorgaanbieder value="d16386e733"
                               datatype="reference"/>
             </verstrekker>
             <verstrekte_hoeveelheid>
-               <aantal value="75"/>
+               <aantal value="75">
+                  <adaextension>
+                     <originalUCUM value="75"
+                                   unit="g"/>
+                     <translation value="75"
+                                  code="215"
+                                  displayName="gram"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="215"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
                         displayName="gram"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="d14940e235"
+               <farmaceutisch_product value="d16386e235"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -532,7 +578,7 @@
                                 value="2024-01-01T23:59:59+01:00"/>
             </gebruiksperiode>
             <gebruiksproduct>
-               <farmaceutisch_product value="d14940e235"
+               <farmaceutisch_product value="d16386e235"
                                       datatype="reference"/>
             </gebruiksproduct>
             <gebruiksinstructie>
@@ -554,9 +600,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="3"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -572,7 +617,7 @@
                               root="2.16.840.1.113883.2.4.3.11.999.77.422037009.1"/>
             </relatie_toedieningsafspraak>
             <voorschrijver>
-               <zorgverlener value="d14940e123"
+               <zorgverlener value="d16386e123"
                              datatype="reference"/>
             </voorschrijver>
             <informant>
@@ -580,7 +625,7 @@
             </informant>
             <auteur>
                <auteur_is_zorgverlener>
-                  <zorgverlener value="d14940e123"
+                  <zorgverlener value="d16386e123"
                                 datatype="reference"/>
                </auteur_is_zorgverlener>
             </auteur>
@@ -601,7 +646,7 @@
                                 value="2024-01-01T23:59:59+01:00"/>
             </gebruiksperiode>
             <gebruiksproduct>
-               <farmaceutisch_product value="d14940e235"
+               <farmaceutisch_product value="d16386e235"
                                       datatype="reference"/>
             </gebruiksproduct>
             <gebruiksinstructie>
@@ -623,9 +668,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="3"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -641,7 +685,7 @@
                               root="2.16.840.1.113883.2.4.3.11.999.77.422037009.1"/>
             </relatie_toedieningsafspraak>
             <voorschrijver>
-               <zorgverlener value="d14940e123"
+               <zorgverlener value="d16386e123"
                              datatype="reference"/>
             </voorschrijver>
             <auteur>
@@ -654,7 +698,7 @@
             <medicamenteuze_behandeling_id value="MBH_300_magistraalactieveingredient"
                                            root="2.16.840.1.113883.2.4.3.11.999.77.1.1"/>
             <toedienings_product>
-               <farmaceutisch_product value="d14940e235"
+               <farmaceutisch_product value="d16386e235"
                                       datatype="reference"/>
             </toedienings_product>
             <registratie_datum_tijd datatype="datetime"
@@ -662,7 +706,17 @@
             <toedienings_datum_tijd datatype="datetime"
                                     value="2023-12-31T12:00:00+01:00"/>
             <toegediende_hoeveelheid>
-               <aantal value="1"/>
+               <aantal value="1">
+                  <adaextension>
+                     <originalUCUM value="1"
+                                   unit="g"/>
+                     <translation value="1"
+                                  code="215"
+                                  displayName="gram"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="215"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
@@ -682,7 +736,7 @@
             </relatie_toedieningsafspraak>
             <toediener>
                <zorgverlener>
-                  <zorgverlener value="d14940e4238"
+                  <zorgverlener value="d16386e4238"
                                 datatype="reference"/>
                </zorgverlener>
             </toediener>
@@ -701,11 +755,11 @@
                                 value="2024-01-31T23:59:59+01:00"/>
             </gebruiksperiode>
             <voorschrijver>
-               <zorgverlener value="d14940e123"
+               <zorgverlener value="d16386e123"
                              datatype="reference"/>
             </voorschrijver>
             <afgesproken_geneesmiddel>
-               <farmaceutisch_product value="d14940e388"
+               <farmaceutisch_product value="d16386e388"
                                       datatype="reference"/>
             </afgesproken_geneesmiddel>
             <gebruiksinstructie>
@@ -727,9 +781,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="1"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -749,22 +802,32 @@
             <verstrekkingsverzoek_datum_tijd datatype="datetime"
                                              value="2024-01-01T12:08:00+01:00"/>
             <auteur>
-               <zorgverlener value="d14940e123"
+               <zorgverlener value="d16386e123"
                              datatype="reference"/>
             </auteur>
             <te_verstrekken_geneesmiddel>
-               <farmaceutisch_product value="d14940e388"
+               <farmaceutisch_product value="d16386e388"
                                       datatype="reference"/>
             </te_verstrekken_geneesmiddel>
             <te_verstrekken_hoeveelheid>
-               <aantal value="100"/>
+               <aantal value="100">
+                  <adaextension>
+                     <originalUCUM value="100"
+                                   unit="g"/>
+                     <translation value="100"
+                                  code="215"
+                                  displayName="gram"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="215"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
                         displayName="gram"/>
             </te_verstrekken_hoeveelheid>
             <beoogd_verstrekker>
-               <zorgaanbieder value="d14940e733"
+               <zorgaanbieder value="d16386e733"
                               datatype="reference"/>
             </beoogd_verstrekker>
             <relatie_medicatieafspraak>
@@ -786,11 +849,11 @@
                                 value="2024-01-31T23:59:59+01:00"/>
             </gebruiksperiode>
             <verstrekker>
-               <zorgaanbieder value="d14940e733"
+               <zorgaanbieder value="d16386e733"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="d14940e388"
+               <farmaceutisch_product value="d16386e388"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
             <gebruiksinstructie>
@@ -812,9 +875,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="1"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -838,18 +900,28 @@
             <medicatieverstrekkings_datum_tijd datatype="datetime"
                                                value="2024-01-01T13:08:00+01:00"/>
             <verstrekker>
-               <zorgaanbieder value="d14940e733"
+               <zorgaanbieder value="d16386e733"
                               datatype="reference"/>
             </verstrekker>
             <verstrekte_hoeveelheid>
-               <aantal value="100"/>
+               <aantal value="100">
+                  <adaextension>
+                     <originalUCUM value="100"
+                                   unit="g"/>
+                     <translation value="100"
+                                  code="215"
+                                  displayName="gram"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="215"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
                         displayName="gram"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="d14940e388"
+               <farmaceutisch_product value="d16386e388"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -873,7 +945,7 @@
                                 value="2024-01-01T23:59:59+01:00"/>
             </gebruiksperiode>
             <gebruiksproduct>
-               <farmaceutisch_product value="d14940e388"
+               <farmaceutisch_product value="d16386e388"
                                       datatype="reference"/>
             </gebruiksproduct>
             <gebruiksinstructie>
@@ -895,9 +967,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="1"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -913,7 +984,7 @@
                               root="2.16.840.1.113883.2.4.3.11.999.77.422037009.1"/>
             </relatie_toedieningsafspraak>
             <voorschrijver>
-               <zorgverlener value="d14940e123"
+               <zorgverlener value="d16386e123"
                              datatype="reference"/>
             </voorschrijver>
             <informant>
@@ -921,7 +992,7 @@
             </informant>
             <auteur>
                <auteur_is_zorgverlener>
-                  <zorgverlener value="d14940e123"
+                  <zorgverlener value="d16386e123"
                                 datatype="reference"/>
                </auteur_is_zorgverlener>
             </auteur>
@@ -942,7 +1013,7 @@
                                 value="2024-01-01T23:59:59+01:00"/>
             </gebruiksperiode>
             <gebruiksproduct>
-               <farmaceutisch_product value="d14940e388"
+               <farmaceutisch_product value="d16386e388"
                                       datatype="reference"/>
             </gebruiksproduct>
             <gebruiksinstructie>
@@ -964,9 +1035,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="1"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -982,7 +1052,7 @@
                               root="2.16.840.1.113883.2.4.3.11.999.77.422037009.1"/>
             </relatie_toedieningsafspraak>
             <voorschrijver>
-               <zorgverlener value="d14940e123"
+               <zorgverlener value="d16386e123"
                              datatype="reference"/>
             </voorschrijver>
             <auteur>
@@ -995,7 +1065,7 @@
             <medicamenteuze_behandeling_id value="MBH_300_magistraal90miljoennr"
                                            root="2.16.840.1.113883.2.4.3.11.999.77.1.1"/>
             <toedienings_product>
-               <farmaceutisch_product value="d14940e388"
+               <farmaceutisch_product value="d16386e388"
                                       datatype="reference"/>
             </toedienings_product>
             <registratie_datum_tijd datatype="datetime"
@@ -1003,7 +1073,17 @@
             <toedienings_datum_tijd datatype="datetime"
                                     value="2023-12-30T13:00:00+01:00"/>
             <toegediende_hoeveelheid>
-               <aantal value="1"/>
+               <aantal value="1">
+                  <adaextension>
+                     <originalUCUM value="1"
+                                   unit="g"/>
+                     <translation value="1"
+                                  code="215"
+                                  displayName="gram"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="215"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
@@ -1023,7 +1103,7 @@
             </relatie_toedieningsafspraak>
             <toediener>
                <zorgverlener>
-                  <zorgverlener value="d14940e4238"
+                  <zorgverlener value="d16386e4238"
                                 datatype="reference"/>
                </zorgverlener>
             </toediener>
@@ -1042,11 +1122,11 @@
                            unit="week"/>
             </gebruiksperiode>
             <voorschrijver>
-               <zorgverlener value="d14940e123"
+               <zorgverlener value="d16386e123"
                              datatype="reference"/>
             </voorschrijver>
             <afgesproken_geneesmiddel>
-               <farmaceutisch_product value="d14940e541"
+               <farmaceutisch_product value="d16386e541"
                                       datatype="reference"/>
             </afgesproken_geneesmiddel>
             <gebruiksinstructie>
@@ -1060,7 +1140,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="1"/>
+                           <nominale_waarde value="1">
+                              <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -1077,9 +1167,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="1"/>
                                  <period value="3"/>
                                  <periodUnit value="wk"/>
@@ -1099,22 +1188,32 @@
             <verstrekkingsverzoek_datum_tijd datatype="datetime"
                                              value="2023-12-31T14:52:00+01:00"/>
             <auteur>
-               <zorgverlener value="d14940e123"
+               <zorgverlener value="d16386e123"
                              datatype="reference"/>
             </auteur>
             <te_verstrekken_geneesmiddel>
-               <farmaceutisch_product value="d14940e541"
+               <farmaceutisch_product value="d16386e541"
                                       datatype="reference"/>
             </te_verstrekken_geneesmiddel>
             <te_verstrekken_hoeveelheid>
-               <aantal value="4"/>
+               <aantal value="4">
+                  <adaextension>
+                     <originalUCUM value="4"
+                                   unit="1"/>
+                     <translation value="4"
+                                  code="245"
+                                  displayName="stuks"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
                         displayName="stuks"/>
             </te_verstrekken_hoeveelheid>
             <beoogd_verstrekker>
-               <zorgaanbieder value="d14940e733"
+               <zorgaanbieder value="d16386e733"
                               datatype="reference"/>
             </beoogd_verstrekker>
             <relatie_medicatieafspraak>
@@ -1136,11 +1235,11 @@
                            unit="week"/>
             </gebruiksperiode>
             <verstrekker>
-               <zorgaanbieder value="d14940e733"
+               <zorgaanbieder value="d16386e733"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="d14940e541"
+               <farmaceutisch_product value="d16386e541"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
             <gebruiksinstructie>
@@ -1154,7 +1253,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="1"/>
+                           <nominale_waarde value="1">
+                              <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -1171,9 +1280,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="1"/>
                                  <period value="3"/>
                                  <periodUnit value="wk"/>
@@ -1197,18 +1305,28 @@
             <medicatieverstrekkings_datum_tijd datatype="datetime"
                                                value="2023-12-31T15:50:00+01:00"/>
             <verstrekker>
-               <zorgaanbieder value="d14940e733"
+               <zorgaanbieder value="d16386e733"
                               datatype="reference"/>
             </verstrekker>
             <verstrekte_hoeveelheid>
-               <aantal value="4"/>
+               <aantal value="4">
+                  <adaextension>
+                     <originalUCUM value="4"
+                                   unit="1"/>
+                     <translation value="4"
+                                  code="245"
+                                  displayName="stuks"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
                         displayName="stuks"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="d14940e541"
+               <farmaceutisch_product value="d16386e541"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -1232,7 +1350,7 @@
                            unit="dag"/>
             </gebruiksperiode>
             <gebruiksproduct>
-               <farmaceutisch_product value="d14940e541"
+               <farmaceutisch_product value="d16386e541"
                                       datatype="reference"/>
             </gebruiksproduct>
             <gebruiksinstructie>
@@ -1246,7 +1364,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="1"/>
+                           <nominale_waarde value="1">
+                              <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -1263,9 +1391,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="1"/>
                                  <period value="3"/>
                                  <periodUnit value="wk"/>
@@ -1281,7 +1408,7 @@
                               root="2.16.840.1.113883.2.4.3.11.999.77.422037009.1"/>
             </relatie_toedieningsafspraak>
             <voorschrijver>
-               <zorgverlener value="d14940e123"
+               <zorgverlener value="d16386e123"
                              datatype="reference"/>
             </voorschrijver>
             <informant>
@@ -1289,7 +1416,7 @@
             </informant>
             <auteur>
                <auteur_is_zorgverlener>
-                  <zorgverlener value="d14940e123"
+                  <zorgverlener value="d16386e123"
                                 datatype="reference"/>
                </auteur_is_zorgverlener>
             </auteur>
@@ -1300,7 +1427,7 @@
             <medicamenteuze_behandeling_id value="MBH_300_vrijetekstproduct"
                                            root="2.16.840.1.113883.2.4.3.11.999.77.1.1"/>
             <toedienings_product>
-               <farmaceutisch_product value="d14940e541"
+               <farmaceutisch_product value="d16386e541"
                                       datatype="reference"/>
             </toedienings_product>
             <registratie_datum_tijd datatype="datetime"
@@ -1308,7 +1435,17 @@
             <toedienings_datum_tijd datatype="datetime"
                                     value="2023-12-31T19:25:00+01:00"/>
             <toegediende_hoeveelheid>
-               <aantal value="1"/>
+               <aantal value="1">
+                  <adaextension>
+                     <originalUCUM value="1"
+                                   unit="1"/>
+                     <translation value="1"
+                                  code="245"
+                                  displayName="stuks"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
@@ -1328,13 +1465,13 @@
             </relatie_toedieningsafspraak>
             <toediener>
                <zorgverlener>
-                  <zorgverlener value="d14940e123"
+                  <zorgverlener value="d16386e123"
                                 datatype="reference"/>
                </zorgverlener>
             </toediener>
          </medicatietoediening>
          <bouwstenen>
-            <farmaceutisch_product id="d14940e64">
+            <farmaceutisch_product id="d16386e64">
                <product_code code="OTH"
                              codeSystem="2.16.840.1.113883.5.1008"
                              displayName="overig"/>
@@ -1387,7 +1524,7 @@
                   </ingredient>
                </product_specificatie>
             </farmaceutisch_product>
-            <farmaceutisch_product id="d14940e235">
+            <farmaceutisch_product id="d16386e235">
                <product_code code="OTH"
                              codeSystem="2.16.840.1.113883.5.1008"
                              displayName="overig"/>
@@ -1418,7 +1555,7 @@
                   </ingredient>
                </product_specificatie>
             </farmaceutisch_product>
-            <farmaceutisch_product id="d14940e388">
+            <farmaceutisch_product id="d16386e388">
                <product_code code="90000001"
                              codeSystem="2.16.840.1.113883.2.4.3.11.9999.77.90000000.1.1111"
                              codeSystemName="2.16.840.1.113883.2.4.3.11.999.77.90000000.1.1111"
@@ -1450,7 +1587,7 @@
                   </ingredient>
                </product_specificatie>
             </farmaceutisch_product>
-            <farmaceutisch_product id="d14940e541">
+            <farmaceutisch_product id="d16386e541">
                <product_code code="OTH"
                              codeSystem="2.16.840.1.113883.5.1008"
                              displayName="overig"/>
@@ -1459,7 +1596,7 @@
                   <omschrijving value="Titel: Jemperli (Dostarlimab-gxly) 500 mg/10 mL"/>
                </product_specificatie>
             </farmaceutisch_product>
-            <zorgverlener id="d14940e123">
+            <zorgverlener id="d16386e123">
                <zorgverlener_identificatienummer value="000001111"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -1475,11 +1612,11 @@
                             codeSystemVersion="2020-10-23T00:00:00"
                             displayName="Huisartsen, niet nader gespecificeerd"/>
                <zorgaanbieder>
-                  <zorgaanbieder value="d14940e144"
+                  <zorgaanbieder value="d16386e144"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgverlener id="d14940e4238">
+            <zorgverlener id="d16386e4238">
                <zorgverlener_identificatienummer value="222220000"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -1494,11 +1631,11 @@
                             codeSystemVersion="2020-10-23T00:00:00"
                             displayName="Verpleegkundigen, niet nader gespecificeerd"/>
                <zorgaanbieder>
-                  <zorgaanbieder value="d14940e4256"
+                  <zorgaanbieder value="d16386e4256"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d14940e144">
+            <zorgaanbieder id="d16386e144">
                <zorgaanbieder_identificatienummer value="00001111"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Huisartsenpraktijk Pulver &amp; Partners"/>
@@ -1512,7 +1649,7 @@
                                displayName="Werkadres"/>
                </adresgegevens>
             </zorgaanbieder>
-            <zorgaanbieder id="d14940e733">
+            <zorgaanbieder id="d16386e733">
                <zorgaanbieder_identificatienummer value="01236578"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Apotheek De Gulle Gaper"/>
@@ -1527,7 +1664,7 @@
                                displayName="Werkadres"/>
                </adresgegevens>
             </zorgaanbieder>
-            <zorgaanbieder id="d14940e4256">
+            <zorgaanbieder id="d16386e4256">
                <zorgaanbieder_identificatienummer value="11110000"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Thuiszorg Om en Bij"/>

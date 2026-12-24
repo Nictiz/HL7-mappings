@@ -37,9 +37,9 @@
                       displayName="Vrouw"/>
          </patient>
          <medicatieafspraak>
-            <identificatie value="MBH_hybmp9_duplicMBHspec_MA_TAMP9_PRK_MA2"
-                           root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
-            <medicamenteuze_behandeling_id value="MBH_hybmp9_duplicMBHspec_MA_TAMP9_PRK"
+            <identificatie value="MBH_hybmp9_duplicMBHspec_MP612_PRKpresc"
+                           root="1.3.6.1.4.1.58606.1.5.2.16.840.1.113883.2.4.3.11.999.77.612.1"/>
+            <medicamenteuze_behandeling_id value="MBH_hybmp9_duplicMBHspec_MP612_PRK"
                                            root="2.16.840.1.113883.2.4.3.11.999.77.1.1"/>
             <registratie_datum_tijd datatype="datetime"
                                     value="2023-12-27T09:00:00+01:00"/>
@@ -49,16 +49,12 @@
                <eind_datum_tijd datatype="datetime"
                                 nullFlavor="NI"/>
             </gebruiksperiode>
-            <relatie_medicatieafspraak>
-               <identificatie value="MBH_hybmp9_duplicMBHspec_MA_TAMP9_PRK_MA1"
-                              root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
-            </relatie_medicatieafspraak>
             <voorschrijver>
-               <zorgverlener value="d6844e81"
+               <zorgverlener value="d8245e81"
                              datatype="reference"/>
             </voorschrijver>
             <afgesproken_geneesmiddel>
-               <farmaceutisch_product value="d6844e67"
+               <farmaceutisch_product value="d8245e67"
                                       datatype="reference"/>
             </afgesproken_geneesmiddel>
             <gebruiksinstructie>
@@ -72,7 +68,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="1"/>
+                           <nominale_waarde value="1">
+                              <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -89,9 +95,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="1"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -104,9 +109,9 @@
             </gebruiksinstructie>
          </medicatieafspraak>
          <medicatieafspraak>
-            <identificatie value="MBH_hybmp9_duplicMBHspec_MA_TAMP9_ID_MA"
-                           root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
-            <medicamenteuze_behandeling_id value="MBH_hybmp9_duplicMBHspec_MA_TAMP9_ID"
+            <identificatie value="MP612_migratieMP9_ID_MP612ID"
+                           root="1.3.6.1.4.1.58606.1.5.2.16.840.1.113883.2.4.3.11.999.77.612.1"/>
+            <medicamenteuze_behandeling_id value="MBH_hybmp9_duplicMBHspec_MP9_ID"
                                            root="2.16.840.1.113883.2.4.3.11.999.77.1.1"/>
             <registratie_datum_tijd datatype="datetime"
                                     value="2023-12-27T09:00:00+01:00"/>
@@ -116,16 +121,12 @@
                <eind_datum_tijd datatype="datetime"
                                 nullFlavor="NI"/>
             </gebruiksperiode>
-            <relatie_medicatieafspraak>
-               <identificatie value="MP612_migratieMA_TA612_ID_MP612ID"
-                              root="2.16.840.1.113883.2.4.3.11.999.77.612.1"/>
-            </relatie_medicatieafspraak>
             <voorschrijver>
-               <zorgverlener value="d6844e81"
+               <zorgverlener value="d8245e81"
                              datatype="reference"/>
             </voorschrijver>
             <afgesproken_geneesmiddel>
-               <farmaceutisch_product value="d6844e220"
+               <farmaceutisch_product value="d8245e205"
                                       datatype="reference"/>
             </afgesproken_geneesmiddel>
             <gebruiksinstructie>
@@ -139,7 +140,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="1"/>
+                           <nominale_waarde value="1">
+                              <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -156,9 +167,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="1"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -171,9 +181,9 @@
             </gebruiksinstructie>
          </medicatieafspraak>
          <medicatieafspraak>
-            <identificatie value="MBH_hybmp9_duplicMBHspec_MA_TAMP9_verPRK_MA2"
-                           root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
-            <medicamenteuze_behandeling_id value="MBH_hybmp9_duplicMBHspec_MA_TAMP9_verPRK"
+            <identificatie value="MBH_hybmp9_duplicMBHspec_MP9_verPRK_migrMA"
+                           root="1.3.6.1.4.1.58606.1.5.2.16.840.1.113883.2.4.3.11.999.77.612.1"/>
+            <medicamenteuze_behandeling_id value="MBH_hybmp9_duplicMBHspec_MP9_verPRK"
                                            root="2.16.840.1.113883.2.4.3.11.999.77.1.1"/>
             <registratie_datum_tijd datatype="datetime"
                                     value="2023-12-27T09:00:00+01:00"/>
@@ -183,16 +193,12 @@
                <eind_datum_tijd datatype="datetime"
                                 nullFlavor="NI"/>
             </gebruiksperiode>
-            <relatie_medicatieafspraak>
-               <identificatie value="MBH_hybmp9_duplicMBHspec_MA_TAMP9_verPRK_MA1"
-                              root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
-            </relatie_medicatieafspraak>
             <voorschrijver>
-               <zorgverlener value="d6844e81"
+               <zorgverlener value="d8245e81"
                              datatype="reference"/>
             </voorschrijver>
             <afgesproken_geneesmiddel>
-               <farmaceutisch_product value="d6844e372"
+               <farmaceutisch_product value="d8245e342"
                                       datatype="reference"/>
             </afgesproken_geneesmiddel>
             <gebruiksinstructie>
@@ -206,7 +212,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="1"/>
+                           <nominale_waarde value="1">
+                              <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -223,9 +239,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="1"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -238,8 +253,8 @@
             </gebruiksinstructie>
          </medicatieafspraak>
          <toedieningsafspraak>
-            <identificatie value="MBH_hybmp9_duplicMBHgen_MA_TAMP9_PRK_migrTA"
-                           root="2.16.840.1.113883.2.4.3.11.999.77.373784005.1"/>
+            <identificatie value="MBH_hybmp9_duplicMBHgen_MP9_PRK_migrTA"
+                           root="2.16.840.1.113883.2.4.3.11.999.77.422037009.1"/>
             <medicamenteuze_behandeling_id value="60054"
                                            root="2.16.840.1.113883.2.4.3.11.61.2"/>
             <registratie_datum_tijd datatype="datetime"
@@ -251,11 +266,11 @@
                                 nullFlavor="NI"/>
             </gebruiksperiode>
             <verstrekker>
-               <zorgaanbieder value="d6844e544"
+               <zorgaanbieder value="d8245e499"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="d6844e524"
+               <farmaceutisch_product value="d8245e479"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
             <gebruiksinstructie>
@@ -269,7 +284,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="1"/>
+                           <nominale_waarde value="1">
+                              <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -286,9 +311,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="1"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -300,13 +324,13 @@
                </doseerinstructie>
             </gebruiksinstructie>
             <relatie_medicatieafspraak>
-               <identificatie value="MP612_migratieMA_TA612_PRK_MP612ID"
-                              root="2.16.840.1.113883.2.4.3.11.999.77.612.1"/>
+               <identificatie value="MP612_migratieMP9_PRK_MP612ID"
+                              root="1.3.6.1.4.1.58606.1.5.2.16.840.1.113883.2.4.3.11.999.77.612.1"/>
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
-            <identificatie value="MBH_hybmp9_duplicMBHgen_MA_TA612_ID_migrTA"
-                           root="2.16.840.1.113883.2.4.3.11.999.77.373784005.1"/>
+            <identificatie value="MBH_hybmp9_duplicMBHgen_MP9_ID_migrTA"
+                           root="2.16.840.1.113883.2.4.3.11.999.77.422037009.1"/>
             <medicamenteuze_behandeling_id value="23698"
                                            root="2.16.840.1.113883.2.4.3.11.61.2"/>
             <registratie_datum_tijd datatype="datetime"
@@ -318,11 +342,11 @@
                                 nullFlavor="NI"/>
             </gebruiksperiode>
             <verstrekker>
-               <zorgaanbieder value="d6844e544"
+               <zorgaanbieder value="d8245e499"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="d6844e664"
+               <farmaceutisch_product value="d8245e619"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
             <gebruiksinstructie>
@@ -336,7 +360,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="2"/>
+                           <nominale_waarde value="2">
+                              <adaextension>
+                                 <originalUCUM value="2"
+                                               unit="1"/>
+                                 <translation value="2"
+                                              code="245"
+                                              displayName="stuks"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuks"
@@ -353,9 +387,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="1"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -367,13 +400,13 @@
                </doseerinstructie>
             </gebruiksinstructie>
             <relatie_medicatieafspraak>
-               <identificatie value="MP612_migratieMA_TA612_ID_MP612ID"
-                              root="2.16.840.1.113883.2.4.3.11.999.77.612.1"/>
+               <identificatie value="MP612_migratieMP9_ID_MP612ID"
+                              root="1.3.6.1.4.1.58606.1.5.2.16.840.1.113883.2.4.3.11.999.77.612.1"/>
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
-            <identificatie value="MBH_hybmp9_duplicMBHgen_MA_TA612_verPRK_migrTA"
-                           root="2.16.840.1.113883.2.4.3.11.999.77.373784005.1"/>
+            <identificatie value="MBH_hybmp9_duplicMBHgen_MP9_verPRK_migrTA"
+                           root="2.16.840.1.113883.2.4.3.11.999.77.422037009.1"/>
             <medicamenteuze_behandeling_id value="31089"
                                            root="2.16.840.1.113883.2.4.3.11.61.2"/>
             <registratie_datum_tijd datatype="datetime"
@@ -385,11 +418,11 @@
                                 nullFlavor="NI"/>
             </gebruiksperiode>
             <verstrekker>
-               <zorgaanbieder value="d6844e544"
+               <zorgaanbieder value="d8245e499"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="d6844e804"
+               <farmaceutisch_product value="d8245e759"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
             <gebruiksinstructie>
@@ -403,7 +436,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="1"/>
+                           <nominale_waarde value="1">
+                              <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -420,9 +463,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <frequency value="1"/>
                                  <period value="1"/>
                                  <periodUnit value="d"/>
@@ -434,12 +476,12 @@
                </doseerinstructie>
             </gebruiksinstructie>
             <relatie_medicatieafspraak>
-               <identificatie value="MP612_migratieMA_TA612_verPRK_MP612ID"
-                              root="2.16.840.1.113883.2.4.3.11.999.77.612.1"/>
+               <identificatie value="MP612_verPRK_Prescription"
+                              root="1.3.6.1.4.1.58606.1.5.2.16.840.1.113883.2.4.3.11.999.77.612.1"/>
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <bouwstenen>
-            <farmaceutisch_product id="d6844e67">
+            <farmaceutisch_product id="d8245e67">
                <product_code code="60054"
                              codeSystem="2.16.840.1.113883.2.4.4.10"
                              codeSystemName="G-Standaard PRK"
@@ -449,7 +491,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="OMEPRAZOL CAPSULE MSR 10MG"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="d6844e220">
+            <farmaceutisch_product id="d8245e205">
                <product_code code="21083"
                              codeSystem="2.16.840.1.113883.2.4.4.10"
                              codeSystemName="G-Standaard PRK"
@@ -459,7 +501,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="ENALAPRIL TABLET 10MG"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="d6844e372">
+            <farmaceutisch_product id="d8245e342">
                <product_code code="67814"
                              codeSystem="2.16.840.1.113883.2.4.4.10"
                              codeSystemName="G-Standaard PRK"
@@ -469,7 +511,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="SIMVASTATINE TABLET FO 20MG"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="d6844e524">
+            <farmaceutisch_product id="d8245e479">
                <product_code code="1544977"
                              codeSystem="2.16.840.1.113883.2.4.4.7"
                              codeSystemName="G-Standaard HPK"
@@ -483,7 +525,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="OMEPRAZOL CAPSULE MSR 10MG"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="d6844e664">
+            <farmaceutisch_product id="d8245e619">
                <product_code code="2397943"
                              codeSystem="2.16.840.1.113883.2.4.4.7"
                              codeSystemName="G-Standaard HPK"
@@ -497,7 +539,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="ENALAPRIL TABLET 10MG"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="d6844e804">
+            <farmaceutisch_product id="d8245e759">
                <product_code code="1651544"
                              codeSystem="2.16.840.1.113883.2.4.4.7"
                              codeSystemName="G-Standaard HPK"
@@ -511,7 +553,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="PRAVASTATINE TABLET 20MG"/>
             </farmaceutisch_product>
-            <zorgverlener id="d6844e81">
+            <zorgverlener id="d8245e81">
                <zorgverlener_identificatienummer value="000001111"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -527,11 +569,11 @@
                             codeSystemVersion="2020-10-23T00:00:00"
                             displayName="Huisartsen, niet nader gespecificeerd"/>
                <zorgaanbieder>
-                  <zorgaanbieder value="d6844e102"
+                  <zorgaanbieder value="d8245e102"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d6844e102">
+            <zorgaanbieder id="d8245e102">
                <zorgaanbieder_identificatienummer value="00001111"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Huisartsenpraktijk Pulver &amp; Partners"/>
@@ -545,7 +587,7 @@
                                displayName="Werkadres"/>
                </adresgegevens>
             </zorgaanbieder>
-            <zorgaanbieder id="d6844e544">
+            <zorgaanbieder id="d8245e499">
                <zorgaanbieder_identificatienummer value="01236578"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Apotheek De Gulle Gaper"/>

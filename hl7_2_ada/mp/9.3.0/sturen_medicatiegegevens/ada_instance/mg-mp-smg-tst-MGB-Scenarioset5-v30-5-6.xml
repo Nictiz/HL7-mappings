@@ -50,7 +50,7 @@
                            unit="dag"/>
             </gebruiksperiode>
             <gebruiksproduct>
-               <farmaceutisch_product value="d21555e64"
+               <farmaceutisch_product value="d23102e64"
                                       datatype="reference"/>
             </gebruiksproduct>
             <gebruiksinstructie>
@@ -66,7 +66,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="1"/>
+                           <nominale_waarde value="1">
+                              <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -83,9 +93,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <boundsDuration>
                                     <value value="4"/>
                                     <unit value="dag"/>
@@ -107,13 +116,13 @@
             </informant>
             <auteur>
                <auteur_is_zorgverlener>
-                  <zorgverlener value="d21555e80"
+                  <zorgverlener value="d23102e80"
                                 datatype="reference"/>
                </auteur_is_zorgverlener>
             </auteur>
          </medicatiegebruik>
          <bouwstenen>
-            <farmaceutisch_product id="d21555e64">
+            <farmaceutisch_product id="d23102e64">
                <product_code code="1592904"
                              codeSystem="2.16.840.1.113883.2.4.4.7"
                              codeSystemName="G-Standaard HPK"
@@ -127,7 +136,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="DICLOFENAC-KALIUM TABLET OMHULD 12,5MG"/>
             </farmaceutisch_product>
-            <zorgverlener id="d21555e80">
+            <zorgverlener id="d23102e80">
                <zorgverlener_identificatienummer value="000001111"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -143,11 +152,11 @@
                             codeSystemVersion="2020-10-23T00:00:00"
                             displayName="Huisartsen, niet nader gespecificeerd"/>
                <zorgaanbieder>
-                  <zorgaanbieder value="d21555e101"
+                  <zorgaanbieder value="d23102e101"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d21555e101">
+            <zorgaanbieder id="d23102e101">
                <zorgaanbieder_identificatienummer value="00001111"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Huisartsenpraktijk Pulver &amp; Partners"/>

@@ -42,7 +42,7 @@
             <medicamenteuze_behandeling_id value="MBH_300_SCRIPT5-tmgs"
                                            root="2.16.840.1.113883.2.4.3.11.999.77.1.1"/>
             <toedienings_product>
-               <farmaceutisch_product value="d16852e65"
+               <farmaceutisch_product value="d18315e65"
                                       datatype="reference"/>
             </toedienings_product>
             <registratie_datum_tijd datatype="datetime"
@@ -50,7 +50,17 @@
             <toedienings_datum_tijd datatype="datetime"
                                     value="2023-12-31T20:00:00+01:00"/>
             <toegediende_hoeveelheid>
-               <aantal value="1"/>
+               <aantal value="1">
+                  <adaextension>
+                     <originalUCUM value="1"
+                                   unit="1"/>
+                     <translation value="1"
+                                  code="245"
+                                  displayName="stuk"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
@@ -70,13 +80,13 @@
             </relatie_toedieningsafspraak>
             <toediener>
                <zorgverlener>
-                  <zorgverlener value="d16852e81"
+                  <zorgverlener value="d18315e81"
                                 datatype="reference"/>
                </zorgverlener>
             </toediener>
          </medicatietoediening>
          <bouwstenen>
-            <farmaceutisch_product id="d16852e65">
+            <farmaceutisch_product id="d18315e65">
                <product_code code="611662"
                              codeSystem="2.16.840.1.113883.2.4.4.7"
                              codeSystemName="G-Standaard HPK"
@@ -89,7 +99,7 @@
                              codeSystem="2.16.840.1.113883.2.4.4.1"
                              displayName="TEMAZEPAM CAPSULE 20MG"/>
             </farmaceutisch_product>
-            <zorgverlener id="d16852e81">
+            <zorgverlener id="d18315e81">
                <zorgverlener_identificatienummer value="222220000"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -104,11 +114,11 @@
                             codeSystemVersion="2020-10-23T00:00:00"
                             displayName="Verpleegkundigen, niet nader gespecificeerd"/>
                <zorgaanbieder>
-                  <zorgaanbieder value="d16852e99"
+                  <zorgaanbieder value="d18315e99"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d16852e99">
+            <zorgaanbieder id="d18315e99">
                <zorgaanbieder_identificatienummer value="11110000"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Thuiszorg Om en Bij"/>

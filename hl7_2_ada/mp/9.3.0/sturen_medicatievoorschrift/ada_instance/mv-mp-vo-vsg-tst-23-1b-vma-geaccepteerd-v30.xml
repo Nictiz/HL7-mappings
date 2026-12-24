@@ -53,11 +53,11 @@
                               root="2.16.840.1.113883.2.4.3.11.999.77.422037009.1"/>
             </relatie_toedieningsafspraak>
             <voorschrijver>
-               <zorgverlener value="d40799e78"
+               <zorgverlener value="d42638e78"
                              datatype="reference"/>
             </voorschrijver>
             <afgesproken_geneesmiddel>
-               <farmaceutisch_product value="d40799e64"
+               <farmaceutisch_product value="d42638e64"
                                       datatype="reference"/>
             </afgesproken_geneesmiddel>
             <gebruiksinstructie>
@@ -71,7 +71,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="1"/>
+                           <nominale_waarde value="1">
+                              <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -109,22 +119,32 @@
             <verstrekkingsverzoek_datum_tijd datatype="datetime"
                                              value="2024-01-02T09:00:00+01:00"/>
             <auteur>
-               <zorgverlener value="d40799e78"
+               <zorgverlener value="d42638e78"
                              datatype="reference"/>
             </auteur>
             <te_verstrekken_geneesmiddel>
-               <farmaceutisch_product value="d40799e64"
+               <farmaceutisch_product value="d42638e64"
                                       datatype="reference"/>
             </te_verstrekken_geneesmiddel>
             <te_verstrekken_hoeveelheid>
-               <aantal value="28"/>
+               <aantal value="28">
+                  <adaextension>
+                     <originalUCUM value="28"
+                                   unit="1"/>
+                     <translation value="28"
+                                  code="245"
+                                  displayName="stuk"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
                         displayName="stuk"/>
             </te_verstrekken_hoeveelheid>
             <beoogd_verstrekker>
-               <zorgaanbieder value="d40799e226"
+               <zorgaanbieder value="d42638e226"
                               datatype="reference"/>
             </beoogd_verstrekker>
             <relatie_medicatieafspraak>
@@ -133,7 +153,7 @@
             </relatie_medicatieafspraak>
          </verstrekkingsverzoek>
          <bouwstenen>
-            <farmaceutisch_product id="d40799e64">
+            <farmaceutisch_product id="d42638e64">
                <product_code code="60062"
                              codeSystem="2.16.840.1.113883.2.4.4.10"
                              codeSystemName="G-Standaard PRK"
@@ -143,7 +163,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="OMEPRAZOL CAPSULE MSR 20MG"/>
             </farmaceutisch_product>
-            <zorgverlener id="d40799e78">
+            <zorgverlener id="d42638e78">
                <zorgverlener_identificatienummer value="000001111"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -170,11 +190,11 @@
                   </telefoonnummers>
                </contactgegevens>
                <zorgaanbieder>
-                  <zorgaanbieder value="d40799e101"
+                  <zorgaanbieder value="d42638e101"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d40799e101">
+            <zorgaanbieder id="d42638e101">
                <zorgaanbieder_identificatienummer value="00001111"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Huisartsenpraktijk Pulver &amp; Partners"/>
@@ -188,7 +208,7 @@
                                displayName="Werkadres"/>
                </adresgegevens>
             </zorgaanbieder>
-            <zorgaanbieder id="d40799e226">
+            <zorgaanbieder id="d42638e226">
                <zorgaanbieder_identificatienummer value="01236578"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Apotheek De Gulle Gaper"/>

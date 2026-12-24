@@ -49,11 +49,11 @@
                                 value="2024-01-29T23:59:59+01:00"/>
             </gebruiksperiode>
             <voorschrijver>
-               <zorgverlener value="d39560e78"
+               <zorgverlener value="d41381e78"
                              datatype="reference"/>
             </voorschrijver>
             <afgesproken_geneesmiddel>
-               <farmaceutisch_product value="d39560e64"
+               <farmaceutisch_product value="d41381e64"
                                       datatype="reference"/>
             </afgesproken_geneesmiddel>
             <gebruiksinstructie>
@@ -75,8 +75,28 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <minimum_waarde value="10"/>
-                           <maximum_waarde value="15"/>
+                           <minimum_waarde value="10">
+                              <adaextension>
+                                 <originalUCUM value="10"
+                                               unit="ml"/>
+                                 <translation value="10"
+                                              code="233"
+                                              displayName="milliliter"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </minimum_waarde>
+                           <maximum_waarde value="15">
+                              <adaextension>
+                                 <originalUCUM value="15"
+                                               unit="ml"/>
+                                 <translation value="15"
+                                              code="233"
+                                              displayName="milliliter"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </maximum_waarde>
                         </aantal>
                         <eenheid code="233"
                                  displayName="milliliter"
@@ -114,22 +134,32 @@
             <verstrekkingsverzoek_datum_tijd datatype="datetime"
                                              value="2024-01-01T08:18:00+01:00"/>
             <auteur>
-               <zorgverlener value="d39560e78"
+               <zorgverlener value="d41381e78"
                              datatype="reference"/>
             </auteur>
             <te_verstrekken_geneesmiddel>
-               <farmaceutisch_product value="d39560e64"
+               <farmaceutisch_product value="d41381e64"
                                       datatype="reference"/>
             </te_verstrekken_geneesmiddel>
             <te_verstrekken_hoeveelheid>
-               <aantal value="450"/>
+               <aantal value="450">
+                  <adaextension>
+                     <originalUCUM value="450"
+                                   unit="ml"/>
+                     <translation value="450"
+                                  code="233"
+                                  displayName="milliliter"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="233"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         codeSystemName="G-Standaard thesaurus basiseenheden"
                         displayName="milliliter"/>
             </te_verstrekken_hoeveelheid>
             <beoogd_verstrekker>
-               <zorgaanbieder value="d39560e237"
+               <zorgaanbieder value="d41381e237"
                               datatype="reference"/>
             </beoogd_verstrekker>
             <relatie_medicatieafspraak>
@@ -138,7 +168,7 @@
             </relatie_medicatieafspraak>
          </verstrekkingsverzoek>
          <bouwstenen>
-            <farmaceutisch_product id="d39560e64">
+            <farmaceutisch_product id="d41381e64">
                <product_code code="72664"
                              codeSystem="2.16.840.1.113883.2.4.4.10"
                              codeSystemName="G-Standaard PRK"
@@ -148,7 +178,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="WATERSTOFPEROXIDE CONC VOOR MONDSPOELING 30MG/ML"/>
             </farmaceutisch_product>
-            <zorgverlener id="d39560e78">
+            <zorgverlener id="d41381e78">
                <zorgverlener_identificatienummer value="000001111"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -175,11 +205,11 @@
                   </telefoonnummers>
                </contactgegevens>
                <zorgaanbieder>
-                  <zorgaanbieder value="d39560e101"
+                  <zorgaanbieder value="d41381e101"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d39560e101">
+            <zorgaanbieder id="d41381e101">
                <zorgaanbieder_identificatienummer value="00001111"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Huisartsenpraktijk Pulver &amp; Partners"/>
@@ -193,7 +223,7 @@
                                displayName="Werkadres"/>
                </adresgegevens>
             </zorgaanbieder>
-            <zorgaanbieder id="d39560e237">
+            <zorgaanbieder id="d41381e237">
                <zorgaanbieder_identificatienummer value="01236578"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Apotheek De Gulle Gaper"/>

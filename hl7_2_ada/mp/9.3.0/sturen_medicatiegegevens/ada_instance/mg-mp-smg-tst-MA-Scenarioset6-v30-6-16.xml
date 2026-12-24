@@ -49,11 +49,11 @@
                            unit="dag"/>
             </gebruiksperiode>
             <voorschrijver>
-               <zorgverlener value="d19927e78"
+               <zorgverlener value="d21444e78"
                              datatype="reference"/>
             </voorschrijver>
             <afgesproken_geneesmiddel>
-               <farmaceutisch_product value="d19927e64"
+               <farmaceutisch_product value="d21444e64"
                                       datatype="reference"/>
             </afgesproken_geneesmiddel>
             <gebruiksinstructie>
@@ -67,7 +67,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="5"/>
+                           <nominale_waarde value="5">
+                              <adaextension>
+                                 <originalUCUM value="5"
+                                               unit="1"/>
+                                 <translation value="5"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -80,9 +90,8 @@
                                  codeSystem="2.16.840.1.113883.6.96"/>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <when value="EVE"/>
                               </repeat>
                            </effectiveTime>
@@ -93,7 +102,7 @@
             </gebruiksinstructie>
          </medicatieafspraak>
          <bouwstenen>
-            <farmaceutisch_product id="d19927e64">
+            <farmaceutisch_product id="d21444e64">
                <product_code code="106720"
                              codeSystem="2.16.840.1.113883.2.4.4.10"
                              codeSystemName="G-Standaard PRK"
@@ -103,7 +112,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="FYTOMENADION TABLET 1MG"/>
             </farmaceutisch_product>
-            <zorgverlener id="d19927e78">
+            <zorgverlener id="d21444e78">
                <zorgverlener_identificatienummer value="000001111"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -119,11 +128,11 @@
                             codeSystemVersion="2020-10-23T00:00:00"
                             displayName="Huisartsen, niet nader gespecificeerd"/>
                <zorgaanbieder>
-                  <zorgaanbieder value="d19927e99"
+                  <zorgaanbieder value="d21444e99"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d19927e99">
+            <zorgaanbieder id="d21444e99">
                <zorgaanbieder_identificatienummer value="00001111"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Huisartsenpraktijk Pulver &amp; Partners"/>

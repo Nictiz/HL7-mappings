@@ -50,7 +50,7 @@
                                 value="2024-01-15T12:00:00+01:00"/>
             </gebruiksperiode>
             <gebruiksproduct>
-               <farmaceutisch_product value="d21934e64"
+               <farmaceutisch_product value="d23488e64"
                                       datatype="reference"/>
             </gebruiksproduct>
             <gebruiksinstructie>
@@ -64,7 +64,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="1"/>
+                           <nominale_waarde value="1">
+                              <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -81,9 +91,8 @@
                         </frequentie>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <duration value="16"/>
                                  <durationUnit value="h"/>
                                  <frequency value="1"/>
@@ -105,7 +114,7 @@
                               root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
             </relatie_medicatieafspraak>
             <voorschrijver>
-               <zorgverlener value="d21934e199"
+               <zorgverlener value="d23488e199"
                              datatype="reference"/>
             </voorschrijver>
             <informant>
@@ -113,13 +122,13 @@
             </informant>
             <auteur>
                <auteur_is_zorgverlener>
-                  <zorgverlener value="d21934e199"
+                  <zorgverlener value="d23488e199"
                                 datatype="reference"/>
                </auteur_is_zorgverlener>
             </auteur>
          </medicatiegebruik>
          <bouwstenen>
-            <farmaceutisch_product id="d21934e64">
+            <farmaceutisch_product id="d23488e64">
                <product_code code="1013602"
                              codeSystem="2.16.840.1.113883.2.4.4.7"
                              codeSystemName="G-Standaard HPK"
@@ -133,7 +142,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="NITROGLYCERINE PLEISTER 5MG/24UUR (DEPONIT T)"/>
             </farmaceutisch_product>
-            <zorgverlener id="d21934e199">
+            <zorgverlener id="d23488e199">
                <zorgverlener_identificatienummer value="000001111"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -149,11 +158,11 @@
                             codeSystemVersion="2020-10-23T00:00:00"
                             displayName="Huisartsen, niet nader gespecificeerd"/>
                <zorgaanbieder>
-                  <zorgaanbieder value="d21934e220"
+                  <zorgaanbieder value="d23488e220"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d21934e220">
+            <zorgaanbieder id="d23488e220">
                <zorgaanbieder_identificatienummer value="00001111"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Huisartsenpraktijk Pulver &amp; Partners"/>

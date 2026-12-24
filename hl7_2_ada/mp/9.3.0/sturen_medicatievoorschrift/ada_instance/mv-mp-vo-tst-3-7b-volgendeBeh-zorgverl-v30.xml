@@ -57,14 +57,14 @@
                               root="2.16.840.1.113883.2.4.3.11.999.77.16076005.1"/>
             </relatie_medicatieafspraak>
             <voorschrijver>
-               <zorgverlener value="d38183e81"
+               <zorgverlener value="d39983e81"
                              datatype="reference"/>
             </voorschrijver>
             <reden_wijzigen_of_staken code="305335007"
                                       codeSystem="2.16.840.1.113883.6.96"
                                       displayName="opname in instelling"/>
             <afgesproken_geneesmiddel>
-               <farmaceutisch_product value="d38183e67"
+               <farmaceutisch_product value="d39983e67"
                                       datatype="reference"/>
             </afgesproken_geneesmiddel>
             <gebruiksinstructie>
@@ -78,7 +78,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="1"/>
+                           <nominale_waarde value="1">
+                              <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              displayName="stuk"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="245"
                                  displayName="stuk"
@@ -109,7 +119,7 @@
             </gebruiksinstructie>
          </medicatieafspraak>
          <bouwstenen>
-            <farmaceutisch_product id="d38183e67">
+            <farmaceutisch_product id="d39983e67">
                <product_code code="105678"
                              codeSystem="2.16.840.1.113883.2.4.4.10"
                              codeSystemName="G-Standaard PRK"
@@ -119,7 +129,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="APIXABAN TABLET 5MG"/>
             </farmaceutisch_product>
-            <zorgverlener id="d38183e81">
+            <zorgverlener id="d39983e81">
                <zorgverlener_identificatienummer value="000002222"
                                                  root="2.16.528.1.1007.3.1"/>
                <naamgegevens>
@@ -146,11 +156,11 @@
                   </telefoonnummers>
                </contactgegevens>
                <zorgaanbieder>
-                  <zorgaanbieder value="d38183e104"
+                  <zorgaanbieder value="d39983e104"
                                  datatype="reference"/>
                </zorgaanbieder>
             </zorgverlener>
-            <zorgaanbieder id="d38183e104">
+            <zorgaanbieder id="d39983e104">
                <zorgaanbieder_identificatienummer value="00004444"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Ziekenhuis het Gele Hart"/>

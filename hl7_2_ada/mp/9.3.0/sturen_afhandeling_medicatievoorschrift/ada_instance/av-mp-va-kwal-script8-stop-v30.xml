@@ -52,14 +52,14 @@
                                            codeSystem="2.16.840.1.113883.6.96"
                                            displayName="stopgezet"/>
             <verstrekker>
-               <zorgaanbieder value="d42353e84"
+               <zorgaanbieder value="d44157e84"
                               datatype="reference"/>
             </verstrekker>
             <toedieningsafspraak_reden_wijzigen_of_staken code="62014003"
                                                           codeSystem="2.16.840.1.113883.6.96"
                                                           displayName="ongewenste reactie op medicatie en/of drugs"/>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="d42353e64"
+               <farmaceutisch_product value="d44157e64"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
             <gebruiksinstructie>
@@ -73,7 +73,17 @@
                   <dosering>
                      <keerdosis>
                         <aantal>
-                           <nominale_waarde value="0.6"/>
+                           <nominale_waarde value="0.6">
+                              <adaextension>
+                                 <originalUCUM value="0.6"
+                                               unit="ml"/>
+                                 <translation value="0.6"
+                                              code="233"
+                                              displayName="milliliter"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              codeSystemName="G-Standaard thesaurus basiseenheden"/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="233"
                                  displayName="milliliter"
@@ -85,9 +95,8 @@
                                      datatype="time"/>
                         <adaextension>
                            <effectiveTime xsi:type="Timing"
-                                          xmlns="http://hl7.org/fhir"
-                                          xmlns:pharm="urn:ihe:pharm:medication">
-                              <repeat>
+                                          xmlns="http://hl7.org/fhir">
+                              <repeat xmlns:pharm="urn:ihe:pharm:medication">
                                  <timeOfDay value="12:00:00"/>
                               </repeat>
                            </effectiveTime>
@@ -106,7 +115,7 @@
             </relatie_toedieningsafspraak>
          </toedieningsafspraak>
          <bouwstenen>
-            <farmaceutisch_product id="d42353e64">
+            <farmaceutisch_product id="d44157e64">
                <product_code code="1184601"
                              codeSystem="2.16.840.1.113883.2.4.4.7"
                              codeSystemName="G-Standaard HPK"
@@ -120,7 +129,7 @@
                              codeSystemName="G-Standaard GPK"
                              displayName="NADROPARINE INJVLST 19000IE/ML"/>
             </farmaceutisch_product>
-            <zorgaanbieder id="d42353e84">
+            <zorgaanbieder id="d44157e84">
                <zorgaanbieder_identificatienummer value="01236578"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam value="Apotheek De Gulle Gaper"/>

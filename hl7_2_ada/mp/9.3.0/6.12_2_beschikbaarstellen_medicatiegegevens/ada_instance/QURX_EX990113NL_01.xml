@@ -1,3 +1,4 @@
+<!--Generated from HL7v3 verstrekkingenlijst 6.12 xml with message id (QURX_IN990113NL/id) root: 2.16.840.1.113883.2.4.6.6.1.1 and extension: 0123456789.-->
 <adaxml xsi:noNamespaceSchemaLocation="../../beschikbaarstellen_medicatiegegevens/ada_schemas/ada_beschikbaarstellen_medicatiegegevens.xsd"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
    <meta status="new"
@@ -47,20 +48,24 @@
                       codeSystem="2.16.840.1.113883.5.1"/>
          </patient>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.528.1.1007.3.3.1234567.3"
                            value="mag01"/>
             <medicamenteuze_behandeling_id value="mag01"
                                            root="1.3.6.1.4.1.58606.1.2.2.16.528.1.1007.3.3.1234567.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2016-03-03"/>
+            <!--gebruiksperiode-->
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3e2aeb61-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-bf7a80e3-6aa8-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="gebruik volgens schema"/>
                <toedieningsweg code="NI"
@@ -69,11 +74,7 @@
                <aanvullende_instructie code="1131"
                                        codeSystem="2.16.840.1.113883.2.4.4.5"
                                        displayName="gebruik volgens schema"/>
-               <doseerinstructie>
-                  <dosering>
-                     <toedieningsschema/>
-                  </dosering>
-               </doseerinstructie>
+               <!--mp9-doseerinstructie-from-mp612-freq-->
             </gebruiksinstructie>
             <relatie_medicatieafspraak>
                <identificatie value="UNK"
@@ -81,35 +82,49 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.528.1.1007.3.3.1234567.3"
                            value="0123456702"/>
             <medicamenteuze_behandeling_id value="1417762"
                                            root="2.16.840.1.113883.2.4.3.11.61.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2005-01-28"/>
+            <!--gebruiksperiode-->
             <gebruiksperiode>
                <tijds_duur value="21"
                            unit="dag"/>
             </gebruiksperiode>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3e2aebe2-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-6c374f48-6b36-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="gedurende 21 dagen, 3 maal per dag 1 zakje"/>
                <toedieningsweg code="NI"
                                codeSystem="2.16.840.1.113883.5.1008"
                                displayName="geen informatie"/>
+               <!--mp9-doseerinstructie-from-mp612-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
                      <keerdosis>
+                        <!--mp9-aantalEnEenheid-->
                         <aantal>
                            <nominale_waarde value="1">
                               <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="Stuk"/>
                                  <translation value="1"
                                               code="121"
                                               codeSystem="2.16.840.1.113883.2.4.4.1.361"
@@ -122,6 +137,7 @@
                                  displayName="Stuk"/>
                      </keerdosis>
                      <toedieningsschema>
+                        <!--mp9-vaste-frequentie-from-mp-612-->
                         <frequentie>
                            <aantal>
                               <nominale_waarde value="3"/>
@@ -139,35 +155,49 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.528.1.1007.3.3.1234567.3"
                            value="0123456703"/>
             <medicamenteuze_behandeling_id value="1167871"
                                            root="2.16.840.1.113883.2.4.3.11.61.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2005-01-28"/>
+            <!--gebruiksperiode-->
             <gebruiksperiode>
                <tijds_duur value="14"
                            unit="dag"/>
             </gebruiksperiode>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3e2aec54-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-65133d4f-6aee-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="2 maal per dag 1 tot 2 tabletten"/>
                <toedieningsweg code="NI"
                                codeSystem="2.16.840.1.113883.5.1008"
                                displayName="geen informatie"/>
+               <!--mp9-doseerinstructie-from-mp612-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
                      <keerdosis>
+                        <!--mp9-aantalEnEenheid-->
                         <aantal>
                            <minimum_waarde value="1">
                               <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="Stuk"/>
                                  <translation value="1"
                                               code="100"
                                               codeSystem="2.16.840.1.113883.2.4.4.1.361"
@@ -176,6 +206,12 @@
                            </minimum_waarde>
                            <maximum_waarde value="2">
                               <adaextension>
+                                 <originalUCUM value="2"
+                                               unit="1"/>
+                                 <translation value="2"
+                                              code="245"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="Stuk"/>
                                  <translation value="2"
                                               code="100"
                                               codeSystem="2.16.840.1.113883.2.4.4.1.361"
@@ -188,6 +224,7 @@
                                  displayName="Stuk"/>
                      </keerdosis>
                      <toedieningsschema>
+                        <!--mp9-vaste-frequentie-from-mp-612-->
                         <frequentie>
                            <aantal>
                               <nominale_waarde value="2"/>
@@ -205,31 +242,46 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.528.1.1007.3.3.1234567.3"
                            value="0123456704"/>
             <medicamenteuze_behandeling_id value="1110837"
                                            root="2.16.840.1.113883.2.4.3.11.61.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2005-01-28"/>
+            <!--gebruiksperiode-->
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3e2aecd0-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-100309c5-6b18-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="1 tot 2 maal per dag 1 tablet"/>
                <toedieningsweg code="NI"
                                codeSystem="2.16.840.1.113883.5.1008"
                                displayName="geen informatie"/>
+               <!--variabele frequentie in effectiveTime of comp, 2 mars, 1 vast, 1 zo nodig, parallel, zelfde keerdosis-->
+               <!--mp9-doseerinstructie-from-mp612-var-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
                      <keerdosis>
+                        <!--mp9-aantalEnEenheid-->
                         <aantal>
                            <nominale_waarde value="1">
                               <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="Stuk"/>
                                  <translation value="1"
                                               code="100"
                                               codeSystem="2.16.840.1.113883.2.4.4.1.361"
@@ -260,31 +312,45 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.528.1.1007.3.3.1234567.3"
                            value="0123456705"/>
             <medicamenteuze_behandeling_id value="619094"
                                            root="2.16.840.1.113883.2.4.3.11.61.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2005-01-28"/>
+            <!--gebruiksperiode-->
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3e2aed5e-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-83dcfcd5-6b1a-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="1 maal per jaar 2 tabletten"/>
                <toedieningsweg code="NI"
                                codeSystem="2.16.840.1.113883.5.1008"
                                displayName="geen informatie"/>
+               <!--mp9-doseerinstructie-from-mp612-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
                      <keerdosis>
+                        <!--mp9-aantalEnEenheid-->
                         <aantal>
                            <nominale_waarde value="2">
                               <adaextension>
+                                 <originalUCUM value="2"
+                                               unit="1"/>
+                                 <translation value="2"
+                                              code="245"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="Stuk"/>
                                  <translation value="2"
                                               code="100"
                                               codeSystem="2.16.840.1.113883.2.4.4.1.361"
@@ -297,6 +363,7 @@
                                  displayName="Stuk"/>
                      </keerdosis>
                      <toedieningsschema>
+                        <!--mp9-vaste-frequentie-from-mp-612-->
                         <frequentie>
                            <aantal>
                               <nominale_waarde value="1"/>
@@ -314,28 +381,38 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.528.1.1007.3.3.1234567.3"
                            value="0123456706"/>
             <medicamenteuze_behandeling_id value="1099280"
                                            root="2.16.840.1.113883.2.4.3.11.61.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2005-01-28"/>
+            <!--gebruiksperiode-->
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3e2aedc5-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-1a38f1ba-6ab4-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="1 tot 2 maal per week zonodig"/>
                <toedieningsweg code="NI"
                                codeSystem="2.16.840.1.113883.5.1008"
                                displayName="geen informatie"/>
+               <!--variabele frequentie in effectiveTime of comp, 2 mars, minimaal een precondition (indien 1 is die anders dan de 1137, want anders eerder gematcht), parallel-->
+               <!--mp9-doseerinstructie-from-mp612-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
+                     <!--geen hl7 quantity (mp9-hoeveelheid for keerdosis) in input-->
                      <toedieningsschema>
+                        <!--mp9-vaste-frequentie-from-mp-612-->
                         <frequentie>
                            <aantal>
                               <nominale_waarde value="1"/>
@@ -351,9 +428,14 @@
                      </zo_nodig>
                   </dosering>
                </doseerinstructie>
+               <!--mp9-doseerinstructie-from-mp612-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
+                     <!--geen hl7 quantity (mp9-hoeveelheid for keerdosis) in input-->
                      <toedieningsschema>
+                        <!--mp9-vaste-frequentie-from-mp-612-->
                         <frequentie>
                            <aantal>
                               <nominale_waarde value="1"/>
@@ -376,31 +458,45 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.528.1.1007.3.3.1234567.3"
                            value="0123456707"/>
             <medicamenteuze_behandeling_id value="719374"
                                            root="2.16.840.1.113883.2.4.3.11.61.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2005-01-28"/>
+            <!--gebruiksperiode-->
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3e2aee45-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-9745ed11-6a98-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="1 maal per dag een kwart tablet"/>
                <toedieningsweg code="NI"
                                codeSystem="2.16.840.1.113883.5.1008"
                                displayName="geen informatie"/>
+               <!--mp9-doseerinstructie-from-mp612-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
                      <keerdosis>
+                        <!--mp9-aantalEnEenheid-->
                         <aantal>
                            <nominale_waarde value="0.25">
                               <adaextension>
+                                 <originalUCUM value="0.25"
+                                               unit="1"/>
+                                 <translation value="0.25"
+                                              code="245"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="Stuk"/>
                                  <translation value="0.25"
                                               code="100"
                                               codeSystem="2.16.840.1.113883.2.4.4.1.361"
@@ -413,6 +509,7 @@
                                  displayName="Stuk"/>
                      </keerdosis>
                      <toedieningsschema>
+                        <!--mp9-vaste-frequentie-from-mp-612-->
                         <frequentie>
                            <aantal>
                               <nominale_waarde value="1"/>
@@ -430,31 +527,45 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.528.1.1007.3.3.1234567.3"
                            value="0123456708"/>
             <medicamenteuze_behandeling_id value="219584"
                                            root="2.16.840.1.113883.2.4.3.11.61.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2005-01-28"/>
+            <!--gebruiksperiode-->
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3dc435cc-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-7903e65e-6b4a-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="per week 15 milliliter"/>
                <toedieningsweg code="NI"
                                codeSystem="2.16.840.1.113883.5.1008"
                                displayName="geen informatie"/>
+               <!--mp9-doseerinstructie-from-mp612-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
                      <keerdosis>
+                        <!--mp9-aantalEnEenheid-->
                         <aantal>
                            <nominale_waarde value="15">
                               <adaextension>
+                                 <originalUCUM value="15"
+                                               unit="ml"/>
+                                 <translation value="15"
+                                              code="233"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="Milliliter"/>
                                  <translation value="15"
                                               code="56"
                                               codeSystem="2.16.840.1.113883.2.4.4.1.361"
@@ -467,6 +578,7 @@
                                  displayName="Milliliter"/>
                      </keerdosis>
                      <toedieningsschema>
+                        <!--mp9-vaste-frequentie-from-mp-612-->
                         <frequentie>
                            <aantal>
                               <nominale_waarde value="1"/>
@@ -484,31 +596,46 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.528.1.1007.3.3.1234567.3"
                            value="0123456709"/>
             <medicamenteuze_behandeling_id value="1037137"
                                            root="2.16.840.1.113883.2.4.3.11.61.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2005-01-28"/>
+            <!--gebruiksperiode-->
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3dc43638-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-e05af25b-6b4f-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="1 tot 3 maal per week 2 tabletten"/>
                <toedieningsweg code="NI"
                                codeSystem="2.16.840.1.113883.5.1008"
                                displayName="geen informatie"/>
+               <!--variabele frequentie in effectiveTime of comp, 2 mars, 1 vast, 1 zo nodig, parallel, zelfde keerdosis-->
+               <!--mp9-doseerinstructie-from-mp612-var-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
                      <keerdosis>
+                        <!--mp9-aantalEnEenheid-->
                         <aantal>
                            <nominale_waarde value="2">
                               <adaextension>
+                                 <originalUCUM value="2"
+                                               unit="1"/>
+                                 <translation value="2"
+                                              code="245"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="Stuk"/>
                                  <translation value="2"
                                               code="100"
                                               codeSystem="2.16.840.1.113883.2.4.4.1.361"
@@ -539,31 +666,45 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.528.1.1007.3.3.1234567.3"
                            value="0123456710"/>
             <medicamenteuze_behandeling_id value="1421778"
                                            root="2.16.840.1.113883.2.4.3.11.61.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2005-01-28"/>
+            <!--gebruiksperiode-->
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3dc436c2-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-c4db746d-6b3b-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="1 maal per week 6 tabletten"/>
                <toedieningsweg code="NI"
                                codeSystem="2.16.840.1.113883.5.1008"
                                displayName="geen informatie"/>
+               <!--mp9-doseerinstructie-from-mp612-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
                      <keerdosis>
+                        <!--mp9-aantalEnEenheid-->
                         <aantal>
                            <nominale_waarde value="6">
                               <adaextension>
+                                 <originalUCUM value="6"
+                                               unit="1"/>
+                                 <translation value="6"
+                                              code="245"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="Stuk"/>
                                  <translation value="6"
                                               code="100"
                                               codeSystem="2.16.840.1.113883.2.4.4.1.361"
@@ -576,6 +717,7 @@
                                  displayName="Stuk"/>
                      </keerdosis>
                      <toedieningsschema>
+                        <!--mp9-vaste-frequentie-from-mp-612-->
                         <frequentie>
                            <aantal>
                               <nominale_waarde value="1"/>
@@ -593,31 +735,45 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.528.1.1007.3.3.1234567.3"
                            value="0123456711"/>
             <medicamenteuze_behandeling_id value="101079"
                                            root="2.16.840.1.113883.2.4.3.11.61.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2005-01-28"/>
+            <!--gebruiksperiode-->
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3dc4372e-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-093bcbdf-6aee-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="1 maal per dag 10 milliliter"/>
                <toedieningsweg code="NI"
                                codeSystem="2.16.840.1.113883.5.1008"
                                displayName="geen informatie"/>
+               <!--mp9-doseerinstructie-from-mp612-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
                      <keerdosis>
+                        <!--mp9-aantalEnEenheid-->
                         <aantal>
                            <nominale_waarde value="10">
                               <adaextension>
+                                 <originalUCUM value="10"
+                                               unit="ml"/>
+                                 <translation value="10"
+                                              code="233"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="Milliliter"/>
                                  <translation value="10"
                                               code="56"
                                               codeSystem="2.16.840.1.113883.2.4.4.1.361"
@@ -630,6 +786,7 @@
                                  displayName="Milliliter"/>
                      </keerdosis>
                      <toedieningsschema>
+                        <!--mp9-vaste-frequentie-from-mp-612-->
                         <frequentie>
                            <aantal>
                               <nominale_waarde value="1"/>
@@ -647,31 +804,45 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.528.1.1007.3.3.1234567.3"
                            value="0123456712"/>
             <medicamenteuze_behandeling_id value="850144"
                                            root="2.16.840.1.113883.2.4.3.11.61.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2005-01-28"/>
+            <!--gebruiksperiode-->
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3dc43795-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-d01ed050-6b73-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="2 maal per dag 1 druppel"/>
                <toedieningsweg code="NI"
                                codeSystem="2.16.840.1.113883.5.1008"
                                displayName="geen informatie"/>
+               <!--mp9-doseerinstructie-from-mp612-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
                      <keerdosis>
+                        <!--mp9-aantalEnEenheid-->
                         <aantal>
                            <nominale_waarde value="1">
                               <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="[drp]"/>
+                                 <translation value="1"
+                                              code="303"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="Druppel"/>
                                  <translation value="1"
                                               code="20"
                                               codeSystem="2.16.840.1.113883.2.4.4.1.361"
@@ -684,6 +855,7 @@
                                  displayName="Druppel"/>
                      </keerdosis>
                      <toedieningsschema>
+                        <!--mp9-vaste-frequentie-from-mp-612-->
                         <frequentie>
                            <aantal>
                               <nominale_waarde value="2"/>
@@ -701,35 +873,49 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.528.1.1007.3.3.1234567.3"
                            value="0123456713"/>
             <medicamenteuze_behandeling_id value="1476866"
                                            root="2.16.840.1.113883.2.4.3.11.61.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2005-01-28"/>
+            <!--gebruiksperiode-->
             <gebruiksperiode>
                <tijds_duur value="21"
                            unit="dag"/>
             </gebruiksperiode>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3dc437fc-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-169cb73f-6b7d-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="gedurende 21 dagen, elke 2 dagen 1 inhalatie"/>
                <toedieningsweg code="NI"
                                codeSystem="2.16.840.1.113883.5.1008"
                                displayName="geen informatie"/>
+               <!--mp9-doseerinstructie-from-mp612-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
                      <keerdosis>
+                        <!--mp9-aantalEnEenheid-->
                         <aantal>
                            <nominale_waarde value="1">
                               <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="208"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="Dosis"/>
                                  <translation value="1"
                                               code="36"
                                               codeSystem="2.16.840.1.113883.2.4.4.1.361"
@@ -742,6 +928,7 @@
                                  displayName="Dosis"/>
                      </keerdosis>
                      <toedieningsschema>
+                        <!--mp9-vaste-frequentie-from-mp-612-->
                         <frequentie>
                            <aantal>
                               <nominale_waarde value="1"/>
@@ -759,31 +946,46 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.528.1.1007.3.3.1234567.3"
                            value="0123456715"/>
             <medicamenteuze_behandeling_id value="1010964"
                                            root="2.16.840.1.113883.2.4.3.11.61.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2005-01-28"/>
+            <!--gebruiksperiode-->
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3dc4386b-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-6c076652-6aba-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="1 tot 3 maal per dag 1 tot 2 tabletten"/>
                <toedieningsweg code="NI"
                                codeSystem="2.16.840.1.113883.5.1008"
                                displayName="geen informatie"/>
+               <!--variabele frequentie in effectiveTime of comp, 2 mars, 1 vast, 1 zo nodig, parallel, zelfde keerdosis-->
+               <!--mp9-doseerinstructie-from-mp612-var-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
                      <keerdosis>
+                        <!--mp9-aantalEnEenheid-->
                         <aantal>
                            <minimum_waarde value="1">
                               <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="Stuk"/>
                                  <translation value="1"
                                               code="100"
                                               codeSystem="2.16.840.1.113883.2.4.4.1.361"
@@ -792,6 +994,12 @@
                            </minimum_waarde>
                            <maximum_waarde value="2">
                               <adaextension>
+                                 <originalUCUM value="2"
+                                               unit="1"/>
+                                 <translation value="2"
+                                              code="245"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="Stuk"/>
                                  <translation value="2"
                                               code="100"
                                               codeSystem="2.16.840.1.113883.2.4.4.1.361"
@@ -822,31 +1030,45 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.528.1.1007.3.3.1234567.3"
                            value="0123456716"/>
             <medicamenteuze_behandeling_id value="710695"
                                            root="2.16.840.1.113883.2.4.3.11.61.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2005-01-28"/>
+            <!--gebruiksperiode-->
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3dc438f8-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-7896777e-6aea-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="3 maal per dag 1 eetlepel (= 15ml)"/>
                <toedieningsweg code="NI"
                                codeSystem="2.16.840.1.113883.5.1008"
                                displayName="geen informatie"/>
+               <!--mp9-doseerinstructie-from-mp612-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
                      <keerdosis>
+                        <!--mp9-aantalEnEenheid-->
                         <aantal>
                            <nominale_waarde value="15">
                               <adaextension>
+                                 <originalUCUM value="15"
+                                               unit="ml"/>
+                                 <translation value="15"
+                                              code="233"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="Milliliter"/>
                                  <translation value="1"
                                               code="10"
                                               codeSystem="2.16.840.1.113883.2.4.4.1.361"
@@ -859,6 +1081,7 @@
                                  displayName="Milliliter"/>
                      </keerdosis>
                      <toedieningsschema>
+                        <!--mp9-vaste-frequentie-from-mp-612-->
                         <frequentie>
                            <aantal>
                               <nominale_waarde value="3"/>
@@ -876,31 +1099,45 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.528.1.1007.3.3.1234567.3"
                            value="0123456717"/>
             <medicamenteuze_behandeling_id value="15261"
                                            root="2.16.840.1.113883.2.4.3.11.61.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2005-01-28"/>
+            <!--gebruiksperiode-->
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3dc4395e-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-50eaff62-6add-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="2 maal per dag 5 gram"/>
                <toedieningsweg code="NI"
                                codeSystem="2.16.840.1.113883.5.1008"
                                displayName="geen informatie"/>
+               <!--mp9-doseerinstructie-from-mp612-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
                      <keerdosis>
+                        <!--mp9-aantalEnEenheid-->
                         <aantal>
                            <nominale_waarde value="5">
                               <adaextension>
+                                 <originalUCUM value="5"
+                                               unit="g"/>
+                                 <translation value="5"
+                                              code="215"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="Gram"/>
                                  <translation value="5"
                                               code="34"
                                               codeSystem="2.16.840.1.113883.2.4.4.1.361"
@@ -913,6 +1150,7 @@
                                  displayName="Gram"/>
                      </keerdosis>
                      <toedieningsschema>
+                        <!--mp9-vaste-frequentie-from-mp-612-->
                         <frequentie>
                            <aantal>
                               <nominale_waarde value="2"/>
@@ -930,31 +1168,45 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.528.1.1007.3.3.1234567.3"
                            value="0123456718"/>
             <medicamenteuze_behandeling_id value="1029746"
                                            root="2.16.840.1.113883.2.4.3.11.61.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2005-01-28"/>
+            <!--gebruiksperiode-->
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3dc439c5-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-6333a9c5-6aa7-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="2 maal per dag 1 inhalatie"/>
                <toedieningsweg code="NI"
                                codeSystem="2.16.840.1.113883.5.1008"
                                displayName="geen informatie"/>
+               <!--mp9-doseerinstructie-from-mp612-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
                      <keerdosis>
+                        <!--mp9-aantalEnEenheid-->
                         <aantal>
                            <nominale_waarde value="1">
                               <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="208"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="Dosis"/>
                                  <translation value="1"
                                               code="36"
                                               codeSystem="2.16.840.1.113883.2.4.4.1.361"
@@ -967,6 +1219,7 @@
                                  displayName="Dosis"/>
                      </keerdosis>
                      <toedieningsschema>
+                        <!--mp9-vaste-frequentie-from-mp-612-->
                         <frequentie>
                            <aantal>
                               <nominale_waarde value="2"/>
@@ -984,31 +1237,45 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.528.1.1007.3.3.1234567.3"
                            value="0123456719"/>
             <medicamenteuze_behandeling_id value="836974"
                                            root="2.16.840.1.113883.2.4.3.11.61.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2005-06-29"/>
+            <!--gebruiksperiode-->
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3dc43a33-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-eeb0ef4c-6b00-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="1 maal per 3 dagen 1 pleister"/>
                <toedieningsweg code="NI"
                                codeSystem="2.16.840.1.113883.5.1008"
                                displayName="geen informatie"/>
+               <!--mp9-doseerinstructie-from-mp612-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
                      <keerdosis>
+                        <!--mp9-aantalEnEenheid-->
                         <aantal>
                            <nominale_waarde value="1">
                               <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="Stuk"/>
                                  <translation value="1"
                                               code="77"
                                               codeSystem="2.16.840.1.113883.2.4.4.1.361"
@@ -1021,6 +1288,7 @@
                                  displayName="Stuk"/>
                      </keerdosis>
                      <toedieningsschema>
+                        <!--mp9-vaste-frequentie-from-mp-612-->
                         <frequentie>
                            <aantal>
                               <nominale_waarde value="1"/>
@@ -1038,28 +1306,39 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.528.1.1007.3.3.1234567.3"
                            value="0123456720"/>
             <medicamenteuze_behandeling_id value="753696"
                                            root="2.16.840.1.113883.2.4.3.11.61.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2005-01-28"/>
+            <!--gebruiksperiode-->
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3dc43a9a-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-824d064e-6aac-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="zonodig"/>
                <toedieningsweg code="NI"
                                codeSystem="2.16.840.1.113883.5.1008"
                                displayName="geen informatie"/>
+               <!--mp9-doseerinstructie-from-mp612-freq-->
                <doseerinstructie>
                   <dosering>
-                     <toedieningsschema/>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
+                     <!--geen hl7 quantity (mp9-hoeveelheid for keerdosis) in input-->
+                     <toedieningsschema>
+                        <!--mp9-vaste-frequentie-from-mp-612-->
+                        <!--geen frequentie in input-->
+                     </toedieningsschema>
                      <zo_nodig>
                         <criterium code="1137"
                                    codeSystem="2.16.840.1.113883.2.4.4.5"
@@ -1074,31 +1353,45 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.528.1.1007.3.3.1234567.3"
                            value="0123456721"/>
             <medicamenteuze_behandeling_id value="836982"
                                            root="2.16.840.1.113883.2.4.3.11.61.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2005-06-16"/>
+            <!--gebruiksperiode-->
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3dc43afd-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-82763694-6b06-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="1 maal per 3 dagen 1 pleister"/>
                <toedieningsweg code="NI"
                                codeSystem="2.16.840.1.113883.5.1008"
                                displayName="geen informatie"/>
+               <!--mp9-doseerinstructie-from-mp612-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
                      <keerdosis>
+                        <!--mp9-aantalEnEenheid-->
                         <aantal>
                            <nominale_waarde value="1">
                               <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
+                                 <translation value="1"
+                                              code="245"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="Stuk"/>
                                  <translation value="1"
                                               code="77"
                                               codeSystem="2.16.840.1.113883.2.4.4.1.361"
@@ -1111,6 +1404,7 @@
                                  displayName="Stuk"/>
                      </keerdosis>
                      <toedieningsschema>
+                        <!--mp9-vaste-frequentie-from-mp-612-->
                         <frequentie>
                            <aantal>
                               <nominale_waarde value="1"/>
@@ -1128,36 +1422,54 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.528.1.1007.3.3.1234567.3"
                            value="0123456724"/>
             <medicamenteuze_behandeling_id value="709085"
                                            root="2.16.840.1.113883.2.4.3.11.61.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2005-06-16"/>
+            <!--gebruiksperiode-->
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3dc43b64-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-0ef5286d-6ae0-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="3 maal per dag 16 IE"/>
                <toedieningsweg code="NI"
                                codeSystem="2.16.840.1.113883.5.1008"
                                displayName="geen informatie"/>
+               <!--mp9-doseerinstructie-from-mp612-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
                      <keerdosis>
+                        <!--mp9-aantalEnEenheid-->
                         <aantal>
-                           <nominale_waarde value="16"/>
+                           <nominale_waarde value="16">
+                              <adaextension>
+                                 <originalUCUM value="16"
+                                               unit="[iU]"/>
+                                 <translation value="16"
+                                              code="217"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="Internat.eenh."/>
+                              </adaextension>
+                           </nominale_waarde>
                         </aantal>
                         <eenheid code="217"
                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                                  displayName="Internat.eenh."/>
                      </keerdosis>
                      <toedieningsschema>
+                        <!--mp9-vaste-frequentie-from-mp-612-->
                         <frequentie>
                            <aantal>
                               <nominale_waarde value="3"/>
@@ -1175,31 +1487,45 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.528.1.1007.3.3.1234567.3"
                            value="0123456725"/>
             <medicamenteuze_behandeling_id value="888567"
                                            root="2.16.840.1.113883.2.4.3.11.61.3"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2005-06-16"/>
+            <!--gebruiksperiode-->
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3dc43bca-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-82125864-6b4f-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="4 maal per dag 2 milliliter"/>
                <toedieningsweg code="NI"
                                codeSystem="2.16.840.1.113883.5.1008"
                                displayName="geen informatie"/>
+               <!--mp9-doseerinstructie-from-mp612-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
                      <keerdosis>
+                        <!--mp9-aantalEnEenheid-->
                         <aantal>
                            <nominale_waarde value="2">
                               <adaextension>
+                                 <originalUCUM value="2"
+                                               unit="ml"/>
+                                 <translation value="2"
+                                              code="233"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="Milliliter"/>
                                  <translation value="2"
                                               code="56"
                                               codeSystem="2.16.840.1.113883.2.4.4.1.361"
@@ -1212,6 +1538,7 @@
                                  displayName="Milliliter"/>
                      </keerdosis>
                      <toedieningsschema>
+                        <!--mp9-vaste-frequentie-from-mp-612-->
                         <frequentie>
                            <aantal>
                               <nominale_waarde value="4"/>
@@ -1229,39 +1556,54 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <toedieningsafspraak>
+            <!--The toedieningsafspraak/id is converted from the medicationDispenseEvent/id. root preconcatenated, extension copied.-->
             <identificatie root="1.3.6.1.4.1.58606.1.1.2.16.840.1.113883.2.4.3.39.6101.23639.10000972.3"
                            value="00244159705"/>
             <medicamenteuze_behandeling_id value="121061"
                                            root="2.16.840.1.113883.2.4.3.11.61.2"/>
+            <!--Afspraakdatum is benaderd met de verstrekkingsdatum (medicationDispenseEvent/effectiveTime)-->
             <registratie_datum_tijd datatype="datetime"
                                     value="2019-09-27"/>
+            <!--gebruiksperiode-->
             <gebruiksperiode>
                <tijds_duur value="80"
                            unit="dag"/>
             </gebruiksperiode>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
             <geneesmiddel_bij_toedieningsafspraak>
-               <farmaceutisch_product value="uuid-3dc43c3a-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-254d4f7b-6ac7-11ec-0000-020000000000"
                                       datatype="reference"/>
             </geneesmiddel_bij_toedieningsafspraak>
+            <!--mp9-gebruiksinstructie-from-mp612-->
             <gebruiksinstructie>
                <omschrijving value="1-4 maal per dag 1 inhalatie zo nodig"/>
                <toedieningsweg code="NI"
                                codeSystem="2.16.840.1.113883.5.1008"
                                displayName="geen informatie"/>
+               <!--variabele frequentie in effectiveTime of comp, 2 mars, minimaal een precondition (indien 1 is die anders dan de 1137, want anders eerder gematcht), parallel-->
+               <!--mp9-doseerinstructie-from-mp612-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
                      <keerdosis>
+                        <!--mp9-aantalEnEenheid-->
                         <aantal>
                            <nominale_waarde value="1">
                               <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
                                  <translation value="1"
                                               code="36"
                                               codeSystem="2.16.840.1.113883.2.4.4.1.361"
                                               displayName="inhalatie"/>
+                                 <translation value="1"
+                                              code="208"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="DO"/>
                               </adaextension>
                            </nominale_waarde>
                         </aantal>
@@ -1270,6 +1612,7 @@
                                  displayName="DO"/>
                      </keerdosis>
                      <toedieningsschema>
+                        <!--mp9-vaste-frequentie-from-mp-612-->
                         <frequentie>
                            <aantal>
                               <nominale_waarde value="1"/>
@@ -1285,16 +1628,26 @@
                      </zo_nodig>
                   </dosering>
                </doseerinstructie>
+               <!--mp9-doseerinstructie-from-mp612-freq-->
                <doseerinstructie>
                   <dosering>
+                     <!--mp9-keerdosis-->
+                     <!--mp9-hoeveelheid-->
                      <keerdosis>
+                        <!--mp9-aantalEnEenheid-->
                         <aantal>
                            <nominale_waarde value="1">
                               <adaextension>
+                                 <originalUCUM value="1"
+                                               unit="1"/>
                                  <translation value="1"
                                               code="36"
                                               codeSystem="2.16.840.1.113883.2.4.4.1.361"
                                               displayName="inhalatie"/>
+                                 <translation value="1"
+                                              code="208"
+                                              codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                              displayName="DO"/>
                               </adaextension>
                            </nominale_waarde>
                         </aantal>
@@ -1303,6 +1656,7 @@
                                  displayName="DO"/>
                      </keerdosis>
                      <toedieningsschema>
+                        <!--mp9-vaste-frequentie-from-mp-612-->
                         <frequentie>
                            <aantal>
                               <nominale_waarde value="3"/>
@@ -1326,6 +1680,7 @@
             </relatie_medicatieafspraak>
          </toedieningsafspraak>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.528.1.1007.3.3.1234567.3"
                            value="mag01"/>
             <medicamenteuze_behandeling_id value="mag01"
@@ -1335,17 +1690,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2016-03-03"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="1"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="1">
+                  <adaextension>
+                     <originalUCUM value="1"
+                                   unit="1"/>
+                     <translation value="1"
+                                  code="245"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Stuk"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3e2aeb61-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-bf7a80e3-6aa8-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -1354,6 +1721,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.528.1.1007.3.3.1234567.3"
                            value="0123456702"/>
             <medicamenteuze_behandeling_id value="1417762"
@@ -1363,17 +1731,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2005-01-28"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="60"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="60">
+                  <adaextension>
+                     <originalUCUM value="60"
+                                   unit="1"/>
+                     <translation value="60"
+                                  code="245"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Stuk"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3e2aebe2-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-6c374f48-6b36-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <verbruiksduur value="20"
@@ -1384,6 +1764,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.528.1.1007.3.3.1234567.3"
                            value="0123456703"/>
             <medicamenteuze_behandeling_id value="1167871"
@@ -1393,17 +1774,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2005-01-28"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="60"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="60">
+                  <adaextension>
+                     <originalUCUM value="60"
+                                   unit="1"/>
+                     <translation value="60"
+                                  code="245"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Stuk"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3e2aec54-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-65133d4f-6aee-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <verbruiksduur value="15"
@@ -1414,6 +1807,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.528.1.1007.3.3.1234567.3"
                            value="0123456704"/>
             <medicamenteuze_behandeling_id value="1110837"
@@ -1423,17 +1817,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2005-01-28"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="120"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="120">
+                  <adaextension>
+                     <originalUCUM value="120"
+                                   unit="1"/>
+                     <translation value="120"
+                                  code="245"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Stuk"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3e2aecd0-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-100309c5-6b18-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <verbruiksduur value="1"
@@ -1444,6 +1850,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.528.1.1007.3.3.1234567.3"
                            value="0123456705"/>
             <medicamenteuze_behandeling_id value="619094"
@@ -1453,17 +1860,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2005-01-28"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="15"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="15">
+                  <adaextension>
+                     <originalUCUM value="15"
+                                   unit="1"/>
+                     <translation value="15"
+                                  code="245"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Stuk"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3e2aed5e-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-83dcfcd5-6b1a-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <verbruiksduur value="182"
@@ -1474,6 +1893,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.528.1.1007.3.3.1234567.3"
                            value="0123456706"/>
             <medicamenteuze_behandeling_id value="1099280"
@@ -1483,17 +1903,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2005-01-28"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="60"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="60">
+                  <adaextension>
+                     <originalUCUM value="60"
+                                   unit="ml"/>
+                     <translation value="60"
+                                  code="233"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Milliliter"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="233"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Milliliter"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3e2aedc5-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-1a38f1ba-6ab4-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -1502,6 +1934,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.528.1.1007.3.3.1234567.3"
                            value="0123456707"/>
             <medicamenteuze_behandeling_id value="719374"
@@ -1511,17 +1944,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2005-01-28"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="60"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="60">
+                  <adaextension>
+                     <originalUCUM value="60"
+                                   unit="1"/>
+                     <translation value="60"
+                                  code="245"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Stuk"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3e2aee45-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-9745ed11-6a98-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <verbruiksduur value="60"
@@ -1532,6 +1977,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.528.1.1007.3.3.1234567.3"
                            value="0123456708"/>
             <medicamenteuze_behandeling_id value="219584"
@@ -1541,17 +1987,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2005-01-28"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="10"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="10">
+                  <adaextension>
+                     <originalUCUM value="10"
+                                   unit="1"/>
+                     <translation value="10"
+                                  code="245"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Stuk"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3dc435cc-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-7903e65e-6b4a-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -1560,6 +2018,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.528.1.1007.3.3.1234567.3"
                            value="0123456709"/>
             <medicamenteuze_behandeling_id value="1037137"
@@ -1569,17 +2028,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2005-01-28"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="20"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="20">
+                  <adaextension>
+                     <originalUCUM value="20"
+                                   unit="1"/>
+                     <translation value="20"
+                                  code="245"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Stuk"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3dc43638-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-e05af25b-6b4f-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <verbruiksduur value="24"
@@ -1590,6 +2061,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.528.1.1007.3.3.1234567.3"
                            value="0123456710"/>
             <medicamenteuze_behandeling_id value="1421778"
@@ -1599,17 +2071,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2005-01-28"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="30"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="30">
+                  <adaextension>
+                     <originalUCUM value="30"
+                                   unit="1"/>
+                     <translation value="30"
+                                  code="245"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Stuk"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3dc436c2-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-c4db746d-6b3b-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -1618,6 +2102,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.528.1.1007.3.3.1234567.3"
                            value="0123456711"/>
             <medicamenteuze_behandeling_id value="101079"
@@ -1627,17 +2112,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2005-01-28"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="500"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="500">
+                  <adaextension>
+                     <originalUCUM value="500"
+                                   unit="ml"/>
+                     <translation value="500"
+                                  code="233"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Milliliter"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="233"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Milliliter"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3dc4372e-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-093bcbdf-6aee-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <verbruiksduur value="1"
@@ -1648,6 +2145,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.528.1.1007.3.3.1234567.3"
                            value="0123456712"/>
             <medicamenteuze_behandeling_id value="850144"
@@ -1657,17 +2155,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2005-01-28"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="10"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="10">
+                  <adaextension>
+                     <originalUCUM value="10"
+                                   unit="1"/>
+                     <translation value="10"
+                                  code="245"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Stuk"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3dc43795-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-d01ed050-6b73-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -1676,6 +2186,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.528.1.1007.3.3.1234567.3"
                            value="0123456713"/>
             <medicamenteuze_behandeling_id value="1476866"
@@ -1685,17 +2196,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2005-01-28"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="30"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="30">
+                  <adaextension>
+                     <originalUCUM value="30"
+                                   unit="1"/>
+                     <translation value="30"
+                                  code="245"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Stuk"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3dc437fc-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-169cb73f-6b7d-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -1704,6 +2227,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.528.1.1007.3.3.1234567.3"
                            value="0123456715"/>
             <medicamenteuze_behandeling_id value="1010964"
@@ -1713,17 +2237,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2005-01-28"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="15"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="15">
+                  <adaextension>
+                     <originalUCUM value="15"
+                                   unit="1"/>
+                     <translation value="15"
+                                  code="245"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Stuk"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3dc4386b-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-6c076652-6aba-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -1732,6 +2268,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.528.1.1007.3.3.1234567.3"
                            value="0123456716"/>
             <medicamenteuze_behandeling_id value="710695"
@@ -1741,17 +2278,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2005-01-28"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="1000"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="1000">
+                  <adaextension>
+                     <originalUCUM value="1000"
+                                   unit="ml"/>
+                     <translation value="1000"
+                                  code="233"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Milliliter"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="233"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Milliliter"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3dc438f8-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-7896777e-6aea-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -1760,6 +2309,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.528.1.1007.3.3.1234567.3"
                            value="0123456717"/>
             <medicamenteuze_behandeling_id value="15261"
@@ -1769,17 +2319,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2005-01-28"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="10"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="10">
+                  <adaextension>
+                     <originalUCUM value="10"
+                                   unit="g"/>
+                     <translation value="10"
+                                  code="215"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Gram"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="215"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Gram"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3dc4395e-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-50eaff62-6add-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -1788,6 +2350,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.528.1.1007.3.3.1234567.3"
                            value="0123456718"/>
             <medicamenteuze_behandeling_id value="1029746"
@@ -1797,17 +2360,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2005-01-28"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="10"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="10">
+                  <adaextension>
+                     <originalUCUM value="10"
+                                   unit="1"/>
+                     <translation value="10"
+                                  code="245"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Stuk"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3dc439c5-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-6333a9c5-6aa7-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -1816,6 +2391,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.528.1.1007.3.3.1234567.3"
                            value="0123456719"/>
             <medicamenteuze_behandeling_id value="836974"
@@ -1825,17 +2401,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2005-06-29"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="2"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="2">
+                  <adaextension>
+                     <originalUCUM value="2"
+                                   unit="1"/>
+                     <translation value="2"
+                                  code="245"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Stuk"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3dc43a33-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-eeb0ef4c-6b00-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -1844,6 +2432,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.528.1.1007.3.3.1234567.3"
                            value="0123456720"/>
             <medicamenteuze_behandeling_id value="753696"
@@ -1853,17 +2442,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2005-01-28"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="10"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="10">
+                  <adaextension>
+                     <originalUCUM value="10"
+                                   unit="1"/>
+                     <translation value="10"
+                                  code="245"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Stuk"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3dc43a9a-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-824d064e-6aac-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -1872,6 +2473,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.528.1.1007.3.3.1234567.3"
                            value="0123456721"/>
             <medicamenteuze_behandeling_id value="836982"
@@ -1881,17 +2483,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2005-06-16"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="5"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="5">
+                  <adaextension>
+                     <originalUCUM value="5"
+                                   unit="1"/>
+                     <translation value="5"
+                                  code="245"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Stuk"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3dc43afd-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-82763694-6b06-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <verbruiksduur value="14"
@@ -1902,6 +2516,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.528.1.1007.3.3.1234567.3"
                            value="0123456724"/>
             <medicamenteuze_behandeling_id value="709085"
@@ -1911,17 +2526,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2005-06-16"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="1"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="1">
+                  <adaextension>
+                     <originalUCUM value="1"
+                                   unit="1"/>
+                     <translation value="1"
+                                  code="245"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Stuk"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3dc43b64-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-0ef5286d-6ae0-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -1930,6 +2557,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.528.1.1007.3.3.1234567.3"
                            value="0123456725"/>
             <medicamenteuze_behandeling_id value="888567"
@@ -1939,17 +2567,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2005-06-16"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="1"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="1">
+                  <adaextension>
+                     <originalUCUM value="1"
+                                   unit="1"/>
+                     <translation value="1"
+                                  code="245"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="Stuk"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="Stuk"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3dc43bca-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-82125864-6b4f-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <relatie_verstrekkingsverzoek>
@@ -1958,6 +2598,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <medicatieverstrekking>
+            <!--The medicatieverstrekking/id is the medicationDispenseEvent/id. root and extension copied.-->
             <identificatie root="2.16.840.1.113883.2.4.3.39.6101.23639.10000972.3"
                            value="00244159705"/>
             <medicamenteuze_behandeling_id value="121061"
@@ -1967,17 +2608,29 @@
             <aanschrijf_datum datatype="datetime"
                               value="2019-09-27"/>
             <verstrekker>
-               <zorgaanbieder value="uuid-3e2aebb8-972e-11f1-6867-020000000000"
+               <zorgaanbieder value="uuid-5880bc6a-6b60-11ec-0000-020000000000"
                               datatype="reference"/>
             </verstrekker>
+            <!--mp9-verstrekte-hoeveelheid-->
+            <!--mp9-hoeveelheid-->
             <verstrekte_hoeveelheid>
-               <aantal value="1.0000"/>
+               <!--mp9-aantalEnEenheid-->
+               <aantal value="1.0000">
+                  <adaextension>
+                     <originalUCUM value="1.0000"
+                                   unit="1"/>
+                     <translation value="1.0000"
+                                  code="245"
+                                  codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
+                                  displayName="ST"/>
+                  </adaextension>
+               </aantal>
                <eenheid code="245"
                         codeSystem="2.16.840.1.113883.2.4.4.1.900.2"
                         displayName="ST"/>
             </verstrekte_hoeveelheid>
             <verstrekt_geneesmiddel>
-               <farmaceutisch_product value="uuid-3dc43c3a-972e-11f1-6867-020000000000"
+               <farmaceutisch_product value="uuid-254d4f7b-6ac7-11ec-0000-020000000000"
                                       datatype="reference"/>
             </verstrekt_geneesmiddel>
             <verbruiksduur value="80"
@@ -1988,7 +2641,7 @@
             </relatie_verstrekkingsverzoek>
          </medicatieverstrekking>
          <bouwstenen>
-            <farmaceutisch_product id="uuid-3e2aeb61-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-bf7a80e3-6aa8-11ec-0000-020000000000">
                <product_code code="OTH"
                              codeSystem="2.16.840.1.113883.5.1008"
                              displayName="overig"
@@ -2046,7 +2699,7 @@
                   </ingredient>
                </product_specificatie>
             </farmaceutisch_product>
-            <farmaceutisch_product id="uuid-3e2aebe2-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-6c374f48-6b36-11ec-0000-020000000000">
                <product_code code="14565277"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              codeSystemName="G-Standaard Artikel"
@@ -2054,7 +2707,7 @@
                <product_code code="1417762"
                              codeSystem="2.16.840.1.113883.2.4.4.7"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="uuid-3e2aec54-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-65133d4f-6aee-11ec-0000-020000000000">
                <product_code code="14294060"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              codeSystemName="G-Standaard Artikel"
@@ -2064,7 +2717,7 @@
                <product_code code="82309"
                              codeSystem="2.16.840.1.113883.2.4.4.1"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="uuid-3e2aecd0-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-100309c5-6b18-11ec-0000-020000000000">
                <product_code code="14165635"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              codeSystemName="G-Standaard Artikel"
@@ -2074,7 +2727,7 @@
                <product_code code="103039"
                              codeSystem="2.16.840.1.113883.2.4.4.1"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="uuid-3e2aed5e-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-83dcfcd5-6b1a-11ec-0000-020000000000">
                <product_code code="14760371"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              codeSystemName="G-Standaard Artikel"
@@ -2084,7 +2737,7 @@
                <product_code code="73563"
                              codeSystem="2.16.840.1.113883.2.4.4.1"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="uuid-3e2aedc5-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-1a38f1ba-6ab4-11ec-0000-020000000000">
                <product_code code="14145480"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              codeSystemName="G-Standaard Artikel"
@@ -2092,7 +2745,7 @@
                <product_code code="1099280"
                              codeSystem="2.16.840.1.113883.2.4.4.7"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="uuid-3e2aee45-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-9745ed11-6a98-11ec-0000-020000000000">
                <product_code code="14765233"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              codeSystemName="G-Standaard Artikel"
@@ -2102,7 +2755,7 @@
                <product_code code="50997"
                              codeSystem="2.16.840.1.113883.2.4.4.1"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="uuid-3dc435cc-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-7903e65e-6b4a-11ec-0000-020000000000">
                <product_code code="12128198"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              codeSystemName="G-Standaard Artikel"
@@ -2112,7 +2765,7 @@
                <product_code code="120219"
                              codeSystem="2.16.840.1.113883.2.4.4.1"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="uuid-3dc43638-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-e05af25b-6b4f-11ec-0000-020000000000">
                <product_code code="14311836"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              codeSystemName="G-Standaard Artikel"
@@ -2122,7 +2775,7 @@
                <product_code code="15865"
                              codeSystem="2.16.840.1.113883.2.4.4.1"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="uuid-3dc436c2-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-c4db746d-6b3b-11ec-0000-020000000000">
                <product_code code="14571013"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              codeSystemName="G-Standaard Artikel"
@@ -2132,7 +2785,7 @@
                <product_code code="42609"
                              codeSystem="2.16.840.1.113883.2.4.4.1"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="uuid-3dc4372e-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-093bcbdf-6aee-11ec-0000-020000000000">
                <product_code code="13244728"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              codeSystemName="G-Standaard Artikel"
@@ -2142,7 +2795,7 @@
                <product_code code="10960"
                              codeSystem="2.16.840.1.113883.2.4.4.1"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="uuid-3dc43795-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-d01ed050-6b73-11ec-0000-020000000000">
                <product_code code="13906550"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              codeSystemName="G-Standaard Artikel"
@@ -2152,7 +2805,7 @@
                <product_code code="95575"
                              codeSystem="2.16.840.1.113883.2.4.4.1"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="uuid-3dc437fc-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-169cb73f-6b7d-11ec-0000-020000000000">
                <product_code code="14750406"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              codeSystemName="G-Standaard Artikel"
@@ -2162,7 +2815,7 @@
                <product_code code="115371"
                              codeSystem="2.16.840.1.113883.2.4.4.1"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="uuid-3dc4386b-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-6c076652-6aba-11ec-0000-020000000000">
                <product_code code="14910667"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              codeSystemName="G-Standaard Artikel"
@@ -2172,7 +2825,7 @@
                <product_code code="98221"
                              codeSystem="2.16.840.1.113883.2.4.4.1"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="uuid-3dc438f8-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-7896777e-6aea-11ec-0000-020000000000">
                <product_code code="13659847"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              codeSystemName="G-Standaard Artikel"
@@ -2180,7 +2833,7 @@
                <product_code code="710695"
                              codeSystem="2.16.840.1.113883.2.4.4.7"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="uuid-3dc4395e-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-50eaff62-6add-11ec-0000-020000000000">
                <product_code code="13650203"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              codeSystemName="G-Standaard Artikel"
@@ -2190,7 +2843,7 @@
                <product_code code="121363"
                              codeSystem="2.16.840.1.113883.2.4.4.1"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="uuid-3dc439c5-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-6333a9c5-6aa7-11ec-0000-020000000000">
                <product_code code="14039303"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              codeSystemName="G-Standaard Artikel"
@@ -2200,7 +2853,7 @@
                <product_code code="87424"
                              codeSystem="2.16.840.1.113883.2.4.4.1"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="uuid-3dc43a33-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-eeb0ef4c-6b00-11ec-0000-020000000000">
                <product_code code="13878948"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              codeSystemName="G-Standaard Artikel"
@@ -2210,7 +2863,7 @@
                <product_code code="122041"
                              codeSystem="2.16.840.1.113883.2.4.4.1"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="uuid-3dc43a9a-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-824d064e-6aac-11ec-0000-020000000000">
                <product_code code="13715119"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              codeSystemName="G-Standaard Artikel"
@@ -2218,7 +2871,7 @@
                <product_code code="753696"
                              codeSystem="2.16.840.1.113883.2.4.4.7"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="uuid-3dc43afd-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-82763694-6b06-11ec-0000-020000000000">
                <product_code code="13878956"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              codeSystemName="G-Standaard Artikel"
@@ -2228,7 +2881,7 @@
                <product_code code="122033"
                              codeSystem="2.16.840.1.113883.2.4.4.1"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="uuid-3dc43b64-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-0ef5286d-6ae0-11ec-0000-020000000000">
                <product_code code="14815982"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              codeSystemName="G-Standaard Artikel"
@@ -2238,7 +2891,7 @@
                <product_code code="111325"
                              codeSystem="2.16.840.1.113883.2.4.4.1"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="uuid-3dc43bca-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-82125864-6b4f-11ec-0000-020000000000">
                <product_code code="13966383"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              codeSystemName="G-Standaard Artikel"
@@ -2248,7 +2901,7 @@
                <product_code code="38539"
                              codeSystem="2.16.840.1.113883.2.4.4.1"/>
             </farmaceutisch_product>
-            <farmaceutisch_product id="uuid-3dc43c3a-972e-11f1-6867-020000000000">
+            <farmaceutisch_product id="uuid-254d4f7b-6ac7-11ec-0000-020000000000">
                <product_code code="15572056"
                              codeSystem="2.16.840.1.113883.2.4.4.8"
                              displayName="SALBUTAMOL 100 REDIHALER 100MCG/DO SPB 200D+INH"/>
@@ -2259,7 +2912,7 @@
                <product_code code="83704"
                              codeSystem="2.16.840.1.113883.2.4.4.1"/>
             </farmaceutisch_product>
-            <zorgaanbieder id="uuid-3e2aebb8-972e-11f1-6867-020000000000">
+            <zorgaanbieder id="uuid-5880bc6a-6b60-11ec-0000-020000000000">
                <zorgaanbieder_identificatienummer value="01234567"
                                                   root="2.16.528.1.1007.3.3"/>
                <organisatie_naam nullFlavor="NI"/>
